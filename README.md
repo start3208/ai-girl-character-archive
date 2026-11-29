@@ -11,9 +11,15 @@
 
 - 32 位 AI 拟人角色与人物设定。
 - 跨来源 AI娘长廊：ZipZipPipe、甶丶、GenderSwapAI、aigengtu 与共创作者。
-- 59 张主角色作品图。
-- 12 张 OPUS 补遗、40 张「梗鲸」图库、24 张 GenderSwapAI 三视图。
+- 首页 59 张角色主作品图，图鉴大全共 143 张。
+- 图鉴大全合并 6 张 OPUS 补遗、15 张共创作品、40 张「梗鲸」图库与 23 张三视图，支持按 IP / 创作者 / 来源检索。
 - 梗Wiki 相关梗与 DeepSeek 人设演变。
+
+## 页面
+
+- `index.html`：角色主档案、AI娘长廊与底部完整图鉴入口。
+- `gallery.html`：完整图鉴，按 IP 与创作者筛选，支持搜索、大图浏览和原图下载。
+- `scripts_build_gallery.py`：从角色、OPUS、共创、梗鲸和三视图数据重新生成 `gallery-data.js`。
 
 ## 授权
 

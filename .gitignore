@@ -1,6 +1,7 @@
 # Browser/debug artifacts
 .edge-debug/
 .edge-debug2/
+.edge-*/
 bili_opus_imgs/
 temp_model_muses/
 creator_candidates/
@@ -26,6 +27,8 @@ persona_js_snippet.txt
 new_opus_text.txt
 
 # Temporary previews / contact sheets
+qa_*.png
+parade_*.png
 preview_*.png
 redesign_*.png
 *_preview*.png

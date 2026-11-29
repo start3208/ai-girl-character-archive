@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI娘档案 · 人设与立绘图鉴</title>
-<meta name="description" content="蓝色大肥鱼社区 AI娘人设与立绘索引：32 位角色、59 张设定图与 ZipZipPipe 原动态。">
+<meta name="description" content="AI娘角色档案：32 位角色的人物设定、相关梗与代表立绘；完整图鉴按 IP 与创作者检索。">
 <style>
 :root{
   --paper:#f7fbff;
@@ -469,14 +469,30 @@ main{padding-top:64px}
 .lightbox-actions{display:flex;align-items:center;gap:10px;margin-top:4px}.lightbox-download{display:inline-flex;align-items:center;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:8px 12px;color:#fff;font-size:10px;font-weight:800;background:rgba(255,255,255,.08)}.lightbox-download:hover{background:#fff;color:#10221f}.lightbox-actions span{font-size:9px;color:#aaa}
 @media(max-width:760px){.modal-image-download{top:8px;left:8px}.modal-image-size{bottom:8px;left:8px}}
 
+
+.gallery-more{display:flex;justify-content:space-between;align-items:center;gap:28px;margin-top:34px;padding:30px 32px;border:1px solid rgba(63,109,246,.18);border-radius:22px;background:linear-gradient(135deg,rgba(255,255,255,.96),rgba(238,248,255,.96));box-shadow:0 18px 45px rgba(63,109,246,.09)}
+.gallery-more h2{font-family:var(--serif);font-size:clamp(24px,3vw,38px);letter-spacing:-.045em;margin:0 0 8px}
+.gallery-more p{max-width:720px;margin:0;color:var(--muted);font-size:12px;line-height:1.8}
+.gallery-more .btn{flex:0 0 auto}
+@media(max-width:720px){.gallery-more{align-items:flex-start;flex-direction:column;padding:24px 22px}.gallery-more .btn{width:100%;justify-content:center}}
+
+.final-gallery-cta{padding:76px 0 84px;background:linear-gradient(135deg,#eef5ff 0%,#f5fffb 52%,#fff3f2 100%);border-top:1px solid rgba(63,109,246,.12)}
+.final-gallery-inner{display:flex;align-items:center;justify-content:space-between;gap:42px;padding:38px 42px;border:1px solid rgba(63,109,246,.17);border-radius:28px;background:rgba(255,255,255,.78);box-shadow:0 24px 60px rgba(63,109,246,.1)}
+.final-gallery-inner h2{font-family:var(--serif);font-size:clamp(30px,4vw,58px);line-height:1.02;letter-spacing:-.055em;margin:0 0 14px}
+.final-gallery-inner h2 em{font-style:normal;color:var(--coral)}
+.final-gallery-inner p{max-width:720px;margin:0;color:var(--muted);font-size:13px;line-height:1.8}
+.final-gallery-btn{flex:0 0 300px;display:grid;grid-template-columns:1fr auto;gap:4px 18px;align-items:center;padding:24px 25px;border-radius:22px;background:var(--blue);color:#fff;box-shadow:0 18px 40px rgba(63,109,246,.27);transition:transform .2s,background .2s}
+.final-gallery-btn:hover{transform:translateY(-4px);background:#2e5ce8}
+.final-gallery-btn span{font-size:17px;font-weight:900}.final-gallery-btn small{grid-column:1;font-size:10px;color:rgba(255,255,255,.72);letter-spacing:.05em}.final-gallery-btn b{grid-column:2;grid-row:1/3;font-size:34px;font-weight:400}
+@media(max-width:760px){.final-gallery-cta{padding:48px 0 56px}.final-gallery-inner{display:block;padding:26px 22px;border-radius:22px}.final-gallery-btn{flex:none;margin-top:24px;width:100%}}
 </style>
 </head>
 <body>
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="#top"><span class="brand-mark">娘</span><span>AI娘档案</span><small>CHARACTER ARCHIVE</small></a>
-    <nav class="header-nav" aria-label="主导航"><a href="#archive">角色图鉴</a><a href="#supplement">OPUS 补遗</a><a href="#memes">梗鲸图库</a><a href="#threeviews">三视图库</a><a href="#sources">共创谱系</a></nav>
-    <a class="header-action" href="#archive">角色档案 ↗</a>
+    <nav class="header-nav" aria-label="主导航"><a href="#archive">角色档案</a><a href="#lineup">AI娘长廊</a><a href="gallery.html">图鉴大全</a><a href="#notes">使用说明</a></nav>
+    <a class="header-action" href="gallery.html">图鉴大全 ↗</a>
   </div>
 </header>
 <main id="top">
@@ -491,10 +507,10 @@ main{padding-top:64px}
         <div class="hero-stats archive-stats">
           <span class="stat"><b id="statCharacters">32</b>位角色</span>
           <span class="stat"><b id="statWorks">59</b>张主作品</span>
-          <span class="stat"><b>12</b>条相关梗</span>
-          <span class="stat"><b>3</b>个资料库</span>
+          <span class="stat"><b id="statGallery">143</b>张完整图鉴</span>
+          <span class="stat"><b id="statIps">36</b>个 IP</span>
         </div>
-        <div class="hero-actions"><a class="btn btn-dark" href="#characterDirectory">浏览全部角色 <span>↓</span></a><a class="btn btn-line" href="#libraryGate">作品与资料馆</a></div>
+        <div class="hero-actions"><a class="btn btn-dark" href="#characterDirectory">浏览全部角色 <span>↓</span></a><a class="btn btn-line" href="gallery.html">打开完整图鉴</a></div>
       </div>
       <div class="archive-preview" aria-hidden="true">
         <div class="preview-note">CHARACTER<br>FIRST</div>
@@ -521,63 +537,27 @@ main{padding-top:64px}
   </div>
 </section>
 
-<section class="library-gate" id="libraryGate">
-  <div class="wrap library-gate-inner">
-    <div><div class="section-kicker">EXTENDED LIBRARY</div><h2>作品与资料馆</h2><p>角色档案之外的原始动态、补遗、梗图、三视图和来源谱系。</p></div>
-    <div class="library-jump"><a href="#lineup">原动态</a><a href="#supplement">OPUS 补遗</a><a href="#memes">梗鲸图库</a><a href="#threeviews">三视图</a><a href="#sources">来源谱系</a></div>
-  </div>
-</section>
-
-<section class="section supplement-section" id="supplement">
-    <div class="wrap">
-      <div class="section-heading">
-        <div><div class="section-kicker">OPUS SUPPLEMENT</div><h2 class="section-title">新角色补遗</h2><p class="section-desc">从 ZipZipPipe 的 opus 上传列表补充一轮代表图：新工具、Copilot、龙娘谱系与节日换装。这里只收代表图，不扩张主角色名单。</p></div>
-        <a class="section-link" href="https://space.bilibili.com/4168597/upload/opus" target="_blank" rel="noopener">打开全部 OPUS ↗</a>
-      </div>
-      <div class="supplement-grid" id="supplementGrid"></div>
-      <p class="supplement-caption">补遗图片来自 B 站原动态；DeepSeek 的细化人设流派另见角色档案，以及站外资料站「梗鲸」。</p>
-    </div>
-  </section>
-
-<section class="section memes-section" id="memes">
-    <div class="wrap">
-      <div class="section-heading">
-        <div><div class="section-kicker">SECOND GALLERY / AIGENGTU</div><h2 class="section-title">梗鲸图库</h2><p class="section-desc">第二个站内作品库：从 aigengtu.com 的档案馆挑出 40 张。该站 3197 张馆藏中 DeepSeek 占绝大多数，所以这里只取 12 张 DS，把其余 AI 娘尽量收全。</p></div>
-        <a class="section-link" href="https://aigengtu.com/archive" target="_blank" rel="noopener">打开完整档案馆 ↗</a>
-      </div>
-      <div class="meme-toolbar"><div class="meme-filters" id="memeFilters"></div><span class="meme-count" id="memeCount"></span></div>
-      <div class="meme-grid" id="aigengtuGrid"></div>
-      <p class="meme-note">图片为 180px 级梗图 / 表情包预览，版权归原作者；完整馆藏、逐图出处和下载入口在 aigengtu.com。</p>
-    </div>
-  </section>
-
-<section class="section threeview-section" id="threeviews">
-    <div class="wrap">
-      <div class="section-heading">
-        <div><div class="section-kicker">THIRD GALLERY / TURNAROUNDS</div><h2 class="section-title">三视图参考库</h2><p class="section-desc">第三个站内作品库：从 GenderSwapAI 收录 15 张角色三视图与 9 张服装 / 龙娘三视图。每张都保留署名与授权状态，CC 图片按 CC BY-NC-SA 4.0 标注。</p></div>
-        <a class="section-link" href="https://genderswapai.com/zh-CN/ai-gijinka/gallery" target="_blank" rel="noopener">打开原站图库 ↗</a>
-      </div>
-      <div class="threeview-toolbar"><div class="threeview-filters" id="threeviewFilters"></div><span class="threeview-count" id="threeviewCount"></span></div>
-      <div class="threeview-grid" id="threeviewGrid"></div>
-      <div class="license-legend"><b>协议说明</b><span><i class="license-dot cc"></i>CC BY-NC-SA 4.0：署名、非商业、相同方式共享</span><span><i class="license-dot unknown"></i>未标注：仅作索引，使用前以原帖为准</span></div>
-    </div>
-  </section>
-
-<section class="section source-section" id="sources">
-    <div class="wrap">
-      <div class="section-heading"><div><div class="section-kicker">CREDIT MAP</div><h2 class="section-title">共创谱系</h2><p class="section-desc">截图里的 @ 账号不是同一层级的“作者列表”：有人画原案，有人做模型，有人提供初始形象。现在已补入每位作者的代表角色图、原型图和版本演绎；点图可看原尺寸大图。</p></div></div>
-      <div class="source-grid" id="creatorGrid"></div><div class="resource-sites" id="resourceSites"></div>
-    </div>
-  </section>
-
 <section class="section note-section" id="notes">
     <div class="wrap note-grid">
       <div><div class="section-kicker">READ ME</div><h2 class="note-title">看清“人设”，<br>也要看清来源。</h2><p class="note-text">这些角色属于社区二次创作，不是模型厂商的官方看板娘。页面中的外观描述来自作品说明与原动态；“性格印象”是编辑性的视觉解读，不是 canon。原图仅作角色资料浏览与个人参考，转载、商用或再次训练请先获得原作者授权。</p></div>
-      <div class="note-card"><h3>本页收录范围</h3><p>核心 22 位来自“蓝色大肥鱼”AI娘专题；MiMo、StepFun 与 Gemma 来自角色档案扩展。共 32 位角色、59 张作品图、32 份人物设定。设定性质分为画师备注、社区共识与视觉演绎三档。</p><h3>关于“蓝色大肥鱼”</h3><p>DeepSeek娘是 DeepSeek 蓝鲸图标的社区拟人，别名蓝色大肥鱼、鲸鱼娘。截图中「这个刀子真甜」与「上善无形」都在这条传播链上留下了重要节点。</p><h3>DeepSeek 人设流派</h3><p>DeepSeek 额外收录了 9 种社区人设流派，来自「梗鲸」的 47 张人设卡合集。这部分只代表社区角色扮演卡，不是模型官方人格。</p><h3>素材处理</h3><p>网页展示图是优化后的本地预览；角色弹窗的“下载原图”和大图预览的“下载高清图”会保存原始文件。梗鲸等外部梗图使用其站内能达到的最高分辨率，不额外放大。</p></div>
+      <div class="note-card"><h3>本页收录范围</h3><p>核心 22 位来自“蓝色大肥鱼”AI娘专题；MiMo、StepFun 与 Gemma 来自角色档案扩展。首页保留 32 位角色的档案与 59 张主作品；OPUS 补遗、共创作品、梗鲸图库和三视图统一进入「图鉴大全」，可按 IP 与创作者检索。</p><h3>关于“蓝色大肥鱼”</h3><p>DeepSeek娘是 DeepSeek 蓝鲸图标的社区拟人，别名蓝色大肥鱼、鲸鱼娘。截图中「这个刀子真甜」与「上善无形」都在这条传播链上留下了重要节点。</p><h3>DeepSeek 人设流派</h3><p>DeepSeek 额外收录了 9 种社区人设流派，来自「梗鲸」的 47 张人设卡合集。这部分只代表社区角色扮演卡，不是模型官方人格。</p><h3>完整图鉴</h3><p>完整图鉴合并 143 张作品，包含 9 位创作者 / 资料站来源。进入图鉴大全后，可按 DeepSeek、Claude、GPT、GLM 等 IP 浏览，也可按 ZipZipPipe、甶丶、GenderSwapAI 等创作者筛选。</p><h3>素材处理</h3><p>网页展示图是优化后的本地预览；角色弹窗的“下载原图”和图鉴大图的“下载高清图”会保存原始文件。外部梗图使用其站内可获得的最高分辨率，不额外放大。</p></div>
     </div>
   </section>
+<section class="final-gallery-cta" aria-label="查看完整图鉴">
+  <div class="wrap">
+    <div class="final-gallery-inner">
+      <div>
+        <div class="section-kicker">COMPLETE VISUAL INDEX</div>
+        <h2>想看同一个 AI 娘的<br><em>不同画师版本？</em></h2>
+        <p>OPUS 补遗、共创谱系、梗鲸图库与三视图已合并。按 IP 和创作者检索，查看大图、署名、授权与原始来源。</p>
+      </div>
+      <a class="final-gallery-btn" href="gallery.html"><span>查看全部图鉴</span><small>143 张 · 36 个 IP · 9 个创作来源</small><b>→</b></a>
+    </div>
+  </div>
+</section>
+
 </main>
-<footer><div class="wrap footer-inner"><span>AI娘档案 · Community Visual Index · 2026</span><div class="footer-links"><a href="https://space.bilibili.com/4168597" target="_blank" rel="noopener">ZipZipPipe</a><a href="https://xn--pssy23gqgbz2d718b.com/topics/zipzippipe" target="_blank" rel="noopener">蓝色大肥鱼专题</a><a href="https://aigengtu.com/" target="_blank" rel="noopener">梗鲸资料站</a><a href="assets/AI娘人设图鉴_原图包.zip" download>原图包</a></div></div></footer>
+<footer><div class="wrap footer-inner"><span>AI娘档案 · Community Visual Index · 2026</span><div class="footer-links"><a href="https://space.bilibili.com/4168597" target="_blank" rel="noopener">ZipZipPipe</a><a href="https://xn--pssy23gqgbz2d718b.com/topics/zipzippipe" target="_blank" rel="noopener">蓝色大肥鱼专题</a><a href="https://aigengtu.com/" target="_blank" rel="noopener">梗鲸资料站</a><a href="gallery.html">图鉴大全</a><a href="assets/AI娘人设图鉴_原图包.zip" download>原图包</a></div></div></footer>
 <button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
 <div class="modal" id="detailModal" aria-hidden="true">
   <div class="modal-shell" role="dialog" aria-modal="true" aria-labelledby="modalName">
@@ -587,6 +567,7 @@ main{padding-top:64px}
 </div>
 <div class="image-lightbox" id="imageLightbox" aria-hidden="true"><div class="lightbox-inner"><button class="lightbox-close" id="lightboxClose" aria-label="关闭">×</button><img id="lightboxImage" alt=""><div class="lightbox-actions"><a class="lightbox-download" id="lightboxDownload" href="#" download>下载高清图 ↓</a><span id="lightboxSize"></span></div><div class="lightbox-caption" id="lightboxCaption"></div></div></div>
 <script src="app.js"></script>
+<script src="gallery-data.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

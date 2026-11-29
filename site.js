@@ -6,6 +6,7 @@
   const resourceSites = window.AI_RESOURCE_SITES || [];
   const aigengtuItems = window.AI_AIGENGTU || [];
   const genderswapItems = window.AI_GENDERSWAP || [];
+  const galleryItems = window.GALLERY_ITEMS || [];
   const grid = document.getElementById('characterGrid');
   const filters = document.getElementById('filters');
   const searchInput = document.getElementById('searchInput');
@@ -37,6 +38,10 @@
 
   document.getElementById('statCharacters').textContent = characters.length;
   document.getElementById('statWorks').textContent = characters.reduce((n,c) => n + c.works.length, 0);
+  const statGallery = document.getElementById('statGallery');
+  const statIps = document.getElementById('statIps');
+  if (statGallery && galleryItems.length) statGallery.textContent = galleryItems.length;
+  if (statIps && galleryItems.length) statIps.textContent = new Set(galleryItems.map(x => x.ip)).size;
 
   const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
   const categoryCount = category => category === '全部' ? characters.length : characters.filter(c => c.category === category).length;
@@ -119,6 +124,7 @@
   }
 
   function renderThreeviewFilters() {
+    if (!threeviewFilters) return;
     const order = ['DeepSeek','GPT','Claude','Grok','Gemini','Kimi','GLM','Qwen','Seed / 豆包','MiniMax','Llama','Mistral','Perplexity','文心','JEV','Image 2','Codex'];
     const cats = ['全部', ...order.filter(cat => genderswapItems.some(x => x.categoryName === cat))];
     threeviewFilters.innerHTML = cats.map(cat => {
@@ -128,6 +134,7 @@
   }
 
   function renderThreeviewGrid() {
+    if (!threeviewGrid || !threeviewCount) return;
     const list = state.threeviewCategory === '全部' ? genderswapItems : genderswapItems.filter(x => x.categoryName === state.threeviewCategory);
     threeviewCount.textContent = `显示 ${list.length} / ${genderswapItems.length} 张`;
     threeviewGrid.innerHTML = list.map(item => {
@@ -144,6 +151,7 @@
   }
 
   function renderMemeFilters() {
+    if (!memeFilters) return;
     const order = ['全部','DeepSeek娘','GPT娘','Claude娘','GLM娘','Kimi娘','Gemini娘','StepFun娘','豆包娘'];
     const cats = order.filter(cat => cat === '全部' || aigengtuItems.some(x => x.category === cat));
     memeFilters.innerHTML = cats.map(cat => {
@@ -153,6 +161,7 @@
   }
 
   function renderMemeGrid() {
+    if (!memeGrid || !memeCount) return;
     const list = state.memeCategory === '全部' ? aigengtuItems : aigengtuItems.filter(x => x.category === state.memeCategory);
     memeCount.textContent = `显示 ${list.length} / ${aigengtuItems.length} 张`;
     memeGrid.innerHTML = list.map(item => `<button class="meme-card" data-creator-src="${esc(item.image)}" data-creator-caption="${esc(item.title)}" data-creator-source="${esc(item.source)}" data-creator-download="${esc(item.download || item.image)}" aria-label="查看大图：${esc(item.title)}">
@@ -161,6 +170,7 @@
   }
 
   function renderSupplements() {
+    if (!supplementGrid) return;
     supplementGrid.innerHTML = supplements.map(item => {
       const wide = item.width > item.height;
       return `<article class="supp-card ${wide ? 'wide' : ''}">
@@ -181,6 +191,7 @@
   }
 
   function renderCreators() {
+    if (!creatorGrid) return;
     creatorGrid.innerHTML = creators.map(c => {
       const images = c.images || [];
       const main = images[0];
@@ -297,7 +308,9 @@
   async function copyCredit(button) {
     const c = state.selected;
     if (!c) return;
-    const text = `${c.name}｜${c.brand}\n原案/来源：ZipZipPipe（蓝色大肥鱼 AI娘专题）\n${c.source}`;
+    const w = currentWork();
+    const credit = w.credit || c.profile?.sourceCredit || '见作品署名';
+    const text = `${c.name}｜${c.brand}\n署名：${credit}\n${w.source || c.source}`;
     try { await navigator.clipboard.writeText(text); button.textContent = '已复制 ✓'; setTimeout(() => button.textContent = '复制署名', 1600); }
     catch { button.textContent = '复制失败'; }
   }
@@ -327,21 +340,21 @@
     lightboxImage.src = '';
   }
 
-  creatorGrid.addEventListener('click', event => {
+  if (creatorGrid) creatorGrid.addEventListener('click', event => {
     const shot = event.target.closest('[data-creator-src]');
     if (!shot) return;
     event.preventDefault();
     openCreatorLightbox(shot);
   });
 
-  supplementGrid.addEventListener('click', event => {
+  if (supplementGrid) supplementGrid.addEventListener('click', event => {
     const shot = event.target.closest('[data-creator-src]');
     if (!shot) return;
     event.preventDefault();
     openCreatorLightbox(shot);
   });
 
-  memeFilters.addEventListener('click', event => {
+  if (memeFilters) memeFilters.addEventListener('click', event => {
     const btn = event.target.closest('[data-meme-cat]');
     if (!btn) return;
     state.memeCategory = btn.dataset.memeCat;
@@ -349,14 +362,14 @@
     renderMemeGrid();
   });
 
-  memeGrid.addEventListener('click', event => {
+  if (memeGrid) memeGrid.addEventListener('click', event => {
     const shot = event.target.closest('[data-creator-src]');
     if (!shot) return;
     event.preventDefault();
     openCreatorLightbox(shot);
   });
 
-  threeviewFilters.addEventListener('click', event => {
+  if (threeviewFilters) threeviewFilters.addEventListener('click', event => {
     const btn = event.target.closest('[data-threeview-cat]');
     if (!btn) return;
     state.threeviewCategory = btn.dataset.threeviewCat;
@@ -364,7 +377,7 @@
     renderThreeviewGrid();
   });
 
-  threeviewGrid.addEventListener('click', event => {
+  if (threeviewGrid) threeviewGrid.addEventListener('click', event => {
     const shot = event.target.closest('[data-creator-src]');
     if (!shot) return;
     event.preventDefault();
