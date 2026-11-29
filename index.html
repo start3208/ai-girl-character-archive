@@ -238,6 +238,13 @@ main{padding-top:72px}
 .creator-mini-links{display:flex;gap:12px;margin-top:10px;font-size:9px;color:#d8d4ca}
 .creator-mini-links a{border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:2px}
 .resource-sites{margin-top:18px;display:grid;grid-template-columns:1fr;gap:14px}
+.source-index-row{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:24px;padding:20px 2px 0;border-top:1px solid rgba(63,109,246,.14)}
+.source-index-label span{display:block;font-size:8px;letter-spacing:.16em;color:var(--blue);font-weight:900;margin-bottom:3px}
+.source-index-label b{font-size:13px;color:var(--ink)}
+.source-index-links{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}
+.source-index-links a{padding:7px 10px;border:1px solid rgba(16,34,31,.1);border-radius:999px;background:rgba(255,255,255,.54);font-size:9px;font-weight:700;color:var(--muted);transition:.2s}
+.source-index-links a:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+@media(max-width:760px){.source-index-row{display:block}.source-index-links{justify-content:flex-start;margin-top:10px}}
 .resource-card{position:relative;overflow:hidden;display:grid;grid-template-columns:1.2fr .8fr;gap:22px;padding:22px;border:1px solid rgba(255,255,255,.16);border-radius:20px;background:linear-gradient(135deg,rgba(79,108,255,.16),rgba(255,255,255,.045) 55%,rgba(241,79,63,.12));transition:.3s}
 .resource-card:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.34)}
 .resource-card::after{content:"鲸";position:absolute;right:18px;bottom:-35px;font-family:var(--serif);font-size:150px;font-weight:900;color:rgba(255,255,255,.035);pointer-events:none}
@@ -548,6 +555,16 @@ main{padding-top:64px}
     </div>
     <div class="source-grid" id="creatorGrid"></div>
     <div class="resource-sites" id="resourceSites"></div>
+    <div class="source-index-row">
+      <div class="source-index-label"><span>RELATED ARCHIVES</span><b>相关档案与来源</b></div>
+      <nav class="source-index-links" aria-label="相关档案与来源">
+        <a href="https://space.bilibili.com/4168597" target="_blank" rel="noopener">ZipZipPipe ↗</a>
+        <a href="https://xn--pssy23gqgbz2d718b.com/topics/zipzippipe" target="_blank" rel="noopener">蓝色大肥鱼专题 ↗</a>
+        <a href="https://aigengtu.com/" target="_blank" rel="noopener">梗鲸资料站 ↗</a>
+        <a href="gallery.html">图鉴大全 →</a>
+        <a href="gallery.html">高清图下载 →</a>
+      </nav>
+    </div>
   </div>
 </section>
 
@@ -558,7 +575,7 @@ main{padding-top:64px}
     </div>
   </section>
 </main>
-<footer><div class="wrap footer-inner"><span>AI娘档案 · Community Visual Index · 2026</span><div class="footer-links"><a href="https://space.bilibili.com/4168597" target="_blank" rel="noopener">ZipZipPipe</a><a href="https://xn--pssy23gqgbz2d718b.com/topics/zipzippipe" target="_blank" rel="noopener">蓝色大肥鱼专题</a><a href="https://aigengtu.com/" target="_blank" rel="noopener">梗鲸资料站</a><a href="gallery.html">图鉴大全</a><a href="assets/AI娘人设图鉴_原图包.zip" download>原图包</a></div></div></footer>
+<footer><div class="wrap footer-inner"><span>AI娘档案 · Community Visual Index · 2026</span><span>角色二创资料索引 · 来源与授权以原帖为准</span></div></footer>
 <button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
 <div class="modal" id="detailModal" aria-hidden="true">
   <div class="modal-shell" role="dialog" aria-modal="true" aria-labelledby="modalName">
