@@ -103,7 +103,12 @@
   }
 
   function renderLineup() {
-    const items = [...lineup, ...lineup].map((src, i) => `<a class="lineup-item" href="https://www.bilibili.com/opus/1233069202138464289" target="_blank" rel="noopener" aria-label="打开画师原动态第 ${(i % lineup.length) + 1} 张图"><img src="${esc(src)}" alt="ZipZipPipe AI娘原动态第 ${(i % lineup.length) + 1} 张" loading="lazy"></a>`).join('');
+    const source = lineup.length ? lineup : [];
+    const items = [...source, ...source].map((item, i) => {
+      const name = item.name || `角色 ${(i % source.length) + 1}`;
+      const thumb = item.image || item;
+      return `<a class="lineup-item" href="#archive" data-focus="${esc(item.id || '')}" aria-label="打开 ${esc(name)} 档案" title="${esc(name)} · ${esc(item.category || '')}"><img src="${esc(thumb)}" alt="${esc(name)}" loading="lazy"></a>`;
+    }).join('');
     lineupTrack.innerHTML = items;
   }
 
@@ -397,6 +402,13 @@
     event.preventDefault();
     openCharacter(el.dataset.focus);
   }));
+
+  lineupTrack.addEventListener('click', event => {
+    const item = event.target.closest('[data-focus]');
+    if (!item || !item.dataset.focus) return;
+    event.preventDefault();
+    openCharacter(item.dataset.focus);
+  });
 
   document.getElementById('prevWork').addEventListener('click', () => stepWork(-1));
   document.getElementById('nextWork').addEventListener('click', () => stepWork(1));

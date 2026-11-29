@@ -2109,6 +2109,414 @@ window.AI_CHARACTERS = [
       "note": "“模仿官方表情包”来自作品说明；偶像、舞台感属于视觉演绎。",
       "source": "https://xn--pssy23gqgzbz2d718b.com/characters/stepfun"
     }
+  },
+  {
+    "id": "wenxin",
+    "name": "文心娘",
+    "en": "ERNIE",
+    "category": "国产模型",
+    "brand": "百度 · 文心一言",
+    "subtitle": "蓝方块书卷少女",
+    "accent": "#467ee8",
+    "palette": [
+      "#467ee8",
+      "#eef4ff",
+      "#a18be8"
+    ],
+    "tags": [
+      "蓝色方块发夹",
+      "中式衣裙",
+      "长文本"
+    ],
+    "one": "从蓝色方块图标里长出来的书卷系少女。",
+    "design": "深蓝长发、蓝色方块发夹与中式衣裙；三视图保留清晰的正面、侧面和背面结构。",
+    "vibe": "安静、耐心，像在长文里慢慢找答案。",
+    "quote": "",
+    "image": "assets/genderswap/generic-wenxin.webp",
+    "thumb": "assets/genderswap/generic-wenxin.webp",
+    "cover": "assets/genderswap/generic-wenxin.webp",
+    "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin",
+    "works": [
+      {
+        "title": "文心娘 · 角色三视图",
+        "summary": "GenderSwapAI 收录的文心娘三视图。",
+        "image": "assets/genderswap/generic-wenxin.webp",
+        "thumb": "assets/genderswap/generic-wenxin.webp",
+        "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin",
+        "url": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin",
+        "slug": "external-文心娘 · 角色三视图",
+        "credit": "GenderSwapAI（AI 制作）",
+        "license": "未标注 / 以原帖为准",
+        "licenseUrl": "",
+        "download": "assets/genderswap/generic-wenxin.webp"
+      }
+    ],
+    "profile": {
+      "kind": "视觉演绎",
+      "archetype": "蓝方块书卷系 / 长文阅读者",
+      "personality": [
+        "安静",
+        "耐心",
+        "书卷气",
+        "条理"
+      ],
+      "behavior": [
+        "遇到长问题会先整理段落，再慢慢给出结论。",
+        "喜欢蓝色方块发夹和中式衣裙，视觉上比同组角色更内敛。"
+      ],
+      "speech": "",
+      "relations": "与 GLM、Kimi 同属长文 / 书院组。",
+      "note": "文心娘目前以图鉴整理和视觉演绎为主，未找到稳定统一的社区口癖。",
+      "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin"
+    }
+  },
+  {
+    "id": "muse",
+    "name": "Muse娘",
+    "en": "Muse",
+    "category": "搜索与创作",
+    "brand": "AI 创作平台 · Muse",
+    "subtitle": "写作缪斯",
+    "accent": "#7b70db",
+    "palette": [
+      "#7b70db",
+      "#eef1ff",
+      "#f5f2eb"
+    ],
+    "tags": [
+      "提灯",
+      "白狐耳",
+      "故事书"
+    ],
+    "one": "把故事书与提灯穿在身上的写作缪斯。",
+    "design": "白色狐耳、提灯与长外套；像从故事书里走出来的写作精灵，主要作为创作灵感角色出现。",
+    "vibe": "安静、灵感型，喜欢先给意象再给答案。",
+    "quote": "Muse娘",
+    "image": "assets/supplement/muse.webp",
+    "thumb": "assets/supplement/muse.webp",
+    "cover": "assets/supplement/muse.webp",
+    "source": "https://www.bilibili.com/opus/1275718047036866562",
+    "works": [
+      {
+        "title": "Muse娘 · OPUS 补遗",
+        "summary": "白色狐耳、提灯与长外套；像从故事书里走出来的写作精灵，主要作为创作灵感角色出现。",
+        "image": "assets/supplement/muse.webp",
+        "thumb": "assets/supplement/muse.webp",
+        "source": "https://www.bilibili.com/opus/1275718047036866562",
+        "url": "https://www.bilibili.com/opus/1275718047036866562",
+        "slug": "external-Muse娘 · OPUS 补遗",
+        "credit": "ZipZipPipe",
+        "license": "未标注 / 以原帖为准",
+        "licenseUrl": "",
+        "download": "assets/supplement/muse.webp"
+      }
+    ],
+    "profile": {
+      "kind": "视觉演绎",
+      "archetype": "创作用具拟人 / 角色档案",
+      "personality": [
+        "安静",
+        "灵感",
+        "工具感"
+      ],
+      "behavior": [
+        "以道具和产品定位建立识别，暂未形成稳定社区口癖。"
+      ],
+      "speech": "",
+      "relations": "与同一来源的 AI 工具角色同组。",
+      "note": "Muse 目前更像创作工具拟人，社区性格尚未定稿。",
+      "source": "https://www.bilibili.com/opus/1275718047036866562"
+    }
+  },
+  {
+    "id": "suno",
+    "name": "Suno娘",
+    "en": "Suno",
+    "category": "搜索与创作",
+    "brand": "AI 音乐平台 · Suno",
+    "subtitle": "舞台系音乐制作人",
+    "accent": "#a64d8f",
+    "palette": [
+      "#a64d8f",
+      "#eef1ff",
+      "#f5f2eb"
+    ],
+    "tags": [
+      "耳机",
+      "火焰裙摆",
+      "舞台"
+    ],
+    "one": "把声音做成舞台的 AI 音乐制作人。",
+    "design": "黑紫短发、耳机与火焰般的裙摆，整体是强烈的舞台表演感。",
+    "vibe": "外放、节奏感强，像随时准备试听下一段旋律。",
+    "quote": "Suno娘",
+    "image": "assets/supplement/suno.webp",
+    "thumb": "assets/supplement/suno.webp",
+    "cover": "assets/supplement/suno.webp",
+    "source": "https://www.bilibili.com/opus/1271629650487935008",
+    "works": [
+      {
+        "title": "Suno娘 · OPUS 补遗",
+        "summary": "黑紫短发、耳机与火焰般的裙摆，整体是强烈的舞台表演感。",
+        "image": "assets/supplement/suno.webp",
+        "thumb": "assets/supplement/suno.webp",
+        "source": "https://www.bilibili.com/opus/1271629650487935008",
+        "url": "https://www.bilibili.com/opus/1271629650487935008",
+        "slug": "external-Suno娘 · OPUS 补遗",
+        "credit": "ZipZipPipe",
+        "license": "未标注 / 以原帖为准",
+        "licenseUrl": "",
+        "download": "assets/supplement/suno.webp"
+      }
+    ],
+    "profile": {
+      "kind": "视觉演绎",
+      "archetype": "创作用具拟人 / 角色档案",
+      "personality": [
+        "安静",
+        "灵感",
+        "工具感"
+      ],
+      "behavior": [
+        "以道具和产品定位建立识别，暂未形成稳定社区口癖。"
+      ],
+      "speech": "",
+      "relations": "与同一来源的 AI 工具角色同组。",
+      "note": "Suno 的性格以舞台视觉和音乐产品定位演绎为主。",
+      "source": "https://www.bilibili.com/opus/1271629650487935008"
+    }
+  },
+  {
+    "id": "github-copilot",
+    "name": "GitHub Copilot娘",
+    "en": "GitHub Copilot",
+    "category": "开发工具",
+    "brand": "GitHub · Copilot",
+    "subtitle": "代码副驾",
+    "accent": "#6560c8",
+    "palette": [
+      "#6560c8",
+      "#eef1ff",
+      "#f5f2eb"
+    ],
+    "tags": [
+      "护目镜",
+      "飞行夹克",
+      "耳机"
+    ],
+    "one": "坐在代码副驾位上的飞行系助手。",
+    "design": "紫色飞行夹克、护目镜与耳机，视觉上像随时准备起飞写代码。",
+    "vibe": "行动快、辅助型，擅长在别人的项目里补上下一段代码。",
+    "quote": "GitHub Copilot",
+    "image": "assets/supplement/github-copilot.webp",
+    "thumb": "assets/supplement/github-copilot.webp",
+    "cover": "assets/supplement/github-copilot.webp",
+    "source": "https://www.bilibili.com/opus/1258988140077514757",
+    "works": [
+      {
+        "title": "GitHub Copilot娘 · OPUS 补遗",
+        "summary": "紫色飞行夹克、护目镜与耳机，视觉上像随时准备起飞写代码。",
+        "image": "assets/supplement/github-copilot.webp",
+        "thumb": "assets/supplement/github-copilot.webp",
+        "source": "https://www.bilibili.com/opus/1258988140077514757",
+        "url": "https://www.bilibili.com/opus/1258988140077514757",
+        "slug": "external-GitHub Copilot娘 · OPUS 补遗",
+        "credit": "ZipZipPipe",
+        "license": "未标注 / 以原帖为准",
+        "licenseUrl": "",
+        "download": "assets/supplement/github-copilot.webp"
+      }
+    ],
+    "profile": {
+      "kind": "视觉演绎",
+      "archetype": "创作用具拟人 / 角色档案",
+      "personality": [
+        "安静",
+        "灵感",
+        "工具感"
+      ],
+      "behavior": [
+        "以道具和产品定位建立识别，暂未形成稳定社区口癖。"
+      ],
+      "speech": "",
+      "relations": "与同一来源的 AI 工具角色同组。",
+      "note": "GitHub Copilot 的性格主要来自产品定位，非官方角色设定。",
+      "source": "https://www.bilibili.com/opus/1258988140077514757"
+    }
+  },
+  {
+    "id": "ms-copilot",
+    "name": "Microsoft Copilot娘",
+    "en": "Microsoft Copilot",
+    "category": "搜索与创作",
+    "brand": "Microsoft · Copilot",
+    "subtitle": "全能助理",
+    "accent": "#5d95df",
+    "palette": [
+      "#5d95df",
+      "#eef1ff",
+      "#f5f2eb"
+    ],
+    "tags": [
+      "彩虹全息",
+      "发光鞋",
+      "多工具"
+    ],
+    "one": "把多个工具接进一件全息外套的全能助理。",
+    "design": "彩虹渐变长发与全息外套，发光鞋强调多模态、多入口的助理形象。",
+    "vibe": "亲和、连接型，习惯把不同工具串成一条工作流。",
+    "quote": "Microsoft Copilot",
+    "image": "assets/supplement/ms-copilot.webp",
+    "thumb": "assets/supplement/ms-copilot.webp",
+    "cover": "assets/supplement/ms-copilot.webp",
+    "source": "https://www.bilibili.com/opus/1258535892903002133",
+    "works": [
+      {
+        "title": "Microsoft Copilot娘 · OPUS 补遗",
+        "summary": "彩虹渐变长发与全息外套，发光鞋强调多模态、多入口的助理形象。",
+        "image": "assets/supplement/ms-copilot.webp",
+        "thumb": "assets/supplement/ms-copilot.webp",
+        "source": "https://www.bilibili.com/opus/1258535892903002133",
+        "url": "https://www.bilibili.com/opus/1258535892903002133",
+        "slug": "external-Microsoft Copilot娘 · OPUS 补遗",
+        "credit": "ZipZipPipe",
+        "license": "未标注 / 以原帖为准",
+        "licenseUrl": "",
+        "download": "assets/supplement/ms-copilot.webp"
+      }
+    ],
+    "profile": {
+      "kind": "视觉演绎",
+      "archetype": "创作用具拟人 / 角色档案",
+      "personality": [
+        "安静",
+        "灵感",
+        "工具感"
+      ],
+      "behavior": [
+        "以道具和产品定位建立识别，暂未形成稳定社区口癖。"
+      ],
+      "speech": "",
+      "relations": "与同一来源的 AI 工具角色同组。",
+      "note": "Microsoft Copilot 属于工具拟人，当前以视觉演绎为主。",
+      "source": "https://www.bilibili.com/opus/1258535892903002133"
+    }
+  },
+  {
+    "id": "lobehub",
+    "name": "LobeHub娘",
+    "en": "LobeHub",
+    "category": "开发工具",
+    "brand": "LobeHub · Agent 工作台",
+    "subtitle": "Agent 工作台向导",
+    "accent": "#7e5bd4",
+    "palette": [
+      "#7e5bd4",
+      "#eef1ff",
+      "#f5f2eb"
+    ],
+    "tags": [
+      "紫黑长裙",
+      "界面感",
+      "多模型"
+    ],
+    "one": "把多个模型接进同一张工作台的向导。",
+    "design": "紫黑界面感长裙与未来感配饰，像 Agent 与模型之间的连接层。",
+    "vibe": "冷静、组织型，喜欢把分散的模型与工具排成一张桌面。",
+    "quote": "lobehub娘",
+    "image": "assets/supplement/lobehub.webp",
+    "thumb": "assets/supplement/lobehub.webp",
+    "cover": "assets/supplement/lobehub.webp",
+    "source": "https://www.bilibili.com/opus/1257825333538717705",
+    "works": [
+      {
+        "title": "LobeHub娘 · OPUS 补遗",
+        "summary": "紫黑界面感长裙与未来感配饰，像 Agent 与模型之间的连接层。",
+        "image": "assets/supplement/lobehub.webp",
+        "thumb": "assets/supplement/lobehub.webp",
+        "source": "https://www.bilibili.com/opus/1257825333538717705",
+        "url": "https://www.bilibili.com/opus/1257825333538717705",
+        "slug": "external-LobeHub娘 · OPUS 补遗",
+        "credit": "ZipZipPipe",
+        "license": "未标注 / 以原帖为准",
+        "licenseUrl": "",
+        "download": "assets/supplement/lobehub.webp"
+      }
+    ],
+    "profile": {
+      "kind": "视觉演绎",
+      "archetype": "创作用具拟人 / 角色档案",
+      "personality": [
+        "安静",
+        "灵感",
+        "工具感"
+      ],
+      "behavior": [
+        "以道具和产品定位建立识别，暂未形成稳定社区口癖。"
+      ],
+      "speech": "",
+      "relations": "与同一来源的 AI 工具角色同组。",
+      "note": "LobeHub 的性格依据产品定位与造型做视觉演绎。",
+      "source": "https://www.bilibili.com/opus/1257825333538717705"
+    }
+  },
+  {
+    "id": "jev",
+    "name": "JEV娘",
+    "en": "JEV",
+    "category": "搜索与创作",
+    "brand": "TypeSafe AI · JEV",
+    "subtitle": "持天平的裁判者",
+    "accent": "#5b467e",
+    "palette": [
+      "#5b467e",
+      "#eef1ff",
+      "#f5f2eb"
+    ],
+    "tags": [
+      "天平",
+      "封口荆棘",
+      "裁判袍"
+    ],
+    "one": "只做判断、不写长文的类型化裁判者。",
+    "design": "黑紫长袍、天平与封住口的荆棘，强调判断、概率与边界，而不是生成文本。",
+    "vibe": "克制、审慎，回答前先校准概率。",
+    "quote": "JEV娘",
+    "image": "assets/supplement/jev.webp",
+    "thumb": "assets/supplement/jev.webp",
+    "cover": "assets/supplement/jev.webp",
+    "source": "https://www.bilibili.com/opus/1253808555541135367",
+    "works": [
+      {
+        "title": "JEV娘 · OPUS 补遗",
+        "summary": "黑紫长袍、天平与封住口的荆棘，强调判断、概率与边界，而不是生成文本。",
+        "image": "assets/supplement/jev.webp",
+        "thumb": "assets/supplement/jev.webp",
+        "source": "https://www.bilibili.com/opus/1253808555541135367",
+        "url": "https://www.bilibili.com/opus/1253808555541135367",
+        "slug": "external-JEV娘 · OPUS 补遗",
+        "credit": "ZipZipPipe",
+        "license": "未标注 / 以原帖为准",
+        "licenseUrl": "",
+        "download": "assets/supplement/jev.webp"
+      }
+    ],
+    "profile": {
+      "kind": "视觉演绎",
+      "archetype": "创作用具拟人 / 角色档案",
+      "personality": [
+        "安静",
+        "灵感",
+        "工具感"
+      ],
+      "behavior": [
+        "以道具和产品定位建立识别，暂未形成稳定社区口癖。"
+      ],
+      "speech": "",
+      "relations": "与同一来源的 AI 工具角色同组。",
+      "note": "JEV 是决策模型拟人，角色性格来自技术本体与道具设计。",
+      "source": "https://www.bilibili.com/opus/1253808555541135367"
+    }
   }
 ];
 
@@ -2308,15 +2716,262 @@ window.AI_CREATORS = [
 ];
 
 window.AI_LINEUP = [
-  "assets/lineup/lineup-01.webp",
-  "assets/lineup/lineup-02.webp",
-  "assets/lineup/lineup-03.webp",
-  "assets/lineup/lineup-04.webp",
-  "assets/lineup/lineup-05.webp",
-  "assets/lineup/lineup-06.webp",
-  "assets/lineup/lineup-07.webp",
-  "assets/lineup/lineup-08.webp",
-  "assets/lineup/lineup-09.webp"
+  {
+    "image": "assets/cards/glm202610170001.webp",
+    "full": "assets/full/glm202610170001.webp",
+    "name": "GLM娘",
+    "category": "国产模型",
+    "id": "glm",
+    "source": "https://www.bilibili.com/opus/1239259160558698497"
+  },
+  {
+    "image": "assets/cards/gpt202610170006.webp",
+    "full": "assets/full/gpt202610170006.webp",
+    "name": "GPT娘",
+    "category": "国际模型",
+    "id": "gpt",
+    "source": "https://www.bilibili.com/opus/1238613841710940181"
+  },
+  {
+    "image": "assets/cards/deepseek202610170005.webp",
+    "full": "assets/full/deepseek202610170005.webp",
+    "name": "DeepSeek娘",
+    "category": "国产模型",
+    "id": "deepseek",
+    "source": "https://www.bilibili.com/opus/1207046545083465747"
+  },
+  {
+    "image": "assets/cards/qwen202610170001.webp",
+    "full": "assets/full/qwen202610170001.webp",
+    "name": "Qwen娘",
+    "category": "国产模型",
+    "id": "qwen",
+    "source": "https://www.bilibili.com/opus/1239583108485873687"
+  },
+  {
+    "image": "assets/cards/kimi202610170001.webp",
+    "full": "assets/full/kimi202610170001.webp",
+    "name": "Kimi娘",
+    "category": "国产模型",
+    "id": "kimi",
+    "source": "https://www.bilibili.com/opus/1238972892433088535"
+  },
+  {
+    "image": "assets/cards/doubao202610170001.webp",
+    "full": "assets/full/doubao202610170001.webp",
+    "name": "豆包娘",
+    "category": "国产模型",
+    "id": "doubao",
+    "source": "https://www.bilibili.com/opus/1240293504667615233"
+  },
+  {
+    "image": "assets/cards/minimax202610170001.webp",
+    "full": "assets/full/minimax202610170001.webp",
+    "name": "MiniMax娘",
+    "category": "国产模型",
+    "id": "minimax",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/minimax"
+  },
+  {
+    "image": "assets/cards/grok202610170001.webp",
+    "full": "assets/full/grok202610170001.webp",
+    "name": "Grok娘",
+    "category": "国际模型",
+    "id": "grok",
+    "source": "https://www.bilibili.com/opus/1242345863367360520"
+  },
+  {
+    "image": "assets/cards/gemini202610170002.webp",
+    "full": "assets/full/gemini202610170002.webp",
+    "name": "Gemini娘",
+    "category": "国际模型",
+    "id": "gemini",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/gemini"
+  },
+  {
+    "image": "assets/gemma/cards/05.webp",
+    "full": "assets/gemma/05.webp",
+    "name": "Gemma娘",
+    "category": "国际模型",
+    "id": "gemma",
+    "source": "https://www.bilibili.com/opus/1275850190271545346"
+  },
+  {
+    "image": "assets/cards/claude202610030001.webp",
+    "full": "assets/full/claude202610030001.webp",
+    "name": "Claude娘",
+    "category": "国际模型",
+    "id": "claude",
+    "source": "https://www.bilibili.com/opus/1239937623660691478"
+  },
+  {
+    "image": "assets/cards/mistral202610170001.webp",
+    "full": "assets/full/mistral202610170001.webp",
+    "name": "Mistral娘",
+    "category": "国际模型",
+    "id": "mistral",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/mistral"
+  },
+  {
+    "image": "assets/cards/llama202610170001.webp",
+    "full": "assets/full/llama202610170001.webp",
+    "name": "Llama娘",
+    "category": "国际模型",
+    "id": "llama",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/llama"
+  },
+  {
+    "image": "assets/cards/perplexity202610170001.webp",
+    "full": "assets/full/perplexity202610170001.webp",
+    "name": "Perplexity娘",
+    "category": "搜索与创作",
+    "id": "perplexity",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/perplexity"
+  },
+  {
+    "image": "assets/cards/rwkv202610170001.webp",
+    "full": "assets/full/rwkv202610170001.webp",
+    "name": "RWKV娘",
+    "category": "国产模型",
+    "id": "rwkv",
+    "source": "https://www.bilibili.com/opus/1240456717734510599"
+  },
+  {
+    "image": "assets/cards/hunyuan202610170001.webp",
+    "full": "assets/full/hunyuan202610170001.webp",
+    "name": "混元HY娘",
+    "category": "国产模型",
+    "id": "hunyuan",
+    "source": "https://www.bilibili.com/opus/1242184338245681157"
+  },
+  {
+    "image": "assets/cards/git202610170001.webp",
+    "full": "assets/full/git202610170001.webp",
+    "name": "GitHub娘",
+    "category": "开发工具",
+    "id": "github",
+    "source": "https://www.bilibili.com/opus/1237770103999692803"
+  },
+  {
+    "image": "assets/cards/git202610170002.webp",
+    "full": "assets/full/git202610170002.webp",
+    "name": "GitLab娘",
+    "category": "开发工具",
+    "id": "gitlab",
+    "source": "https://www.bilibili.com/opus/1237770103999692803"
+  },
+  {
+    "image": "assets/cards/git202610170003.webp",
+    "full": "assets/full/git202610170003.webp",
+    "name": "Gitee娘",
+    "category": "开发工具",
+    "id": "gitee",
+    "source": "https://www.bilibili.com/opus/1237770103999692803"
+  },
+  {
+    "image": "assets/cards/novelai202610170001.webp",
+    "full": "assets/full/novelai202610170001.webp",
+    "name": "NovelAI娘",
+    "category": "搜索与创作",
+    "id": "novelai",
+    "source": "https://www.bilibili.com/opus/1243825685770797113"
+  },
+  {
+    "image": "assets/cards/huggingface202610170001.webp",
+    "full": "assets/full/huggingface202610170001.webp",
+    "name": "Hugging Face娘",
+    "category": "搜索与创作",
+    "id": "huggingface",
+    "source": "https://www.bilibili.com/opus/1246404332576833541"
+  },
+  {
+    "image": "assets/cards/zcode202610170001.webp",
+    "full": "assets/full/zcode202610170001.webp",
+    "name": "Zcode娘",
+    "category": "开发工具",
+    "id": "zcode",
+    "source": "https://www.bilibili.com/opus/1240327263126290448"
+  },
+  {
+    "image": "assets/cards/opencode202610170001.webp",
+    "full": "assets/full/opencode202610170001.webp",
+    "name": "OpenCode娘",
+    "category": "开发工具",
+    "id": "opencode",
+    "source": "https://www.bilibili.com/opus/1236803362705375305"
+  },
+  {
+    "image": "assets/cards/mimo202611180001.webp",
+    "full": "assets/full/mimo202611180001.webp",
+    "name": "MiMo娘",
+    "category": "国产模型",
+    "id": "mimo",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/mimo"
+  },
+  {
+    "image": "assets/cards/stepfun202609210001.webp",
+    "full": "assets/full/stepfun202609210001.webp",
+    "name": "Stepfun娘",
+    "category": "国产模型",
+    "id": "stepfun",
+    "source": "https://www.bilibili.com/opus/1250303372583501829?spm_id_from=333.1387.0.0"
+  },
+  {
+    "image": "assets/genderswap/generic-wenxin.webp",
+    "full": "assets/genderswap/generic-wenxin.webp",
+    "name": "文心娘",
+    "category": "国产模型",
+    "id": "wenxin",
+    "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin"
+  },
+  {
+    "image": "assets/supplement/muse.webp",
+    "full": "assets/supplement/muse.webp",
+    "name": "Muse娘",
+    "category": "搜索与创作",
+    "id": "muse",
+    "source": "https://www.bilibili.com/opus/1275718047036866562"
+  },
+  {
+    "image": "assets/supplement/suno.webp",
+    "full": "assets/supplement/suno.webp",
+    "name": "Suno娘",
+    "category": "搜索与创作",
+    "id": "suno",
+    "source": "https://www.bilibili.com/opus/1271629650487935008"
+  },
+  {
+    "image": "assets/supplement/github-copilot.webp",
+    "full": "assets/supplement/github-copilot.webp",
+    "name": "GitHub Copilot娘",
+    "category": "开发工具",
+    "id": "github-copilot",
+    "source": "https://www.bilibili.com/opus/1258988140077514757"
+  },
+  {
+    "image": "assets/supplement/ms-copilot.webp",
+    "full": "assets/supplement/ms-copilot.webp",
+    "name": "Microsoft Copilot娘",
+    "category": "搜索与创作",
+    "id": "ms-copilot",
+    "source": "https://www.bilibili.com/opus/1258535892903002133"
+  },
+  {
+    "image": "assets/supplement/lobehub.webp",
+    "full": "assets/supplement/lobehub.webp",
+    "name": "LobeHub娘",
+    "category": "开发工具",
+    "id": "lobehub",
+    "source": "https://www.bilibili.com/opus/1257825333538717705"
+  },
+  {
+    "image": "assets/supplement/jev.webp",
+    "full": "assets/supplement/jev.webp",
+    "name": "JEV娘",
+    "category": "搜索与创作",
+    "id": "jev",
+    "source": "https://www.bilibili.com/opus/1253808555541135367"
+  }
 ];
 
 window.AI_SUPPLEMENTS = {
