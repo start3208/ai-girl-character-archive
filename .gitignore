@@ -1,0 +1,58 @@
+# Browser/debug artifacts
+.edge-debug/
+.edge-debug2/
+bili_opus_imgs/
+temp_model_muses/
+creator_candidates/
+genderswap_pages/
+__pycache__/
+
+# Downloaded source pages and temporary probes
+char_*.html
+https___*.html
+space_*.html
+search_*.html
+work_glm*.html
+aigengtu*.html
+genderswap*.html
+cnmeme_home.html
+cnmeme_robots.txt
+cnmeme_sitemap.xml
+bili_opus_list.html
+creator_shangshan.html
+aigengtu_persona.js
+bili_space_index.js
+persona_js_snippet.txt
+new_opus_text.txt
+
+# Temporary previews / contact sheets
+preview_*.png
+redesign_*.png
+*_preview*.png
+modal_*.png
+ds_*.png
+gemma_*.jpg
+gemma_*.png
+genderswap_contact.jpg
+supplement_contact.jpg
+aigengtu_contact.jpg
+creator_contact.jpg
+*_contact.jpg
+contact_*.jpg
+creator_pic_*.jpg
+
+# Raw scrape JSON at repository root (curated data lives in /data)
+/bili_*.json
+/probe_*.json
+/opus_feed_page1.json
+/new_opus.json
+/mingyue_opus.json
+/cnmeme_*.json
+
+# Generated archive exceeds GitHub's 100 MB per-file limit
+/assets/AI娘人设图鉴_原图包.zip
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store

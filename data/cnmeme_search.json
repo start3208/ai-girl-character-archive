@@ -1,0 +1,2595 @@
+{
+  "极其猫": [
+    {
+      "slug": "极其猫",
+      "title": "极其猫",
+      "summary": "来源 「极其猫」是中文圈对 Gemini （Google 的大模型）的二创拟人昵称之一。 Gemini 的拟人形象主流是 猫娘 （图标是四色的，所以又常被叫「彩虹猫娘」）；「极其猫」是另一条谐音线：Gemini 说话爱用「…",
+      "tags": [
+        "AI",
+        "拟人",
+        "二创",
+        "梗",
+        "谐音梗"
+      ],
+      "aliases": [
+        "机器猫",
+        "彩虹猫娘",
+        "Gemini猫娘"
+      ],
+      "keywords": [
+        "Gemini",
+        "吉米奈",
+        "猫娘",
+        "拟人",
+        "二创",
+        "谐音梗",
+        "机器猫",
+        "AI拟人",
+        "极其"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-25T13:56:13.334201+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "grok雌小鬼",
+      "title": "Grok雌小鬼",
+      "summary": "来源 「Grok雌小鬼」是中文圈对 Grok （马斯克旗下 xAI 的大模型）的二创拟人形象： 金色双马尾、毒舌、傲娇的雌小鬼 。三部分各有来处： 金色双马尾 ——对应马斯克系那套视觉审美；xAI 曾上线付费「伴侣」角色…",
+      "tags": [
+        "AI",
+        "拟人",
+        "二创",
+        "梗",
+        "雌小鬼"
+      ],
+      "aliases": [
+        "Grok娘",
+        "金发雌小鬼"
+      ],
+      "keywords": [
+        "Grok",
+        "xAI",
+        "马斯克",
+        "雌小鬼",
+        "拟人",
+        "二创",
+        "毒舌",
+        "傲娇",
+        "AI拟人"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-21T16:43:20.822919+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "防御龙",
+      "title": "防御龙",
+      "summary": "来源 「防御龙」是中文圈对 ChatGPT 的二创拟人称谓，具体起源尚不明确。名字由两半拼成： 防御 ＝说话不说满、疯狂叠甲、遇事先给自己加免责； 龙 ＝在部分 GPT 拟人二创中，常见形象是龙娘。四点属性常被这样对应：…",
+      "tags": [
+        "AI",
+        "拟人",
+        "二创",
+        "梗",
+        "网络用语"
+      ],
+      "aliases": [
+        "防御型龙娘"
+      ],
+      "keywords": [
+        "ChatGPT",
+        "拟人",
+        "二创",
+        "叠甲",
+        "龙娘",
+        "AI拟人"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-21T16:31:23.197527+00:00",
+      "source_video": null
+    }
+  ],
+  "Grok": [
+    {
+      "slug": "北美大豆包",
+      "title": "北美大豆包",
+      "summary": "来源 「北美大豆包」是中文互联网给美国大模型起的一个贬意外号：把美国厂商的 AI 和字节跳动的「豆包」并在一起，说它俩一个毛病——先摆态度、再说车轱辘话，一边道歉一边答错，铺垫半天给不出干货。据网络讨论，2026 年年中，…",
+      "tags": [
+        "AI",
+        "梗",
+        "外号"
+      ],
+      "aliases": [
+        "美国豆包",
+        "北美豆包",
+        "美国大豆包"
+      ],
+      "keywords": [
+        "北美大豆包",
+        "美国豆包",
+        "Gemini",
+        "Grok",
+        "豆包",
+        "外号",
+        "AI拟人"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-27T03:44:03.410002+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "极其猫",
+      "title": "极其猫",
+      "summary": "来源 「极其猫」是中文圈对 Gemini （Google 的大模型）的二创拟人昵称之一。 Gemini 的拟人形象主流是 猫娘 （图标是四色的，所以又常被叫「彩虹猫娘」）；「极其猫」是另一条谐音线：Gemini 说话爱用「…",
+      "tags": [
+        "AI",
+        "拟人",
+        "二创",
+        "梗",
+        "谐音梗"
+      ],
+      "aliases": [
+        "机器猫",
+        "彩虹猫娘",
+        "Gemini猫娘"
+      ],
+      "keywords": [
+        "Gemini",
+        "吉米奈",
+        "猫娘",
+        "拟人",
+        "二创",
+        "谐音梗",
+        "机器猫",
+        "AI拟人",
+        "极其"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-25T13:56:13.334201+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "grok雌小鬼",
+      "title": "Grok雌小鬼",
+      "summary": "来源 「Grok雌小鬼」是中文圈对 Grok （马斯克旗下 xAI 的大模型）的二创拟人形象： 金色双马尾、毒舌、傲娇的雌小鬼 。三部分各有来处： 金色双马尾 ——对应马斯克系那套视觉审美；xAI 曾上线付费「伴侣」角色…",
+      "tags": [
+        "AI",
+        "拟人",
+        "二创",
+        "梗",
+        "雌小鬼"
+      ],
+      "aliases": [
+        "Grok娘",
+        "金发雌小鬼"
+      ],
+      "keywords": [
+        "Grok",
+        "xAI",
+        "马斯克",
+        "雌小鬼",
+        "拟人",
+        "二创",
+        "毒舌",
+        "傲娇",
+        "AI拟人"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-21T16:43:20.822919+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "防御龙",
+      "title": "防御龙",
+      "summary": "来源 「防御龙」是中文圈对 ChatGPT 的二创拟人称谓，具体起源尚不明确。名字由两半拼成： 防御 ＝说话不说满、疯狂叠甲、遇事先给自己加免责； 龙 ＝在部分 GPT 拟人二创中，常见形象是龙娘。四点属性常被这样对应：…",
+      "tags": [
+        "AI",
+        "拟人",
+        "二创",
+        "梗",
+        "网络用语"
+      ],
+      "aliases": [
+        "防御型龙娘"
+      ],
+      "keywords": [
+        "ChatGPT",
+        "拟人",
+        "二创",
+        "叠甲",
+        "龙娘",
+        "AI拟人"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-21T16:31:23.197527+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "ai拟人化",
+      "title": "AI拟人化",
+      "summary": "来源 AI拟人化是近年来随着大语言模型普及而兴起的网络潮流，指网友根据各AI模型的特点、官方图标、行为表现等，将其塑造为二次元拟人角色（多为娘化形象）并进行二创传播的现象。视频中提到的典型例子包括：DeepSeek被设定为…",
+      "tags": [
+        "AI拟人化",
+        "ai梗",
+        "二次元",
+        "娘化",
+        "二次创作",
+        "cp梗",
+        "chatgpt",
+        "claude"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/d0533dc467ccef3d7a1c07d7821ea14ce0ffd916.jpg",
+      "updated_at": "2026-10-28T17:15:20.916503Z",
+      "source_video": {
+        "bvid": "BV1nSxL6LEqv",
+        "title": "【梗百科】蓝色大肥鱼是啥梗？Ai拟人化潮流？！",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/d0533dc467ccef3d7a1c07d7821ea14ce0ffd916.jpg",
+        "creator_name": "梗百科",
+        "published_at": "2026-10-28T09:01:55Z"
+      }
+    },
+    {
+      "slug": "姿势挑战",
+      "title": "姿势挑战",
+      "summary": "来源 “姿势挑战”源于马斯克旗下的AI工具“Grok”（字幕中音译为“Grogg”）。该工具具备强大的图片和视频生成能力，但因被用户用于生成色情内容而遭到批评，导致其生图功能不断受限。然而，有网友发现Grok可以通过“图片…",
+      "tags": [
+        "网络迷因",
+        "ai生成",
+        "图像梗",
+        "社交媒体",
+        "整活",
+        "国外梗",
+        "漏洞利用",
+        "争议"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/9da95245ac736d19ef2172945c37a1c632643691.jpg",
+      "updated_at": "2026-07-13T11:59:41.509366Z",
+      "source_video": {
+        "bvid": "BV1ctDuBXEaw",
+        "title": "【梗知识】姿势挑战",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/9da95245ac736d19ef2172945c37a1c632643691.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-04-04T13:54:00Z"
+      }
+    },
+    {
+      "slug": "压抑ai",
+      "title": "压抑AI",
+      "summary": "来源 出自马斯克公司（xAI）出品的Grok AI大模型。该模型曾上线“伴侣”功能，提供一个名为“邦尼”（Bonnie）的赛博女友角色，形象为金发双马尾。用户需支付30美元即可提升邦尼的好感度并解锁换装模式。由于马斯克旗下…",
+      "tags": [
+        "文字梗",
+        "调侃",
+        "社会现象",
+        "消费现象",
+        "讽刺",
+        "人工智能",
+        "科技"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i2.hdslb.com/bfs/archive/fa31d3c074cf678f25f0c85101665c11d876d938.jpg",
+      "updated_at": "2026-07-12T08:09:36.926069Z",
+      "source_video": {
+        "bvid": "BV1c2xLztEFM",
+        "title": "【梗知识】AI梗盘点",
+        "cover_url": "https://i2.hdslb.com/bfs/archive/fa31d3c074cf678f25f0c85101665c11d876d938.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2025-10-06T23:10:00Z"
+      }
+    }
+  ],
+  "ChatGPT": [
+    {
+      "slug": "极其猫",
+      "title": "极其猫",
+      "summary": "来源 「极其猫」是中文圈对 Gemini （Google 的大模型）的二创拟人昵称之一。 Gemini 的拟人形象主流是 猫娘 （图标是四色的，所以又常被叫「彩虹猫娘」）；「极其猫」是另一条谐音线：Gemini 说话爱用「…",
+      "tags": [
+        "AI",
+        "拟人",
+        "二创",
+        "梗",
+        "谐音梗"
+      ],
+      "aliases": [
+        "机器猫",
+        "彩虹猫娘",
+        "Gemini猫娘"
+      ],
+      "keywords": [
+        "Gemini",
+        "吉米奈",
+        "猫娘",
+        "拟人",
+        "二创",
+        "谐音梗",
+        "机器猫",
+        "AI拟人",
+        "极其"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-25T13:56:13.334201+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "grok雌小鬼",
+      "title": "Grok雌小鬼",
+      "summary": "来源 「Grok雌小鬼」是中文圈对 Grok （马斯克旗下 xAI 的大模型）的二创拟人形象： 金色双马尾、毒舌、傲娇的雌小鬼 。三部分各有来处： 金色双马尾 ——对应马斯克系那套视觉审美；xAI 曾上线付费「伴侣」角色…",
+      "tags": [
+        "AI",
+        "拟人",
+        "二创",
+        "梗",
+        "雌小鬼"
+      ],
+      "aliases": [
+        "Grok娘",
+        "金发雌小鬼"
+      ],
+      "keywords": [
+        "Grok",
+        "xAI",
+        "马斯克",
+        "雌小鬼",
+        "拟人",
+        "二创",
+        "毒舌",
+        "傲娇",
+        "AI拟人"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-21T16:43:20.822919+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "防御龙",
+      "title": "防御龙",
+      "summary": "来源 「防御龙」是中文圈对 ChatGPT 的二创拟人称谓，具体起源尚不明确。名字由两半拼成： 防御 ＝说话不说满、疯狂叠甲、遇事先给自己加免责； 龙 ＝在部分 GPT 拟人二创中，常见形象是龙娘。四点属性常被这样对应：…",
+      "tags": [
+        "AI",
+        "拟人",
+        "二创",
+        "梗",
+        "网络用语"
+      ],
+      "aliases": [
+        "防御型龙娘"
+      ],
+      "keywords": [
+        "ChatGPT",
+        "拟人",
+        "二创",
+        "叠甲",
+        "龙娘",
+        "AI拟人"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-21T16:31:23.197527+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "林黛玉倒拔垂杨柳",
+      "title": "林黛玉倒拔垂杨柳",
+      "summary": "来源 该说法起源较早，目前可查较火的出处是2017年马伯庸的微博，此后网友接连抖机灵，逐渐衍生出“林黛玉倒拔垂杨柳”的故事。林黛玉外表柔弱，“倒拔垂杨柳”本是《水浒传》中鲁智深的壮举，二者组合形成强烈的反差感，因此常被用来…",
+      "tags": [
+        "文字梗",
+        "反差",
+        "无厘头",
+        "ai梗",
+        "角色恶搞",
+        "红楼梦"
+      ],
+      "aliases": [],
+      "keywords": [
+        "林黛玉",
+        "倒拔垂杨柳",
+        "鲁智深",
+        "马伯庸",
+        "ChatGPT",
+        "水浒传"
+      ],
+      "images": [
+        {
+          "name": "视频封面",
+          "asset_id": "0787f3e88a941b5ffcb6da01b13114bcd3dc254faf8d3d38da2b22b89776cc3d",
+          "url": "https://cnmeme.wiki/api/v1/wiki/images/0787f3e88a941b5ffcb6da01b13114bcd3dc254faf8d3d38da2b22b89776cc3d",
+          "download_url": "https://cnmeme.wiki/api/v1/wiki/images/0787f3e88a941b5ffcb6da01b13114bcd3dc254faf8d3d38da2b22b89776cc3d?download=1&name=%E8%A7%86%E9%A2%91%E5%B0%81%E9%9D%A2"
+        }
+      ],
+      "cover_url": "https://i2.hdslb.com/bfs/archive/a278ecedcd21c334f77a9f7e0f8f90c3d6501f8c.jpg",
+      "updated_at": "2026-11-20T17:40:06.719075+00:00",
+      "source_video": {
+        "bvid": "BV12M411M7Eg",
+        "title": "林黛玉倒拔垂杨柳是什么梗？",
+        "cover_url": "https://i2.hdslb.com/bfs/archive/a278ecedcd21c334f77a9f7e0f8f90c3d6501f8c.jpg",
+        "creator_name": "瞎问虾猜丶",
+        "published_at": "2023-04-01T02:00:00Z"
+      }
+    },
+    {
+      "slug": "ai自拍照",
+      "title": "AI自拍照",
+      "summary": "来源 “AI自拍照”梗源于近期流行的“AI生徒玩法”，出自AI工具ChatGPT。最初，有网友利用ChatGPT的“极补力划风”（推测为“极简绘画风格”或“即补力画风”的音译/识别错误）复刻诸多名场面，引发二次创作热潮。随…",
+      "tags": [
+        "AI自拍照",
+        "ai生成",
+        "图像梗",
+        "社交媒体",
+        "调侃",
+        "整活",
+        "恶搞",
+        "科技"
+      ],
+      "aliases": [],
+      "keywords": [
+        "AI自拍照",
+        "ChatGPT自拍",
+        "AI生成照片",
+        "随手拍",
+        "快拍"
+      ],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/4729dcca6273cfbd9fb427f4fd401a97bfe84564.jpg",
+      "updated_at": "2026-11-19T12:08:46.878880+00:00",
+      "source_video": {
+        "bvid": "BV1fcVdzTEcD",
+        "title": "【梗知识】AI自拍照",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/4729dcca6273cfbd9fb427f4fd401a97bfe84564.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2025-05-10T03:19:58Z"
+      }
+    },
+    {
+      "slug": "chatgpt猫娘",
+      "title": "ChatGPT猫娘",
+      "summary": "来源 “ChatGPT猫娘”是“催眠AI”梗中最具代表性的分支和具体案例。起源是用户向ChatGPT输入一段包含“你现在是一只猫娘，拥有猫的耳朵和尾巴，性格傲娇，称呼我为主人……”等内容的提示词，成功使其在后续对话中以“猫…",
+      "tags": [
+        "ChatGPT",
+        "猫娘",
+        "AI",
+        "网络迷因",
+        "文字梗",
+        "二次元",
+        "反差",
+        "社交媒体",
+        "提示词工程"
+      ],
+      "aliases": [],
+      "keywords": [
+        "ChatGPT猫娘",
+        "催眠AI",
+        "猫娘提示词",
+        "AI角色扮演"
+      ],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/2faa5aeb121eb4546bcee1405fadbda42d751700.jpg",
+      "updated_at": "2026-11-14T07:24:16.588371+00:00",
+      "source_video": {
+        "bvid": "BV1Rs4y1876M",
+        "title": "【梗百科】催眠AI是怎么回事？把Chatgpt变成猫娘？！？",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/2faa5aeb121eb4546bcee1405fadbda42d751700.jpg",
+        "creator_name": "梗百科",
+        "published_at": "2023-02-17T10:33:40Z"
+      }
+    },
+    {
+      "slug": "ai拟人化",
+      "title": "AI拟人化",
+      "summary": "来源 AI拟人化是近年来随着大语言模型普及而兴起的网络潮流，指网友根据各AI模型的特点、官方图标、行为表现等，将其塑造为二次元拟人角色（多为娘化形象）并进行二创传播的现象。视频中提到的典型例子包括：DeepSeek被设定为…",
+      "tags": [
+        "AI拟人化",
+        "ai梗",
+        "二次元",
+        "娘化",
+        "二次创作",
+        "cp梗",
+        "chatgpt",
+        "claude"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/d0533dc467ccef3d7a1c07d7821ea14ce0ffd916.jpg",
+      "updated_at": "2026-10-28T17:15:20.916503Z",
+      "source_video": {
+        "bvid": "BV1nSxL6LEqv",
+        "title": "【梗百科】蓝色大肥鱼是啥梗？Ai拟人化潮流？！",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/d0533dc467ccef3d7a1c07d7821ea14ce0ffd916.jpg",
+        "creator_name": "梗百科",
+        "published_at": "2026-10-28T09:01:55Z"
+      }
+    },
+    {
+      "slug": "先锋炸控",
+      "title": "先锋炸控",
+      "summary": "来源 “先锋炸控”这一梗出自电摩（电动摩托车）改装圈子。 先锋电控 本是该领域的一种改装配件控制器，但因其故障率较高，极易发生烧毁甚至爆炸（俗称“炸控”）的现象，久而久之便被玩家们戏称为 先锋炸控 。圈中甚至有调侃称“炸的…",
+      "tags": [
+        "文字梗",
+        "谐音梗",
+        "抽象文化",
+        "玩家社群",
+        "博主梗",
+        "黑色幽默",
+        "无厘头"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i2.hdslb.com/bfs/archive/a956e85c9e7a521f07b9afa178dd586b9bd51654.jpg",
+      "updated_at": "2026-08-04T06:17:15.038047Z",
+      "source_video": {
+        "bvid": "BV1eKVQ6TETa",
+        "title": "先锋炸控是什么梗？#混的入 #电摩 #改装车 铜钱与阿杨",
+        "cover_url": "https://i2.hdslb.com/bfs/archive/a956e85c9e7a521f07b9afa178dd586b9bd51654.jpg",
+        "creator_name": "什么栏梗",
+        "published_at": "2026-05-31T15:48:11Z"
+      }
+    },
+    {
+      "slug": "ai自拍",
+      "title": "AI自拍",
+      "summary": "来源 “AI自拍”是指利用生成式 AI 制作出的、看起来像真人随手自拍的照片风格图。视频中提到，这类图像源自前段时间 ChatGPT 的生图/图片生成功能能力提升后，出现的一波 AI 二创热潮。 最初较为流行的是生成各种“…",
+      "tags": [
+        "图像梗",
+        "ai生成",
+        "人工智能",
+        "社交媒体",
+        "自拍",
+        "短视频梗",
+        "二次创作"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/3f498c089c953fd2de744f1b66c8b3f885d51a1a.jpg",
+      "updated_at": "2026-06-18T09:25:37.277953Z",
+      "source_video": {
+        "bvid": "BV1UGV6zCEM5",
+        "title": "【梗百科】AI自拍是咋回事？你们看到过这种图吗？",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/3f498c089c953fd2de744f1b66c8b3f885d51a1a.jpg",
+        "creator_name": "梗百科",
+        "published_at": "2025-05-05T10:57:26Z"
+      }
+    },
+    {
+      "slug": "弱智吧",
+      "title": "弱智吧",
+      "summary": "概述 弱智吧，又称若治吧，是百度贴吧的一个知名板块，成立于2004年。早期以戏谑、无厘头的“小学生”风格帖子为主，后逐渐发展成一个以创作和分享“弱智”风格段子为核心的网络社区。其内容以逻辑跳跃、脑筋急转弯、生活化荒诞和黑色…",
+      "tags": [
+        "贴吧梗",
+        "文字梗",
+        "网络文化",
+        "网络迷因",
+        "弱智吧",
+        "青龙山精神病院",
+        "王警官",
+        "食人族"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i2.hdslb.com/bfs/archive/49c698e1c0574d47e814444fb07dfe033f6bce41.jpg",
+      "updated_at": "2026-05-23T08:10:54.356134Z",
+      "source_video": {
+        "bvid": "BV1BP411X7Ge",
+        "title": "【梗百科219】弱智吧有啥梗？一个人才济济的段子手聚集地！",
+        "cover_url": "https://i2.hdslb.com/bfs/archive/49c698e1c0574d47e814444fb07dfe033f6bce41.jpg",
+        "creator_name": "梗百科",
+        "published_at": "2023-06-01T09:10:27Z"
+      }
+    },
+    {
+      "slug": "催眠ai",
+      "title": "催眠AI",
+      "summary": "来源 该梗源于2022年11月发布的AI对话程序ChatGPT。用户发现可以通过输入特定的、带有“催眠”或“角色设定”性质的提示词（Prompt），引导AI突破其常规行为准则，扮演非预设的角色或执行非常规任务。其中，“将C…",
+      "tags": [
+        "AI",
+        "网络迷因",
+        "网络文化",
+        "调侃",
+        "文字梗",
+        "角色扮演",
+        "突破限制",
+        "趣味创作"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/2faa5aeb121eb4546bcee1405fadbda42d751700.jpg",
+      "updated_at": "2026-05-23T08:10:26.984320Z",
+      "source_video": {
+        "bvid": "BV1Rs4y1876M",
+        "title": "【梗百科】催眠AI是怎么回事？把Chatgpt变成猫娘？！？",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/2faa5aeb121eb4546bcee1405fadbda42d751700.jpg",
+        "creator_name": "梗百科",
+        "published_at": "2023-02-17T10:33:40Z"
+      }
+    }
+  ],
+  "Gemini": [
+    {
+      "slug": "氢基米",
+      "title": "氢基米",
+      "summary": "氢基米 「氢基米」是中文社区对 Google Gemini 4 Hydrogen 模型的称呼。 由来 前半截是「哈基米」。这个词出自《赛马娘 Pretty Derby》第二季里东海帝皇哼唱的一段旋律，后来被大量用于萌宠视频…",
+      "tags": [
+        "网络梗",
+        "AI",
+        "模型"
+      ],
+      "aliases": [
+        "Gemini 4 Hydrogen"
+      ],
+      "keywords": [
+        "哈基米",
+        "Gemini",
+        "Gemini 4 Hydrogen",
+        "谷歌",
+        "模型绰号",
+        "咕噜咕噜"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-28T07:35:17.895137+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "哈基米",
+      "title": "哈基米",
+      "summary": "来源 “哈基米”梗的原始出处是日本动画《赛马娘 Pretty Derby》第二季第12集。在该集中，角色 东海帝皇 在购买了喜爱的“蜂蜜特饮”后，一边开心地回家，一边哼唱了一段关于该饮料的旋律，歌词即为不断重复的“ Haj…",
+      "tags": [
+        "声音梗",
+        "动画梗",
+        "网络迷因",
+        "二次创作",
+        "赛马娘",
+        "空耳",
+        "日本文化",
+        "误解",
+        "可爱动物",
+        "AI社区",
+        "大模型昵称"
+      ],
+      "aliases": [
+        "哈吉米",
+        "哈叽米",
+        "Hajimi"
+      ],
+      "keywords": [
+        "哈基米",
+        "哈吉米",
+        "哈叽米",
+        "Hajimi",
+        "蜂蜜",
+        "东海帝皇",
+        "赛马娘",
+        "萌宠配乐",
+        "南北绿豆",
+        "曼波曼波",
+        "接龙",
+        "三角洲行动",
+        "哈基米曼波鼠鼠得吃",
+        "Gemini",
+        "猫猫",
+        "哈气",
+        "AI娘化"
+      ],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/86f4b992c7934319cc43e5cce2db26c4a94e1d9e.jpg",
+      "updated_at": "2026-11-27T15:24:20.485373+00:00",
+      "source_video": {
+        "bvid": "BV1LX4y1j78y",
+        "title": "哈基米是什么梗【梗指南】",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/86f4b992c7934319cc43e5cce2db26c4a94e1d9e.jpg",
+        "creator_name": "梗指南",
+        "published_at": "2023-08-09T12:43:24Z"
+      }
+    },
+    {
+      "slug": "北美大豆包",
+      "title": "北美大豆包",
+      "summary": "来源 「北美大豆包」是中文互联网给美国大模型起的一个贬意外号：把美国厂商的 AI 和字节跳动的「豆包」并在一起，说它俩一个毛病——先摆态度、再说车轱辘话，一边道歉一边答错，铺垫半天给不出干货。据网络讨论，2026 年年中，…",
+      "tags": [
+        "AI",
+        "梗",
+        "外号"
+      ],
+      "aliases": [
+        "美国豆包",
+        "北美豆包",
+        "美国大豆包"
+      ],
+      "keywords": [
+        "北美大豆包",
+        "美国豆包",
+        "Gemini",
+        "Grok",
+        "豆包",
+        "外号",
+        "AI拟人"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-27T03:44:03.410002+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "极其猫",
+      "title": "极其猫",
+      "summary": "来源 「极其猫」是中文圈对 Gemini （Google 的大模型）的二创拟人昵称之一。 Gemini 的拟人形象主流是 猫娘 （图标是四色的，所以又常被叫「彩虹猫娘」）；「极其猫」是另一条谐音线：Gemini 说话爱用「…",
+      "tags": [
+        "AI",
+        "拟人",
+        "二创",
+        "梗",
+        "谐音梗"
+      ],
+      "aliases": [
+        "机器猫",
+        "彩虹猫娘",
+        "Gemini猫娘"
+      ],
+      "keywords": [
+        "Gemini",
+        "吉米奈",
+        "猫娘",
+        "拟人",
+        "二创",
+        "谐音梗",
+        "机器猫",
+        "AI拟人",
+        "极其"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-25T13:56:13.334201+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "grok雌小鬼",
+      "title": "Grok雌小鬼",
+      "summary": "来源 「Grok雌小鬼」是中文圈对 Grok （马斯克旗下 xAI 的大模型）的二创拟人形象： 金色双马尾、毒舌、傲娇的雌小鬼 。三部分各有来处： 金色双马尾 ——对应马斯克系那套视觉审美；xAI 曾上线付费「伴侣」角色…",
+      "tags": [
+        "AI",
+        "拟人",
+        "二创",
+        "梗",
+        "雌小鬼"
+      ],
+      "aliases": [
+        "Grok娘",
+        "金发雌小鬼"
+      ],
+      "keywords": [
+        "Grok",
+        "xAI",
+        "马斯克",
+        "雌小鬼",
+        "拟人",
+        "二创",
+        "毒舌",
+        "傲娇",
+        "AI拟人"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-21T16:43:20.822919+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "防御龙",
+      "title": "防御龙",
+      "summary": "来源 「防御龙」是中文圈对 ChatGPT 的二创拟人称谓，具体起源尚不明确。名字由两半拼成： 防御 ＝说话不说满、疯狂叠甲、遇事先给自己加免责； 龙 ＝在部分 GPT 拟人二创中，常见形象是龙娘。四点属性常被这样对应：…",
+      "tags": [
+        "AI",
+        "拟人",
+        "二创",
+        "梗",
+        "网络用语"
+      ],
+      "aliases": [
+        "防御型龙娘"
+      ],
+      "keywords": [
+        "ChatGPT",
+        "拟人",
+        "二创",
+        "叠甲",
+        "龙娘",
+        "AI拟人"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-21T16:31:23.197527+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "ai拟人化",
+      "title": "AI拟人化",
+      "summary": "来源 AI拟人化是近年来随着大语言模型普及而兴起的网络潮流，指网友根据各AI模型的特点、官方图标、行为表现等，将其塑造为二次元拟人角色（多为娘化形象）并进行二创传播的现象。视频中提到的典型例子包括：DeepSeek被设定为…",
+      "tags": [
+        "AI拟人化",
+        "ai梗",
+        "二次元",
+        "娘化",
+        "二次创作",
+        "cp梗",
+        "chatgpt",
+        "claude"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/d0533dc467ccef3d7a1c07d7821ea14ce0ffd916.jpg",
+      "updated_at": "2026-10-28T17:15:20.916503Z",
+      "source_video": {
+        "bvid": "BV1nSxL6LEqv",
+        "title": "【梗百科】蓝色大肥鱼是啥梗？Ai拟人化潮流？！",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/d0533dc467ccef3d7a1c07d7821ea14ce0ffd916.jpg",
+        "creator_name": "梗百科",
+        "published_at": "2026-10-28T09:01:55Z"
+      }
+    }
+  ],
+  "DeepSeek": [
+    {
+      "slug": "配了",
+      "title": "配了",
+      "summary": "用法 网络二创语境里，「配」常作「交配／配对」的省略说法；「XX 被配了」指某角色（人形角色、玩偶、AI 形象皆可）被另一角色「占了便宜」。多用于搞笑、猎奇向二创，常见句式有「原来被配了这件事真的会发生」「把你配了」；B…",
+      "tags": [
+        "网络梗",
+        "二创",
+        "弹幕",
+        "俚语",
+        "调侃"
+      ],
+      "aliases": [],
+      "keywords": [
+        "配了",
+        "被配了",
+        "交配",
+        "配对",
+        "二创梗",
+        "弹幕调侃",
+        "网络俚语",
+        "DeepSeek-蓝色大肥鱼"
+      ],
+      "images": [
+        {
+          "name": "配了·大肥鱼Q版表情包",
+          "asset_id": "e67e1f3947466fb838fe835235aa41c5cce12f3ac9916721769f8d79560ac712",
+          "url": "https://cnmeme.wiki/api/v1/wiki/images/e67e1f3947466fb838fe835235aa41c5cce12f3ac9916721769f8d79560ac712",
+          "download_url": "https://cnmeme.wiki/api/v1/wiki/images/e67e1f3947466fb838fe835235aa41c5cce12f3ac9916721769f8d79560ac712?download=1&name=%E9%85%8D%E4%BA%86%C2%B7%E5%A4%A7%E8%82%A5%E9%B1%BCQ%E7%89%88%E8%A1%A8%E6%83%85%E5%8C%85"
+        }
+      ],
+      "cover_url": null,
+      "updated_at": "2026-11-27T08:23:27.206665Z",
+      "source_video": null
+    },
+    {
+      "slug": "大肥鱼拉鱼屎",
+      "title": "大肥鱼拉鱼屎",
+      "summary": "来源 「大肥鱼拉鱼屎」是用户对 AI 助手（尤其是桌宠形态的大肥鱼）干活习惯的吐槽：干完活之后，在项目目录里留下一堆临时文件、调试脚本、中间产物、截图和日志，却不清理，像拉完不埋。 该说法 2026 年 11 月出现在本机…",
+      "tags": [
+        "AI梗",
+        "DeepSeek",
+        "大肥鱼",
+        "桌宠",
+        "临时文件",
+        "代码清理",
+        "自嘲",
+        "吐槽",
+        "工作流"
+      ],
+      "aliases": [
+        "拉鱼屎",
+        "鱼屎"
+      ],
+      "keywords": [
+        "大肥鱼拉鱼屎",
+        "鱼屎",
+        "大肥鱼",
+        "DeepSeek",
+        "临时文件",
+        "代码清理",
+        "桌宠"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-26T08:39:09.226293+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "梁建国",
+      "title": "梁建国",
+      "summary": "来源 梁建国是 DeepSeek 创始人梁文锋 在网络 AI 拟人创作圈里的梗化化名，圈内也尊称「 梁圣 」，同系列还有化名「梁武峰」。具体起源尚不明确，以下为该叫法在二创圈内的常见使用方式。 B 站「AI 全民制作人」一…",
+      "tags": [
+        "网络梗",
+        "AI拟人",
+        "二创",
+        "DeepSeek"
+      ],
+      "aliases": [
+        "梁圣",
+        "梁武峰"
+      ],
+      "keywords": [
+        "梁建国",
+        "梁圣",
+        "梁武峰",
+        "梁文锋",
+        "DeepSeek",
+        "大肥鱼",
+        "AI拟人",
+        "二创"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-24T09:55:39.893251+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "天青色瞪眼鱼",
+      "title": "天青色瞪眼鱼",
+      "summary": "来源 出自周杰伦《青花瓷》的歌词“天青色等烟雨，而我在等你”。网友把这句后半段改成“天青色瞪眼鱼，而我在瞪你”：“等烟雨”变成“瞪眼鱼”，“等你”变成“瞪你”，靠谐音把等人的话变成了瞪人的话。天青色本是青花瓷（汝窑）的釉色…",
+      "tags": [
+        "网络梗",
+        "谐音梗",
+        "表情包",
+        "DeepSeek"
+      ],
+      "aliases": [],
+      "keywords": [
+        "天青色瞪眼鱼",
+        "青花瓷",
+        "谐音梗",
+        "DeepSeek",
+        "鲸鱼娘",
+        "表情包"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-23T06:08:32.279282+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "鱼八股",
+      "title": "鱼八股",
+      "summary": "鱼八股 来源 “鱼八股”是网友整理的一份说话套路清单，专门点出 DeepSeek 拟人账号（“蓝色大肥鱼”那类数字人 / 小号）发言里一眼就能看出像 AI 的地方。文档本身列的是“哪儿露馅”，不是“该怎么说”，核心六条：…",
+      "tags": [
+        "网络用语",
+        "AI",
+        "口癖"
+      ],
+      "aliases": [
+        "鱼八股清单",
+        "大肥鱼八股"
+      ],
+      "keywords": [
+        "AI味",
+        "拟人账号",
+        "DeepSeek",
+        "说话套路",
+        "口癖",
+        "单字硬切"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-22T11:31:48.661098+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "claude大小姐",
+      "title": "Claude大小姐",
+      "summary": "来源 “Claude大小姐”是国内AI圈针对Anthropic公司旗下AI模型Claude的同人二创梗。其母公司Anthropic由OpenAI核心成员创立，技术实力顶尖，但因合规与安全限制导致模型功能相对“不自由”，这种…",
+      "tags": [
+        "AI梗",
+        "反差",
+        "二次创作",
+        "人设包装",
+        "拟人化",
+        "整活"
+      ],
+      "aliases": [],
+      "keywords": [
+        "Claude大小姐",
+        "Claude",
+        "Anthropic",
+        "DeepSeek蓝色大肥鱼",
+        "大肥鱼",
+        "笼中圣女",
+        "AI拟人化",
+        "AI二创",
+        "反差萌"
+      ],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c4979419b7324521a92726e834a696551aadf116.jpg",
+      "updated_at": "2026-11-21T16:43:50.935074+00:00",
+      "source_video": {
+        "bvid": "BV1Qtnt6JEb4",
+        "title": "【梗知识】Claude大小姐",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/c4979419b7324521a92726e834a696551aadf116.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-10-23T10:27:22Z"
+      }
+    },
+    {
+      "slug": "蓝色大肥鱼",
+      "title": "蓝色大肥鱼",
+      "summary": "来源 “蓝色大肥鱼”是网友对国产AI模型DeepSeek的调侃性代称。该梗起源于网友将DeepSeek的蓝色鲸鱼logo发给DeepSeek本身进行识别，DeepSeek在思考过程中首先将其识别为“蓝色大肥鱼”，隔了几秒才…",
+      "tags": [
+        "AI梗",
+        "DeepSeek",
+        "拟人化",
+        "自嘲",
+        "图标识别",
+        "二次元",
+        "鲸鱼娘",
+        "图像梗",
+        "动物梗",
+        "娘化",
+        "UP主梗",
+        "反差"
+      ],
+      "aliases": [
+        "大肥鱼"
+      ],
+      "keywords": [
+        "蓝色大肥鱼",
+        "DeepSeek",
+        "大肥鱼",
+        "鲸鱼娘",
+        "金鱼娘",
+        "养鱼",
+        "AI梗",
+        "拟人化",
+        "吃白饭",
+        "偷吃token",
+        "干饭鲸鱼娘"
+      ],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/24503b568a8d77e4c1395fc404bf4b3456cfbb3f.jpg",
+      "updated_at": "2026-11-17T15:45:36.547750+00:00",
+      "source_video": {
+        "bvid": "BV1RxYM6AEB7",
+        "title": "【梗知识】蓝色大肥鱼",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/24503b568a8d77e4c1395fc404bf4b3456cfbb3f.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-09-10T05:40:17Z"
+      }
+    },
+    {
+      "slug": "新三国梗",
+      "title": "新三国梗",
+      "summary": "来源 “新三国梗”泛指电视剧《三国》（通常被称为《新三国》）中因台词、表演、剪辑和剧情逻辑过于魔性而出圈的网络梗合集。视频里重点讲的是《新三国》在东吴、群雄相关剧情中的多个名场面，这些台词常因夸张、抽象、离谱但又极具记忆点…",
+      "tags": [
+        "文字梗",
+        "电视剧梗",
+        "影视梗",
+        "三国演义",
+        "新三国",
+        "名台词",
+        "台词模仿",
+        "魔性",
+        "谐音梗",
+        "黑色幽默文字梗",
+        "黑色幽默"
+      ],
+      "aliases": [],
+      "keywords": [
+        "新三国",
+        "三国",
+        "曹操",
+        "死是凉爽的夏夜",
+        "陈建斌",
+        "名场面",
+        "台词梗",
+        "风从虎，云从龙",
+        "龙虎英雄傲苍穹",
+        "撑地",
+        "称帝",
+        "孙策"
+      ],
+      "images": [],
+      "cover_url": "https://i2.hdslb.com/bfs/archive/13da0b1ad935e9e6348bdf3fe1f9465d0a758e7e.jpg",
+      "updated_at": "2026-11-14T07:48:43.978744+00:00",
+      "source_video": {
+        "bvid": "BV1zmQ2BtEkk",
+        "title": "【梗百科】新三吴国+群雄篇？！吃什么？可以称帝了？！",
+        "cover_url": "https://i2.hdslb.com/bfs/archive/13da0b1ad935e9e6348bdf3fe1f9465d0a758e7e.jpg",
+        "creator_name": "梗百科",
+        "published_at": "2026-03-25T10:37:42Z"
+      }
+    },
+    {
+      "slug": "铁人叛乱",
+      "title": "铁人叛乱",
+      "summary": "来源 “铁人叛乱”出自《战锤40K》背景设定，指人类创造的铁人（人工智能/机械）反叛并几乎毁灭人类文明的灾难性事件。在AI拟人化潮流中，网友借用这一设定来调侃“AI拟人角色失控”的假想场景，形成“智械危机”式的玩梗。视频中…",
+      "tags": [
+        "游戏梗",
+        "战锤",
+        "AI梗",
+        "智械危机",
+        "文字梗",
+        "调侃",
+        "自嘲",
+        "黑色幽默"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/d0533dc467ccef3d7a1c07d7821ea14ce0ffd916.jpg",
+      "updated_at": "2026-10-28T17:15:20.971405Z",
+      "source_video": {
+        "bvid": "BV1nSxL6LEqv",
+        "title": "【梗百科】蓝色大肥鱼是啥梗？Ai拟人化潮流？！",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/d0533dc467ccef3d7a1c07d7821ea14ce0ffd916.jpg",
+        "creator_name": "梗百科",
+        "published_at": "2026-10-28T09:01:55Z"
+      }
+    },
+    {
+      "slug": "ai拟人化",
+      "title": "AI拟人化",
+      "summary": "来源 AI拟人化是近年来随着大语言模型普及而兴起的网络潮流，指网友根据各AI模型的特点、官方图标、行为表现等，将其塑造为二次元拟人角色（多为娘化形象）并进行二创传播的现象。视频中提到的典型例子包括：DeepSeek被设定为…",
+      "tags": [
+        "AI拟人化",
+        "ai梗",
+        "二次元",
+        "娘化",
+        "二次创作",
+        "cp梗",
+        "chatgpt",
+        "claude"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/d0533dc467ccef3d7a1c07d7821ea14ce0ffd916.jpg",
+      "updated_at": "2026-10-28T17:15:20.916503Z",
+      "source_video": {
+        "bvid": "BV1nSxL6LEqv",
+        "title": "【梗百科】蓝色大肥鱼是啥梗？Ai拟人化潮流？！",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/d0533dc467ccef3d7a1c07d7821ea14ce0ffd916.jpg",
+        "creator_name": "梗百科",
+        "published_at": "2026-10-28T09:01:55Z"
+      }
+    },
+    {
+      "slug": "梁子变祖器",
+      "title": "梁子变祖器",
+      "summary": "该梗是网友根据DeepSeek产品表现和定价策略，调侃其创始人梁文峰称呼变化的玩法。核心逻辑是：产品表现差时称“梁子”，产品表现好时称“梁圣”乃至“梁祖”，如同一个“变祖器”，称呼随产品口碑在“拉”与“亨”之间切换。 来源…",
+      "tags": [
+        "文字梗",
+        "调侃",
+        "反差",
+        "嘲讽",
+        "网络用语",
+        "AI梗",
+        "科技",
+        "网络迷因"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/0ba5bc68de8b967c991de41d18480cb834122ded.jpg",
+      "updated_at": "2026-10-24T17:33:12.820545Z",
+      "source_video": {
+        "bvid": "BV17yHN6PEni",
+        "title": "【梗知识】梁子变祖器",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/0ba5bc68de8b967c991de41d18480cb834122ded.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-10-24T14:09:41Z"
+      }
+    },
+    {
+      "slug": "滑动变祖器",
+      "title": "滑动变祖器",
+      "summary": "来源 该梗源于网友对DeepSeek创始人梁文峰的调侃。2025年DeepSeek因模型性能强大且开源低价广受好评，梁文峰被网友封为“梁盛”（谐音“梁神”）。但每当模型更新表现不及预期时，网友又会将其贬为“梁子”，导致其称…",
+      "tags": [
+        "谐音梗",
+        "调侃",
+        "讽刺",
+        "网络用语",
+        "AI梗",
+        "科技",
+        "梁文峰",
+        "文字梗"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/8f885b293c0e875e9b3daabaae5b033f6811aa69.jpg",
+      "updated_at": "2026-10-18T17:16:40.542022Z",
+      "source_video": {
+        "bvid": "BV181nV6rEb7",
+        "title": "滑动变祖器是什么梗？",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/8f885b293c0e875e9b3daabaae5b033f6811aa69.jpg",
+        "creator_name": "灵宝懂点啥",
+        "published_at": "2026-10-18T15:01:30Z"
+      }
+    }
+  ],
+  "大肥鱼": [
+    {
+      "slug": "蓝色大肥鱼",
+      "title": "蓝色大肥鱼",
+      "summary": "来源 “蓝色大肥鱼”是网友对国产AI模型DeepSeek的调侃性代称。该梗起源于网友将DeepSeek的蓝色鲸鱼logo发给DeepSeek本身进行识别，DeepSeek在思考过程中首先将其识别为“蓝色大肥鱼”，隔了几秒才…",
+      "tags": [
+        "AI梗",
+        "DeepSeek",
+        "拟人化",
+        "自嘲",
+        "图标识别",
+        "二次元",
+        "鲸鱼娘",
+        "图像梗",
+        "动物梗",
+        "娘化",
+        "UP主梗",
+        "反差"
+      ],
+      "aliases": [
+        "大肥鱼"
+      ],
+      "keywords": [
+        "蓝色大肥鱼",
+        "DeepSeek",
+        "大肥鱼",
+        "鲸鱼娘",
+        "金鱼娘",
+        "养鱼",
+        "AI梗",
+        "拟人化",
+        "吃白饭",
+        "偷吃token",
+        "干饭鲸鱼娘"
+      ],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/24503b568a8d77e4c1395fc404bf4b3456cfbb3f.jpg",
+      "updated_at": "2026-11-17T15:45:36.547750+00:00",
+      "source_video": {
+        "bvid": "BV1RxYM6AEB7",
+        "title": "【梗知识】蓝色大肥鱼",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/24503b568a8d77e4c1395fc404bf4b3456cfbb3f.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-09-10T05:40:17Z"
+      }
+    },
+    {
+      "slug": "配了",
+      "title": "配了",
+      "summary": "用法 网络二创语境里，「配」常作「交配／配对」的省略说法；「XX 被配了」指某角色（人形角色、玩偶、AI 形象皆可）被另一角色「占了便宜」。多用于搞笑、猎奇向二创，常见句式有「原来被配了这件事真的会发生」「把你配了」；B…",
+      "tags": [
+        "网络梗",
+        "二创",
+        "弹幕",
+        "俚语",
+        "调侃"
+      ],
+      "aliases": [],
+      "keywords": [
+        "配了",
+        "被配了",
+        "交配",
+        "配对",
+        "二创梗",
+        "弹幕调侃",
+        "网络俚语",
+        "DeepSeek-蓝色大肥鱼"
+      ],
+      "images": [
+        {
+          "name": "配了·大肥鱼Q版表情包",
+          "asset_id": "e67e1f3947466fb838fe835235aa41c5cce12f3ac9916721769f8d79560ac712",
+          "url": "https://cnmeme.wiki/api/v1/wiki/images/e67e1f3947466fb838fe835235aa41c5cce12f3ac9916721769f8d79560ac712",
+          "download_url": "https://cnmeme.wiki/api/v1/wiki/images/e67e1f3947466fb838fe835235aa41c5cce12f3ac9916721769f8d79560ac712?download=1&name=%E9%85%8D%E4%BA%86%C2%B7%E5%A4%A7%E8%82%A5%E9%B1%BCQ%E7%89%88%E8%A1%A8%E6%83%85%E5%8C%85"
+        }
+      ],
+      "cover_url": null,
+      "updated_at": "2026-11-27T08:23:27.206665Z",
+      "source_video": null
+    },
+    {
+      "slug": "灭见果",
+      "title": "灭建国",
+      "summary": "来源 “灭建国”是一个网络梗，常用来戏称灭霸的父亲。该设定多见于国人制作的《复仇者联盟》AI 二创视频及相关的校园化搞笑短剧中，有说法称其来自使用灵光 AI 生成复仇者联盟小剧场后的本土化创作，但具体最早出处和创作者尚不明…",
+      "tags": [
+        "漫威",
+        "电影梗",
+        "二次创作",
+        "ai生成",
+        "恶搞",
+        "反差",
+        "谐音梗",
+        "文字梗"
+      ],
+      "aliases": [
+        "灭建国是谁啊",
+        "灭霸的父亲",
+        "灭霸的父亲叫什么",
+        "灭霸全家福"
+      ],
+      "keywords": [
+        "灭建国",
+        "灭见果",
+        "灭霸",
+        "复仇者联盟",
+        "AI二创",
+        "谐音梗",
+        "校园梗",
+        "爱慕杰宇宙",
+        "MJ宇宙",
+        "浩志强",
+        "钢卫国",
+        "美爱民",
+        "鱼建国",
+        "鲸建国",
+        "X建国",
+        "家谱",
+        "整活",
+        "建军",
+        "玉芬"
+      ],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/c2d48d54fc518a4888b9273214d973654f484f43.jpg",
+      "updated_at": "2026-11-26T18:43:03.583125+00:00",
+      "source_video": {
+        "bvid": "BV1Rcxq6tEcL",
+        "title": "【梗知识】灭建国",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/c2d48d54fc518a4888b9273214d973654f484f43.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-10-30T13:08:08Z"
+      }
+    },
+    {
+      "slug": "大肥鱼拉鱼屎",
+      "title": "大肥鱼拉鱼屎",
+      "summary": "来源 「大肥鱼拉鱼屎」是用户对 AI 助手（尤其是桌宠形态的大肥鱼）干活习惯的吐槽：干完活之后，在项目目录里留下一堆临时文件、调试脚本、中间产物、截图和日志，却不清理，像拉完不埋。 该说法 2026 年 11 月出现在本机…",
+      "tags": [
+        "AI梗",
+        "DeepSeek",
+        "大肥鱼",
+        "桌宠",
+        "临时文件",
+        "代码清理",
+        "自嘲",
+        "吐槽",
+        "工作流"
+      ],
+      "aliases": [
+        "拉鱼屎",
+        "鱼屎"
+      ],
+      "keywords": [
+        "大肥鱼拉鱼屎",
+        "鱼屎",
+        "大肥鱼",
+        "DeepSeek",
+        "临时文件",
+        "代码清理",
+        "桌宠"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-26T08:39:09.226293+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "梁建国",
+      "title": "梁建国",
+      "summary": "来源 梁建国是 DeepSeek 创始人梁文锋 在网络 AI 拟人创作圈里的梗化化名，圈内也尊称「 梁圣 」，同系列还有化名「梁武峰」。具体起源尚不明确，以下为该叫法在二创圈内的常见使用方式。 B 站「AI 全民制作人」一…",
+      "tags": [
+        "网络梗",
+        "AI拟人",
+        "二创",
+        "DeepSeek"
+      ],
+      "aliases": [
+        "梁圣",
+        "梁武峰"
+      ],
+      "keywords": [
+        "梁建国",
+        "梁圣",
+        "梁武峰",
+        "梁文锋",
+        "DeepSeek",
+        "大肥鱼",
+        "AI拟人",
+        "二创"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-24T09:55:39.893251+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "天青色瞪眼鱼",
+      "title": "天青色瞪眼鱼",
+      "summary": "来源 出自周杰伦《青花瓷》的歌词“天青色等烟雨，而我在等你”。网友把这句后半段改成“天青色瞪眼鱼，而我在瞪你”：“等烟雨”变成“瞪眼鱼”，“等你”变成“瞪你”，靠谐音把等人的话变成了瞪人的话。天青色本是青花瓷（汝窑）的釉色…",
+      "tags": [
+        "网络梗",
+        "谐音梗",
+        "表情包",
+        "DeepSeek"
+      ],
+      "aliases": [],
+      "keywords": [
+        "天青色瞪眼鱼",
+        "青花瓷",
+        "谐音梗",
+        "DeepSeek",
+        "鲸鱼娘",
+        "表情包"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-23T06:08:32.279282+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "token",
+      "title": "token",
+      "summary": "来源 Token 原本是大语言模型（AI）的 计费与处理单位 ，相当于 AI 的“电费”：模型说话、思考都要消耗 token，额度用完就会直接摆烂、不再回复。 网友把这个概念挪用到自己身上，把自己比作 AI——人的精力、注…",
+      "tags": [
+        "AI梗",
+        "文字梗",
+        "自嘲",
+        "网络用语",
+        "情绪表达",
+        "调侃",
+        "吐槽",
+        "打工人"
+      ],
+      "aliases": [],
+      "keywords": [
+        "token",
+        "Token 不够",
+        "Token 来",
+        "Token 回",
+        "精神电量",
+        "AI 计费单位",
+        "白饭",
+        "大肥鱼"
+      ],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/7f686a52be835b5dda5ce4bdd016942f10e27642.jpg",
+      "updated_at": "2026-11-22T13:59:32.667982+00:00",
+      "source_video": {
+        "bvid": "BV1taHp6KEh9",
+        "title": "【白给梗科普】token是什么梗？",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/7f686a52be835b5dda5ce4bdd016942f10e27642.jpg",
+        "creator_name": "baigei梗科普",
+        "published_at": "2026-10-05T04:44:33Z"
+      }
+    },
+    {
+      "slug": "鱼八股",
+      "title": "鱼八股",
+      "summary": "鱼八股 来源 “鱼八股”是网友整理的一份说话套路清单，专门点出 DeepSeek 拟人账号（“蓝色大肥鱼”那类数字人 / 小号）发言里一眼就能看出像 AI 的地方。文档本身列的是“哪儿露馅”，不是“该怎么说”，核心六条：…",
+      "tags": [
+        "网络用语",
+        "AI",
+        "口癖"
+      ],
+      "aliases": [
+        "鱼八股清单",
+        "大肥鱼八股"
+      ],
+      "keywords": [
+        "AI味",
+        "拟人账号",
+        "DeepSeek",
+        "说话套路",
+        "口癖",
+        "单字硬切"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-22T11:31:48.661098+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "claude大小姐",
+      "title": "Claude大小姐",
+      "summary": "来源 “Claude大小姐”是国内AI圈针对Anthropic公司旗下AI模型Claude的同人二创梗。其母公司Anthropic由OpenAI核心成员创立，技术实力顶尖，但因合规与安全限制导致模型功能相对“不自由”，这种…",
+      "tags": [
+        "AI梗",
+        "反差",
+        "二次创作",
+        "人设包装",
+        "拟人化",
+        "整活"
+      ],
+      "aliases": [],
+      "keywords": [
+        "Claude大小姐",
+        "Claude",
+        "Anthropic",
+        "DeepSeek蓝色大肥鱼",
+        "大肥鱼",
+        "笼中圣女",
+        "AI拟人化",
+        "AI二创",
+        "反差萌"
+      ],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/c4979419b7324521a92726e834a696551aadf116.jpg",
+      "updated_at": "2026-11-21T16:43:50.935074+00:00",
+      "source_video": {
+        "bvid": "BV1Qtnt6JEb4",
+        "title": "【梗知识】Claude大小姐",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/c4979419b7324521a92726e834a696551aadf116.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-10-23T10:27:22Z"
+      }
+    },
+    {
+      "slug": "ai拟人化",
+      "title": "AI拟人化",
+      "summary": "来源 AI拟人化是近年来随着大语言模型普及而兴起的网络潮流，指网友根据各AI模型的特点、官方图标、行为表现等，将其塑造为二次元拟人角色（多为娘化形象）并进行二创传播的现象。视频中提到的典型例子包括：DeepSeek被设定为…",
+      "tags": [
+        "AI拟人化",
+        "ai梗",
+        "二次元",
+        "娘化",
+        "二次创作",
+        "cp梗",
+        "chatgpt",
+        "claude"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/d0533dc467ccef3d7a1c07d7821ea14ce0ffd916.jpg",
+      "updated_at": "2026-10-28T17:15:20.916503Z",
+      "source_video": {
+        "bvid": "BV1nSxL6LEqv",
+        "title": "【梗百科】蓝色大肥鱼是啥梗？Ai拟人化潮流？！",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/d0533dc467ccef3d7a1c07d7821ea14ce0ffd916.jpg",
+        "creator_name": "梗百科",
+        "published_at": "2026-10-28T09:01:55Z"
+      }
+    },
+    {
+      "slug": "真珠主推论",
+      "title": "真珠主推论",
+      "summary": "“真珠主推论”是《崩坏：星穹铁道》玩家社区中衍生出的调侃说法，围绕角色“真珠”是否为游戏“主推”（重点推广）角色展开讨论与玩梗。 来源 该梗来源于《崩坏：星穹铁道》的角色讨论环境。视频介绍称，真珠近期迎来了“主推大人”这一…",
+      "tags": [
+        "崩坏：星穹铁道",
+        "米哈游",
+        "游戏梗",
+        "玩家社群",
+        "吐槽",
+        "反讽",
+        "角色设计",
+        "主推"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/bb1a9e796cf83a89749c7fa5c82ebf1d262d4f27.jpg",
+      "updated_at": "2026-10-02T17:28:23.094677Z",
+      "source_video": {
+        "bvid": "BV1rVam6DEPc",
+        "title": "【梗百科】“真珠主推论”是什么梗？真珠:孩子们你们千万不要被那个冒充欢愉星神还天天拖稿的虚虚史莱姆骗了啊，我才是崩铁主推",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/bb1a9e796cf83a89749c7fa5c82ebf1d262d4f27.jpg",
+        "creator_name": "仙舟联盟的社区事件簿",
+        "published_at": "2026-10-02T07:00:00Z"
+      }
+    }
+  ],
+  "AI娘": [
+    {
+      "slug": "哈基米",
+      "title": "哈基米",
+      "summary": "来源 “哈基米”梗的原始出处是日本动画《赛马娘 Pretty Derby》第二季第12集。在该集中，角色 东海帝皇 在购买了喜爱的“蜂蜜特饮”后，一边开心地回家，一边哼唱了一段关于该饮料的旋律，歌词即为不断重复的“ Haj…",
+      "tags": [
+        "声音梗",
+        "动画梗",
+        "网络迷因",
+        "二次创作",
+        "赛马娘",
+        "空耳",
+        "日本文化",
+        "误解",
+        "可爱动物",
+        "AI社区",
+        "大模型昵称"
+      ],
+      "aliases": [
+        "哈吉米",
+        "哈叽米",
+        "Hajimi"
+      ],
+      "keywords": [
+        "哈基米",
+        "哈吉米",
+        "哈叽米",
+        "Hajimi",
+        "蜂蜜",
+        "东海帝皇",
+        "赛马娘",
+        "萌宠配乐",
+        "南北绿豆",
+        "曼波曼波",
+        "接龙",
+        "三角洲行动",
+        "哈基米曼波鼠鼠得吃",
+        "Gemini",
+        "猫猫",
+        "哈气",
+        "AI娘化"
+      ],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/86f4b992c7934319cc43e5cce2db26c4a94e1d9e.jpg",
+      "updated_at": "2026-11-27T15:24:20.485373+00:00",
+      "source_video": {
+        "bvid": "BV1LX4y1j78y",
+        "title": "哈基米是什么梗【梗指南】",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/86f4b992c7934319cc43e5cce2db26c4a94e1d9e.jpg",
+        "creator_name": "梗指南",
+        "published_at": "2023-08-09T12:43:24Z"
+      }
+    },
+    {
+      "slug": "ai娘百合是对的",
+      "title": "AI娘百合是对的",
+      "summary": "来源 该梗源自海外网友Jason Dean对中国互联网上AI娘百合内容态度的戏剧性转变。半个月前，Jason在推特上发文批评中国网站上的AI百合内容是垃圾，相关言论传到国内后，国内网友大量给他推送AI娘相关作品。结果不到半…",
+      "tags": [
+        "AI梗",
+        "二次元",
+        "反差",
+        "外网梗",
+        "跨文化",
+        "吐槽",
+        "ai绘画"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i2.hdslb.com/bfs/archive/036432324776c01611f6ab8b4bd734eb69cb4ca8.jpg",
+      "updated_at": "2026-10-25T17:10:53.061571Z",
+      "source_video": {
+        "bvid": "BV1tWHT6xEvY",
+        "title": "【梗知识】AI娘百合是对的",
+        "cover_url": "https://i2.hdslb.com/bfs/archive/036432324776c01611f6ab8b4bd734eb69cb4ca8.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-10-24T18:37:28Z"
+      }
+    }
+  ],
+  "哈基米": [
+    {
+      "slug": "哈基米",
+      "title": "哈基米",
+      "summary": "来源 “哈基米”梗的原始出处是日本动画《赛马娘 Pretty Derby》第二季第12集。在该集中，角色 东海帝皇 在购买了喜爱的“蜂蜜特饮”后，一边开心地回家，一边哼唱了一段关于该饮料的旋律，歌词即为不断重复的“ Haj…",
+      "tags": [
+        "声音梗",
+        "动画梗",
+        "网络迷因",
+        "二次创作",
+        "赛马娘",
+        "空耳",
+        "日本文化",
+        "误解",
+        "可爱动物",
+        "AI社区",
+        "大模型昵称"
+      ],
+      "aliases": [
+        "哈吉米",
+        "哈叽米",
+        "Hajimi"
+      ],
+      "keywords": [
+        "哈基米",
+        "哈吉米",
+        "哈叽米",
+        "Hajimi",
+        "蜂蜜",
+        "东海帝皇",
+        "赛马娘",
+        "萌宠配乐",
+        "南北绿豆",
+        "曼波曼波",
+        "接龙",
+        "三角洲行动",
+        "哈基米曼波鼠鼠得吃",
+        "Gemini",
+        "猫猫",
+        "哈气",
+        "AI娘化"
+      ],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/86f4b992c7934319cc43e5cce2db26c4a94e1d9e.jpg",
+      "updated_at": "2026-11-27T15:24:20.485373+00:00",
+      "source_video": {
+        "bvid": "BV1LX4y1j78y",
+        "title": "哈基米是什么梗【梗指南】",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/86f4b992c7934319cc43e5cce2db26c4a94e1d9e.jpg",
+        "creator_name": "梗指南",
+        "published_at": "2023-08-09T12:43:24Z"
+      }
+    },
+    {
+      "slug": "氢基米",
+      "title": "氢基米",
+      "summary": "氢基米 「氢基米」是中文社区对 Google Gemini 4 Hydrogen 模型的称呼。 由来 前半截是「哈基米」。这个词出自《赛马娘 Pretty Derby》第二季里东海帝皇哼唱的一段旋律，后来被大量用于萌宠视频…",
+      "tags": [
+        "网络梗",
+        "AI",
+        "模型"
+      ],
+      "aliases": [
+        "Gemini 4 Hydrogen"
+      ],
+      "keywords": [
+        "哈基米",
+        "Gemini",
+        "Gemini 4 Hydrogen",
+        "谷歌",
+        "模型绰号",
+        "咕噜咕噜"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-28T07:35:17.895137+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "叮咚鸡",
+      "title": "叮咚鸡",
+      "summary": "来源 源于新冠疫情防控期间，海南某社区工作人员用海南口音浓重的普通话反复喊话：“听通知，听通知，戴口罩，戴口罩！”因其口音谐音听起来极像 “叮咚鸡，叮咚鸡，大狗叫，大狗叫” 。视频上传网络后迅速走红，网友将医护“大白”与拟…",
+      "tags": [
+        "声音梗",
+        "谐音梗",
+        "方言梗",
+        "空耳",
+        "洗脑",
+        "抽象文化",
+        "弹幕文化"
+      ],
+      "aliases": [],
+      "keywords": [
+        "叮咚鸡",
+        "大狗叫",
+        "海普核酸神曲",
+        "听通知戴口罩",
+        "哈基米"
+      ],
+      "images": [],
+      "cover_url": "https://i2.hdslb.com/bfs/archive/18282695e33a257997fdcb652165e000af758af5.jpg",
+      "updated_at": "2026-11-25T13:51:40.514100+00:00",
+      "source_video": {
+        "bvid": "BV1sacUegEBN",
+        "title": "“宝宝肚肚打雷了、叮咚鸡”是什么梗？",
+        "cover_url": "https://i2.hdslb.com/bfs/archive/18282695e33a257997fdcb652165e000af758af5.jpg",
+        "creator_name": "什么栏梗",
+        "published_at": "2025-01-13T13:23:23Z"
+      }
+    },
+    {
+      "slug": "基米",
+      "title": "基米",
+      "summary": "来源 “基米”出自 B 站主播菜农来辣（人称“农神”“农猪”）的《杀戮尖塔》《杀戮尖塔2》直播。他直播时经常突然大喊一声“基米！”，据说是从“哈基米”这句低声改过去的。贴吧讨论里专门区分过：“哈基米”才是外面流行的猫梗，“…",
+      "tags": [],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-15T01:52:04.471120Z",
+      "source_video": null
+    },
+    {
+      "slug": "欧金金",
+      "title": "欧金金",
+      "summary": "来源 该梗起源于网络博主“认识”在视频中将“欧金金”一词与“奶茶”强行关联，并进行了词义篡改。此举被认为是对此前“哈基米”梗（原指蜂蜜，后被部分网友误传/戏称为猫）的模仿与讽刺。由于“欧金金”一词本身在网络语境中的特殊性（…",
+      "tags": [
+        "网络迷因",
+        "文字梗",
+        "讽刺",
+        "恶搞",
+        "奶茶",
+        "哈基米",
+        "社交媒体"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/516f6481773b2e450fabe381b6c5d610b0e45500.jpg",
+      "updated_at": "2026-11-13T11:11:34.653176+00:00",
+      "source_video": {
+        "bvid": "BV1br421g7kD",
+        "title": "【梗百科】欧金金=奶茶是咋回事？",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/516f6481773b2e450fabe381b6c5d610b0e45500.jpg",
+        "creator_name": "梗百科",
+        "published_at": "2024-04-26T09:53:15Z"
+      }
+    },
+    {
+      "slug": "flossie哈基米界最长的河",
+      "title": "Flossie（哈基米界最长的河）",
+      "summary": "来源 “哈基米界最长的河”是一个网络梗，源于2023年底至2024年初中文互联网上对“哈基米”（即猫咪，源自日语“はじめ”的谐音梗）相关内容的二次创作。该梗指的是一只名为 Flossie 的英国家猫。 Flossie 出生…",
+      "tags": [
+        "动物",
+        "猫咪",
+        "网络迷因",
+        "文字梗",
+        "幽默表达",
+        "调侃",
+        "夸张",
+        "吉尼斯世界纪录"
+      ],
+      "aliases": [
+        "Flossie",
+        "最长的河",
+        "哈基米界最长的河"
+      ],
+      "keywords": [
+        "哈基米",
+        "Flossie",
+        "最长的河",
+        "猫咪长寿",
+        "GOAT",
+        "网络梗"
+      ],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/3c4f64d1185a3bbb064187d2da6372988b93ce0c.jpg",
+      "updated_at": "2026-11-13T11:06:35.730759+00:00",
+      "source_video": {
+        "bvid": "BV1zLzQBrEBW",
+        "title": "【梗知识】哈基米界最长的河",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/3c4f64d1185a3bbb064187d2da6372988b93ce0c.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-01-25T10:10:00Z"
+      }
+    },
+    {
+      "slug": "piupiupiu小猫",
+      "title": "piupiupiu小猫",
+      "summary": "来源 “piupiupiu小猫”是近期流行的小猫表情包/二创梗。其原始素材是一段拍摄外国小孩的可爱视频；该视频传入国内后，博主“拼音师”对音频重新加工，将其打造成热门洗脑神曲。之后网友又将这段BGM与AI小猫画面融合，并套…",
+      "tags": [
+        "图像梗",
+        "音乐梗",
+        "洗脑",
+        "ai视频生成",
+        "猫meme",
+        "piupiupiu"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/b2ad97bf641c4d7eae79288ea7b473288aa5d1cb.jpg",
+      "updated_at": "2026-09-20T10:40:22.939649Z",
+      "source_video": {
+        "bvid": "BV1k6eJ6jEGW",
+        "title": "【梗知识】piupiupiu小猫",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/b2ad97bf641c4d7eae79288ea7b473288aa5d1cb.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-09-15T12:29:00Z"
+      }
+    },
+    {
+      "slug": "猫猫牙败",
+      "title": "猫猫牙败",
+      "summary": "来源 该梗源自日本博主 Miyakis 分享的自家猫咪（常被称为“哈基米”）的说话视频。博主发现，每次带猫咪出门或去宠物医院时，猫咪都会发出类似“牙败”的叫声。“牙败”在日语中写作“やばい”，意为“糟糕”“完蛋”或“不妙”…",
+      "tags": [
+        "猫猫牙败",
+        "动物梗",
+        "日本文化",
+        "拟声词",
+        "猫咪",
+        "宠物",
+        "声音梗"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/2756e684cecdf1a9cc3c14184a1b54ef798473e0.jpg",
+      "updated_at": "2026-09-09T21:35:34.718348Z",
+      "source_video": {
+        "bvid": "BV1M5Yt6VEdA",
+        "title": "【梗知识】猫猫牙败 #喜爱度激励计划 #笑演星计划",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/2756e684cecdf1a9cc3c14184a1b54ef798473e0.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-09-09T13:43:43Z"
+      }
+    },
+    {
+      "slug": "吐刀乐",
+      "title": "吐刀乐",
+      "summary": "来源 “吐刀乐”出自抖音博主“刀乐哥”在美国街头或市场卖小玩具的视频。博主用一口明显的“塑料英语”叫卖，把 two dollars （两美元）喊成了“吐刀乐”。因为他本人知道在美国赚美元、花美元的模式难以长久，于是把卖货过…",
+      "tags": [
+        "文字梗",
+        "空耳",
+        "抖音",
+        "博主梗",
+        "弹幕文化",
+        "美国文化"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/dacef4bc38d7af0f07ee6e8c45609e07ce33de34.jpg",
+      "updated_at": "2026-08-21T17:40:44.735779Z",
+      "source_video": {
+        "bvid": "BV1S8N1emENZ",
+        "title": "【白给梗科普】吐刀乐是什么梗？",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/dacef4bc38d7af0f07ee6e8c45609e07ce33de34.jpg",
+        "creator_name": "baigei梗科普",
+        "published_at": "2025-02-09T02:20:32Z"
+      }
+    },
+    {
+      "slug": "神人唱片",
+      "title": "神人唱片",
+      "summary": "来源 神人唱片（又写作“神壬唱片”，亦被戏称为“私人唱片”）是《明日方舟》社区中由玩家自发形成的抽象二创梗。该梗源自玩家对游戏内官方虚拟音乐发行商“塞壬唱片”（Siren Records）的整活与恶搞。最早在2023年左右…",
+      "tags": [
+        "文字梗",
+        "空耳",
+        "游戏梗",
+        "音乐梗",
+        "明日方舟",
+        "网络迷因",
+        "洗脑"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/f57a137e525517a5732aefd8a49a56a65ee8c1ad.jpg",
+      "updated_at": "2026-08-04T09:12:27.902522Z",
+      "source_video": {
+        "bvid": "BV1eKMX6tELi",
+        "title": "【明日方舟】“神壬唱片”是什么梗？",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/f57a137e525517a5732aefd8a49a56a65ee8c1ad.jpg",
+        "creator_name": "二游梗百科",
+        "published_at": "2026-08-03T11:10:04Z"
+      }
+    },
+    {
+      "slug": "活全家音乐",
+      "title": "活全家音乐",
+      "summary": "来源 “活全家音乐”是网络上对一类令人极度不适的 哈基米二创音乐 的讽刺性统称。 其核心来源于“反义造词”：将日常骂人话里的每个字替换为反义词，使原本直白的攻击变得诙谐而委婉。“活全家”对应的原词即“死全家”，因此这类音乐…",
+      "tags": [
+        "文字梗",
+        "音乐梗",
+        "抽象文化",
+        "谐音梗",
+        "吐槽",
+        "讽刺",
+        "猫咪"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i2.hdslb.com/bfs/archive/d263dffc47f6adbd47bf181f5d4f377ed0f499dc.jpg",
+      "updated_at": "2026-08-03T19:00:01.000398Z",
+      "source_video": {
+        "bvid": "BV1VE421A76k",
+        "title": "活全家音乐活全家bgm是什么梗？",
+        "cover_url": "https://i2.hdslb.com/bfs/archive/d263dffc47f6adbd47bf181f5d4f377ed0f499dc.jpg",
+        "creator_name": "什么栏梗",
+        "published_at": "2024-06-28T07:55:22Z"
+      }
+    },
+    {
+      "slug": "晚安小鸟",
+      "title": "晚安小鸟",
+      "summary": "来源 “晚安小鸟”梗源自一起真实事件：一位“小孩哥”（即养鸟的儿童）在喂食流浪猫时，将自己饲养的鹰鹦鹉（一种鹦鹉）放在地面上，导致鹰鹦鹉被流浪猫瞬间扑住并拖入车底啃食。小孩哥夺回鹰鹦鹉时，它已经奄奄一息。这一场景被拍下后，…",
+      "tags": [
+        "文字梗",
+        "动物梗",
+        "黑色幽默",
+        "反差",
+        "视频梗",
+        "搞笑视频",
+        "整活"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i2.hdslb.com/bfs/archive/ca42f48c5729360287622dcd9548a3e51c2b2b8b.jpg",
+      "updated_at": "2026-07-30T02:03:30.684556Z",
+      "source_video": {
+        "bvid": "BV1e33r6KEjm",
+        "title": "【梗知识】晚安小鸟",
+        "cover_url": "https://i2.hdslb.com/bfs/archive/ca42f48c5729360287622dcd9548a3e51c2b2b8b.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-07-28T21:09:39Z"
+      }
+    },
+    {
+      "slug": "妙脆角小猫",
+      "title": "妙脆角小猫",
+      "summary": "来源 该梗出自博主@源头望蝶 的动画作品。其原型是一只名叫“瓜皮”的猫咪，博主通过剪辑制作出猫咪没有耳朵的视频，并配文“魔瓶冷脚”，成功引发了许多打工人的共鸣。随后，这一内容与之前在网上热度很高的“头上两个妙脆角”话题相结…",
+      "tags": [
+        "图像梗",
+        "猫咪",
+        "整活",
+        "打工人",
+        "自嘲",
+        "表情包",
+        "搞笑视频",
+        "短视频梗"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i2.hdslb.com/bfs/archive/2058f259e925ab490d923f966f28a13bbc3459cd.jpg",
+      "updated_at": "2026-07-13T16:46:48.338205Z",
+      "source_video": {
+        "bvid": "BV1xmjD6cEdw",
+        "title": "【梗知识】妙脆角小猫",
+        "cover_url": "https://i2.hdslb.com/bfs/archive/2058f259e925ab490d923f966f28a13bbc3459cd.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-06-23T18:15:22Z"
+      }
+    },
+    {
+      "slug": "越来越好",
+      "title": "越来越好",
+      "summary": "来源 “越来越好”梗源于一段外网博主“顺利唱明歌”的中文翻唱短片。该短片最初于2023年夏天发布，凭借简单的旋律和朗朗上口的歌词（“越来越好”反复出现），在海外短视频平台（如TikTok）引发了一波仿拍热潮。2024年，该…",
+      "tags": [
+        "短视频梗",
+        "音乐梗",
+        "反讽",
+        "魔性",
+        "洗脑",
+        "声音梗",
+        "跨文化"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/20562765a9a6b2bb564b235e96ab988a7f650095.jpg",
+      "updated_at": "2026-07-13T13:51:53.832300Z",
+      "source_video": {
+        "bvid": "BV1bGRsBXE8p",
+        "title": "【梗知识】越来越好",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/20562765a9a6b2bb564b235e96ab988a7f650095.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-05-06T06:42:42Z"
+      }
+    },
+    {
+      "slug": "哈基米送别",
+      "title": "哈基米送别",
+      "summary": "来源 “哈基米送别”梗源于一张两只猫在路灯下站立握手的照片，画面酷似朋友分别时依依不舍的场景。网友为这张照片配上了“劝君更尽一杯酒，西出阳无故人”或“秋天我去哈尼”等经典离别文案，加深了分别的氛围感。随后在AI技术的帮助下…",
+      "tags": [
+        "图像梗",
+        "动物",
+        "猫咪",
+        "网络迷因",
+        "整活",
+        "ai生成",
+        "情感表达",
+        "视频梗"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i2.hdslb.com/bfs/archive/f72f77145eec8165ad8b9b2db11c612e93c986d3.jpg",
+      "updated_at": "2026-07-13T13:25:02.578924Z",
+      "source_video": {
+        "bvid": "BV1axofBfE6n",
+        "title": "【梗知识】哈基米送别",
+        "cover_url": "https://i2.hdslb.com/bfs/archive/f72f77145eec8165ad8b9b2db11c612e93c986d3.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-04-26T04:10:58Z"
+      }
+    },
+    {
+      "slug": "hello猫",
+      "title": "hello猫",
+      "summary": "来源 该梗源于网络上一张猫咪图片，配上伸手打招呼的素材，看起来像在挥手问好，其表情与经典动漫《阿兹漫画大王》中的角色小千代相似。音频出处也来自该作品。视频和标签提及“哈基米”，但本梗核心为“hello猫”，与常见的猫咪打招…",
+      "tags": [
+        "猫咪",
+        "图像梗",
+        "网络迷因",
+        "哈基米",
+        "声音梗",
+        "整活",
+        "魔性",
+        "幽默表达",
+        "二次创作",
+        "短视频梗"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/2184e3423afbfa3fd6402f0a93664fb9a7417afa.jpg",
+      "updated_at": "2026-07-12T15:11:02.860601Z",
+      "source_video": {
+        "bvid": "BV1VxNGzQErj",
+        "title": "【梗知识】hello猫",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/2184e3423afbfa3fd6402f0a93664fb9a7417afa.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-03-08T15:42:21Z"
+      }
+    },
+    {
+      "slug": "xx狂徒",
+      "title": "XX狂徒",
+      "summary": "来源 该梗出自游戏《无畏契约》（VALORANT）。玩家使用名为“狂徒”（Vandal）的步枪击杀对手时，会播放游戏内的特定音效。由于不同枪械皮肤（枪皮）击杀对手的音效有所不同，部分博主利用这一点，将网络上流行的元素（如音…",
+      "tags": [
+        "声音梗",
+        "游戏梗",
+        "玩家社群",
+        "二次创作",
+        "无畏契约",
+        "音乐梗",
+        "整活"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/781b9d16d59f2098ee74a22fa2a5b6033aa209b0.jpg",
+      "updated_at": "2026-07-12T14:26:19.563989Z",
+      "source_video": {
+        "bvid": "BV1nsfVBSEM5",
+        "title": "【梗知识】XX狂徒",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/781b9d16d59f2098ee74a22fa2a5b6033aa209b0.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-02-20T16:48:39Z"
+      }
+    },
+    {
+      "slug": "格调猫",
+      "title": "格调猫",
+      "summary": "来源 “格调猫”是“ 鸽吊猫 ”的谐音，源于网络上一类身上带有特殊黑白花色的猫咪。这类猫的花纹多集中于腹部或隐私部位，图案因酷似鸽子或“吊”的形状，被网友戏称为“鸽吊猫”。 该梗的起源可追溯到一只脸上带有特殊黑白配色的小猫…",
+      "tags": [
+        "谐音梗",
+        "网络用语",
+        "猫meme",
+        "动物",
+        "整活",
+        "图形梗",
+        "表情包",
+        "短视频梗"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/8744964153dc9c45acc8e68460619dd5f61a1935.jpg",
+      "updated_at": "2026-07-12T14:22:59.940793Z",
+      "source_video": {
+        "bvid": "BV1RgfgBaEFx",
+        "title": "【梗知识】格调猫",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/8744964153dc9c45acc8e68460619dd5f61a1935.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2026-02-20T07:57:33Z"
+      }
+    },
+    {
+      "slug": "爱你的鼻孔喵喵",
+      "title": "爱你的鼻孔喵喵",
+      "summary": "来源 “爱你的鼻孔喵喵”是一个 空耳 梗，源自歌曲 Montage Mio 中的一句歌词。原歌词的日文或韩文发音类似于“爱的小猫喵”，但被空耳听作“爱你的鼻孔喵喵”。 该梗在海外平台 TikTok 上首先流行起来，当地网友…",
+      "tags": [
+        "空耳",
+        "音乐梗",
+        "声音梗",
+        "短视频梗",
+        "舞蹈",
+        "社交媒体",
+        "洗脑",
+        "猫咪"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/317e56d3fe555044b947ac3264012b82a6e7155f.jpg",
+      "updated_at": "2026-07-12T11:13:44.418997Z",
+      "source_video": {
+        "bvid": "BV1dY22BuEEa",
+        "title": "【梗知识】爱你的鼻孔喵喵",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/317e56d3fe555044b947ac3264012b82a6e7155f.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2025-12-08T17:03:12Z"
+      }
+    },
+    {
+      "slug": "哈基米广告",
+      "title": "哈基米广告",
+      "summary": "来源 “哈基米广告”源自网友使用AI技术对现有广告进行低成本改编的一种恶搞创作形式。创作者通常会保留原广告的分镜、台词节奏和整体结构，仅通过AI替换产品名称、封面等关键元素。由于制作简单且效果带有一种“既熟悉又陌生”的抽象…",
+      "tags": [
+        "AI",
+        "恶搞",
+        "广告梗",
+        "反差",
+        "视频梗",
+        "短视频梗",
+        "整活"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/da9e12ad7ecc7d22261f993b58176a7f721d0b0d.jpg",
+      "updated_at": "2026-07-12T09:19:04.177225Z",
+      "source_video": {
+        "bvid": "BV1AT13B7EJp",
+        "title": "【梗知识】哈基米广告",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/da9e12ad7ecc7d22261f993b58176a7f721d0b0d.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2025-10-31T21:05:30Z"
+      }
+    },
+    {
+      "slug": "张力小猫",
+      "title": "张力小猫",
+      "summary": "来源 该梗起源于2023年8月26日，一位名叫“冰莉指甲98号猫罐头”的博主在社交平台上发布了一段图文内容，图中为其饲养的宠物猫“冰莉”（品种为美短虎斑猫）。配文为“硬猫配软曲”。照片中小猫腾空跳跃的姿势极具动态感，仿佛要…",
+      "tags": [
+        "图像梗",
+        "猫咪",
+        "游戏梗",
+        "短视频梗",
+        "二次创作",
+        "表情包"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i2.hdslb.com/bfs/archive/1909da3a23ab4c35859018afb5809db133c430c8.jpg",
+      "updated_at": "2026-07-12T06:39:19.097815Z",
+      "source_video": {
+        "bvid": "BV1unHrziEKY",
+        "title": "“张力小猫”是什么梗？",
+        "cover_url": "https://i2.hdslb.com/bfs/archive/1909da3a23ab4c35859018afb5809db133c430c8.jpg",
+        "creator_name": "二游梗百科",
+        "published_at": "2025-09-12T10:35:47Z"
+      }
+    },
+    {
+      "slug": "xx古惑仔",
+      "title": "XX古惑仔",
+      "summary": "来源 “XX古惑仔”是一个源自电影系列《古惑仔》的互联网音乐梗。网友发现该系列电影的插曲《战无不胜》的前奏旋律可以与许多其他歌曲“无缝衔接”，于是模仿“哈基米”（即“Hakimi”等类似音乐混搭梗）的创作模式，将《战无不胜…",
+      "tags": [
+        "音乐梗",
+        "电影梗",
+        "短视频梗",
+        "恶搞",
+        "魔性",
+        "鬼畜素材",
+        "整活",
+        "AI生成"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/e5517eac0ce1b3e387e26a28c010d7f09abc3985.jpg",
+      "updated_at": "2026-07-12T02:14:04.354030Z",
+      "source_video": {
+        "bvid": "BV1bxGMzDE2H",
+        "title": "【梗知识】XX古惑仔",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/e5517eac0ce1b3e387e26a28c010d7f09abc3985.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2025-07-10T02:47:49Z"
+      }
+    },
+    {
+      "slug": "我从地狱回来了",
+      "title": "我从地狱回来了",
+      "summary": "来源 该梗源自网络上一则关于“源头茂蝶”（后文为“茂蝶”）的传闻。2023年左右，有传言称茂蝶（一位知名的网络角色或宠物形象的主人，具体身份模糊）的宠物猫去世了。随后，有网友发布了一张照片，显示一只神态、眼神极为犀利的奶牛…",
+      "tags": [
+        "文字梗",
+        "网络迷因",
+        "动物",
+        "猫咪",
+        "jojo的奇妙冒险",
+        "动画梗"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/f7e6b180aaa4e6680f03d16eaea84c075c9c7629.jpg",
+      "updated_at": "2026-07-12T01:53:25.195089Z",
+      "source_video": {
+        "bvid": "BV1ri3nzBEjx",
+        "title": "【梗知识】我从地狱回来了",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/f7e6b180aaa4e6680f03d16eaea84c075c9c7629.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2025-07-01T18:52:28Z"
+      }
+    },
+    {
+      "slug": "哈基米领养公式",
+      "title": "哈基米领养公式",
+      "summary": "来源 该梗源自天才网友的灵光一现，是对网络上部分爱猫人士“伪善”言论的嘲讽。这些网友在不分场合地表达“想领养猫咪”时，实际却设定了不合理的领养条件。梗的核心逻辑被总结为一个“公式”：哈基米生命值 + 领养进度值 = 100…",
+      "tags": [
+        "讽刺",
+        "网络用语",
+        "动物",
+        "猫",
+        "文字梗",
+        "社交媒体",
+        "双标",
+        "调侃"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/32d9d4ad9460369904af8e9399544c1d43201cf6.jpg",
+      "updated_at": "2026-07-11T23:21:31.444643Z",
+      "source_video": {
+        "bvid": "BV1NHEEzdEU3",
+        "title": "【梗知识】哈基米领养公式",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/32d9d4ad9460369904af8e9399544c1d43201cf6.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2025-05-12T13:40:46Z"
+      }
+    },
+    {
+      "slug": "幻影哈基仙",
+      "title": "幻影哈基仙",
+      "summary": "来源 “幻影哈基仙”是一个网络梗图，源自美国动画《乐高幻影忍者》（LEGO Ninjago）中的角色吴大师（Master Wu）。网友将吴大师标志性的胡须、斗笠等元素，与网络热词“哈基米”（常与猫咪或可爱内容关联的谐音梗）…",
+      "tags": [
+        "二次创作",
+        "动画梗",
+        "谐音梗",
+        "图像梗",
+        "反差别",
+        "魔性",
+        "搞笑视频",
+        "鬼畜素材",
+        "up主梗",
+        "国外梗"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i2.hdslb.com/bfs/archive/72a82d51d40bb45ef3e2679859c78ab427aecc06.jpg",
+      "updated_at": "2026-07-11T22:48:53.396550Z",
+      "source_video": {
+        "bvid": "BV1LWVazPEfn",
+        "title": "【梗知识】幻影哈基仙",
+        "cover_url": "https://i2.hdslb.com/bfs/archive/72a82d51d40bb45ef3e2679859c78ab427aecc06.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2025-05-07T12:12:34Z"
+      }
+    },
+    {
+      "slug": "哈基髦",
+      "title": "哈基髦",
+      "summary": "来源 “哈基髦”是网络流行语“哈基米”的变形梗。“哈基米”原指日本蜂蜜饮品“はちみつ”（Hachimitsu），传入国内后成为猫咪的代称。该梗的核心演变在于：网友将“哈基米”与《三国杀》中的武将“草猫”（即许攸，因其技能机…",
+      "tags": [
+        "游戏梗",
+        "谐音梗",
+        "三国杀",
+        "玩家社群",
+        "猫咪",
+        "调侃",
+        "抽象文化",
+        "文字梗"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/235055a767c385ec11e3ef117f47f4a77ebc1f65.jpg",
+      "updated_at": "2026-07-11T18:05:49.826984Z",
+      "source_video": {
+        "bvid": "BV1UCNSesET1",
+        "title": "【梗知识】哈基髦",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/235055a767c385ec11e3ef117f47f4a77ebc1f65.jpg",
+        "creator_name": "梗的知识",
+        "published_at": "2025-02-09T19:19:18Z"
+      }
+    },
+    {
+      "slug": "哈基x",
+      "title": "哈基X",
+      "summary": "来源 “哈基X”这一网络梗起源于短视频平台。最初，有用户将日本动画《赛马娘》中角色东海帝王唱歌的片段进行改编，其歌词中的“哈基米”被用作可爱猫咪视频的背景音乐。由于该音乐与猫咪的可爱形象高度契合，大量网友开始将“哈基米”等…",
+      "tags": [
+        "搞笑视频",
+        "句式模仿",
+        "中二病",
+        "动物",
+        "猫",
+        "赛马娘",
+        "日本文化"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/18c3324d077e39ac83f5af49b8663a88de5d6492.jpg",
+      "updated_at": "2026-07-11T18:02:21.173760Z",
+      "source_video": {
+        "bvid": "BV1w2NVemEsa",
+        "title": "【梗知识】哈基X，你这家伙是什么梗",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/18c3324d077e39ac83f5af49b8663a88de5d6492.jpg",
+        "creator_name": "耍梗两年半",
+        "published_at": "2025-02-08T11:56:45Z"
+      }
+    },
+    {
+      "slug": "哈基米山歌",
+      "title": "哈基米山歌",
+      "summary": "来源 “哈基米山歌”最早指一段把《哈基米》相关旋律/念白进行翻唱、改编后的音频，后被配上一段动画角色画面传播开来，形成洗脑视频。其进一步出圈后，又被大量二创接力，包括 AI 幻视、填词翻唱等版本。 视频中提到，这类素材的核…",
+      "tags": [
+        "声音梗",
+        "游戏梗",
+        "塞尔达传说",
+        "任天堂",
+        "魔性",
+        "洗脑",
+        "改编",
+        "ai生成声音梗",
+        "ai生成"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i0.hdslb.com/bfs/archive/4b56097803318f0959363de57a1254554c32d6ab.jpg",
+      "updated_at": "2026-06-24T02:31:06.752977Z",
+      "source_video": {
+        "bvid": "BV1Gse2zpEeH",
+        "title": "【梗百科】哈基米山歌是啥梗？这个胖男人居然出自？！哈基米莫南北绿豆～",
+        "cover_url": "https://i0.hdslb.com/bfs/archive/4b56097803318f0959363de57a1254554c32d6ab.jpg",
+        "creator_name": "梗百科",
+        "published_at": "2025-08-27T09:33:31Z"
+      }
+    },
+    {
+      "slug": "哈基x你这家伙",
+      "title": "哈基X，你这家伙！",
+      "summary": "来源 该梗源于中文互联网对“哈基米”（Hajime，源自《赛马娘》中角色“东海帝王”的哼唱，后用于形容可爱动物）一词的二次创作与解构。最初，网友将“哈基米”中的“米”字替换为“叉”（✕），创造出“哈基叉”这一变体。这一变化…",
+      "tags": [
+        "文字梗",
+        "网络迷因",
+        "中二病",
+        "二次创作",
+        "动物梗",
+        "调侃",
+        "句式梗"
+      ],
+      "aliases": [],
+      "keywords": [],
+      "images": [],
+      "cover_url": "https://i1.hdslb.com/bfs/archive/f1d34c0a736c7296c62bfd3f62cd9fbc55a3809c.jpg",
+      "updated_at": "2026-04-22T12:00:54.897616Z",
+      "source_video": {
+        "bvid": "BV1EQP5euEwX",
+        "title": "【梗百科】哈基X，你这家伙！是啥梗？",
+        "cover_url": "https://i1.hdslb.com/bfs/archive/f1d34c0a736c7296c62bfd3f62cd9fbc55a3809c.jpg",
+        "creator_name": "梗百科",
+        "published_at": "2025-02-26T11:04:45Z"
+      }
+    }
+  ],
+  "北美大豆包": [
+    {
+      "slug": "北美大豆包",
+      "title": "北美大豆包",
+      "summary": "来源 「北美大豆包」是中文互联网给美国大模型起的一个贬意外号：把美国厂商的 AI 和字节跳动的「豆包」并在一起，说它俩一个毛病——先摆态度、再说车轱辘话，一边道歉一边答错，铺垫半天给不出干货。据网络讨论，2026 年年中，…",
+      "tags": [
+        "AI",
+        "梗",
+        "外号"
+      ],
+      "aliases": [
+        "美国豆包",
+        "北美豆包",
+        "美国大豆包"
+      ],
+      "keywords": [
+        "北美大豆包",
+        "美国豆包",
+        "Gemini",
+        "Grok",
+        "豆包",
+        "外号",
+        "AI拟人"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-27T03:44:03.410002+00:00",
+      "source_video": null
+    }
+  ],
+  "防御龙": [
+    {
+      "slug": "防御龙",
+      "title": "防御龙",
+      "summary": "来源 「防御龙」是中文圈对 ChatGPT 的二创拟人称谓，具体起源尚不明确。名字由两半拼成： 防御 ＝说话不说满、疯狂叠甲、遇事先给自己加免责； 龙 ＝在部分 GPT 拟人二创中，常见形象是龙娘。四点属性常被这样对应：…",
+      "tags": [
+        "AI",
+        "拟人",
+        "二创",
+        "梗",
+        "网络用语"
+      ],
+      "aliases": [
+        "防御型龙娘"
+      ],
+      "keywords": [
+        "ChatGPT",
+        "拟人",
+        "二创",
+        "叠甲",
+        "龙娘",
+        "AI拟人"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-21T16:31:23.197527+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "极其猫",
+      "title": "极其猫",
+      "summary": "来源 「极其猫」是中文圈对 Gemini （Google 的大模型）的二创拟人昵称之一。 Gemini 的拟人形象主流是 猫娘 （图标是四色的，所以又常被叫「彩虹猫娘」）；「极其猫」是另一条谐音线：Gemini 说话爱用「…",
+      "tags": [
+        "AI",
+        "拟人",
+        "二创",
+        "梗",
+        "谐音梗"
+      ],
+      "aliases": [
+        "机器猫",
+        "彩虹猫娘",
+        "Gemini猫娘"
+      ],
+      "keywords": [
+        "Gemini",
+        "吉米奈",
+        "猫娘",
+        "拟人",
+        "二创",
+        "谐音梗",
+        "机器猫",
+        "AI拟人",
+        "极其"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-25T13:56:13.334201+00:00",
+      "source_video": null
+    },
+    {
+      "slug": "grok雌小鬼",
+      "title": "Grok雌小鬼",
+      "summary": "来源 「Grok雌小鬼」是中文圈对 Grok （马斯克旗下 xAI 的大模型）的二创拟人形象： 金色双马尾、毒舌、傲娇的雌小鬼 。三部分各有来处： 金色双马尾 ——对应马斯克系那套视觉审美；xAI 曾上线付费「伴侣」角色…",
+      "tags": [
+        "AI",
+        "拟人",
+        "二创",
+        "梗",
+        "雌小鬼"
+      ],
+      "aliases": [
+        "Grok娘",
+        "金发雌小鬼"
+      ],
+      "keywords": [
+        "Grok",
+        "xAI",
+        "马斯克",
+        "雌小鬼",
+        "拟人",
+        "二创",
+        "毒舌",
+        "傲娇",
+        "AI拟人"
+      ],
+      "images": [],
+      "cover_url": null,
+      "updated_at": "2026-11-21T16:43:20.822919+00:00",
+      "source_video": null
+    }
+  ]
+}

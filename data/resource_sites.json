@@ -1,0 +1,81 @@
+[
+  {
+    "name": "梗鲸 / aigengtu.com",
+    "tagline": "蓝色大肥鱼档案馆与 AI 娘人设卡库",
+    "url": "https://aigengtu.com/",
+    "description": "收录 3000+ 大肥鱼相关梗图、47+ 张 DeepSeek 人设卡、鲸鱼娘百科与三视图。已作为第二个站内作品库接入 40 张精选图；该站对 DeepSeek 非常偏心，站内展示只取 12 张 DS，其余 AI 娘尽量收全。",
+    "links": [
+      {
+        "label": "DeepSeek 人设卡",
+        "url": "https://aigengtu.com/persona"
+      },
+      {
+        "label": "鲸鱼娘百科",
+        "url": "https://aigengtu.com/zh/whale-chan"
+      },
+      {
+        "label": "档案馆",
+        "url": "https://aigengtu.com/archive"
+      },
+      {
+        "label": "三视图 / 设定图",
+        "url": "https://aigengtu.com/refs"
+      }
+    ],
+    "bias": "DeepSeek 占比极高"
+  },
+  {
+    "name": "GenderSwapAI / genderswapai.com",
+    "tagline": "AI娘化图鉴与三视图参考库",
+    "url": "https://genderswapai.com/zh-CN/ai-gijinka",
+    "description": "收录 15 位 AI 娘档案、角色三视图、服装三视图、立绘和壁纸。本站已接入 24 张三视图作为第三个作品库，并逐图标注 CC BY-NC-SA 4.0 或“未标注 / 以原帖为准”。",
+    "links": [
+      {
+        "label": "AI娘化图鉴",
+        "url": "https://genderswapai.com/zh-CN/ai-gijinka"
+      },
+      {
+        "label": "三视图图库",
+        "url": "https://genderswapai.com/zh-CN/ai-gijinka/gallery"
+      },
+      {
+        "label": "DeepSeek娘",
+        "url": "https://genderswapai.com/zh-CN/ai-gijinka/deepseek"
+      },
+      {
+        "label": "GPT娘",
+        "url": "https://genderswapai.com/zh-CN/ai-gijinka/gpt"
+      }
+    ],
+    "bias": "三视图与角色参考为主"
+  },
+  {
+    "name": "梗Wiki / cnmeme.wiki",
+    "tagline": "中文网络梗百科与出处索引",
+    "url": "https://cnmeme.wiki/",
+    "description": "角色页的“相关梗”引用梗Wiki的公开摘要并保留词条链接，不复制全文。已收录极其猫、Grok雌小鬼、防御龙、Claude大小姐、北美大豆包等人物梗。",
+    "links": [
+      {
+        "label": "极其猫 / Gemini",
+        "url": "https://cnmeme.wiki/entry/%E6%9E%81%E5%85%B6%E7%8C%AB"
+      },
+      {
+        "label": "蓝色大肥鱼 / DeepSeek",
+        "url": "https://cnmeme.wiki/entry/%E8%93%9D%E8%89%B2%E5%A4%A7%E8%82%A5%E9%B1%BC"
+      },
+      {
+        "label": "Grok雌小鬼",
+        "url": "https://cnmeme.wiki/entry/grok%E9%9B%8C%E5%B0%8F%E9%AC%BC"
+      },
+      {
+        "label": "防御龙 / ChatGPT",
+        "url": "https://cnmeme.wiki/entry/%E9%98%B2%E5%BE%A1%E9%BE%99"
+      },
+      {
+        "label": "AI拟人化",
+        "url": "https://cnmeme.wiki/entry/ai%E6%8B%9F%E4%BA%BA%E5%8C%96"
+      }
+    ],
+    "bias": "仅引用摘要与链接"
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "slug": "zipzippipe",
+    "name": "ZipZipPipe",
+    "mid": "4168597",
+    "role": "核心原案 / AI娘系列作者",
+    "avatar": "assets/creators/zipzippipe.jpg",
+    "space": "https://space.bilibili.com/4168597",
+    "persona": "AI娘群像 · 统一原案",
+    "note": "以蓝色大肥鱼为起点，为 GLM、GPT、DeepSeek 等角色做统一视觉原案。这里放代表角色，不把账号头像误认成作者自设。",
+    "accent": "#5b6cff",
+    "portrait": true,
+    "images": [
+      {
+        "src": "assets/full/gpt202610170006.webp",
+        "label": "GPT娘 · 白龙女仆",
+        "source": "https://www.bilibili.com/opus/1247931464006238212",
+        "download": "assets/full/gpt202610170006.webp"
+      },
+      {
+        "src": "assets/full/deepseek202610170005.webp",
+        "label": "DeepSeek娘 · 蓝色大肥鱼",
+        "source": "https://www.bilibili.com/opus/1207046545083465747",
+        "download": "assets/full/deepseek202610170005.webp"
+      },
+      {
+        "src": "assets/full/glm202610170001.webp",
+        "label": "GLM娘 · 狐耳书记官",
+        "source": "https://www.bilibili.com/opus/1239259160558698497",
+        "download": "assets/full/glm202610170001.webp"
+      }
+    ]
+  },
+  {
+    "slug": "knife",
+    "name": "这个刀子真甜",
+    "mid": "23315338",
+    "role": "Q版蓝色大肥鱼 / 模型传播",
+    "avatar": "assets/creators/knife.jpg",
+    "space": "https://space.bilibili.com/23315338",
+    "persona": "Q 版大肥鱼 · 二头身模型",
+    "note": "把女仆鲸鱼娘压成圆滚滚的二头身 Q 版，“爱吃白饭、爱摸鱼”的传播形象由此迅速破圈。",
+    "accent": "#4f7ee8",
+    "portrait": false,
+    "images": [
+      {
+        "src": "assets/creators/gallery/knife_01.webp",
+        "label": "Q 版大肥鱼 · 暖被窝",
+        "source": "https://www.bilibili.com/video/BV1h81nzGEGv",
+        "download": "assets/creators/gallery/knife_01.jpg"
+      },
+      {
+        "src": "assets/creators/gallery/knife_02.webp",
+        "label": "大肥鱼 × 傻龙",
+        "source": "https://www.bilibili.com/video/BV1c3yqziETk",
+        "download": "assets/creators/gallery/knife_02.jpg"
+      },
+      {
+        "src": "assets/creators/gallery/knife_03.webp",
+        "label": "大肥鱼 × 千问",
+        "source": "https://www.bilibili.com/video/BV1ewyizXELZ",
+        "download": "assets/creators/gallery/knife_03.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "shangshan",
+    "name": "上善无形",
+    "mid": "4456176",
+    "role": "大肥鱼初始形象 / 二创源头之一",
+    "avatar": "assets/creators/shangshan.jpg",
+    "space": "https://space.bilibili.com/4456176",
+    "persona": "溟月 / 鲸鱼娘原型",
+    "note": "蓝色渐变长发、呆毛、鲸类头鳍、蓝眼与大型鲸尾；原本是独立 OC，后来成为 DeepSeek 鲸鱼娘二创链的原型。",
+    "accent": "#309cb0",
+    "portrait": true,
+    "images": [
+      {
+        "src": "assets/creators/gallery/shangshan-mingyue-main.webp",
+        "label": "溟月 · 原初立绘",
+        "source": "https://www.bilibili.com/opus/1231977657712771073",
+        "download": "assets/creators/gallery/shangshan-mingyue-main.webp"
+      },
+      {
+        "src": "assets/creators/gallery/shangshan_sheet.webp",
+        "label": "小鲸鱼娘 · 换装三视图",
+        "source": "https://www.bilibili.com/video/BV17i1MzDECZ",
+        "download": "assets/creators/gallery/shangshan_sheet.jpg"
+      },
+      {
+        "src": "assets/creators/gallery/shangshan_lineup.webp",
+        "label": "小鲸鱼娘 · 服装设定",
+        "source": "https://www.bilibili.com/video/BV17H1pz4ESu",
+        "download": "assets/creators/gallery/shangshan_lineup.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "yinzi",
+    "name": "尹紫鹭幻想社",
+    "mid": "1008958826",
+    "role": "AI娘模型 / 动画 / 翻唱",
+    "avatar": "assets/creators/yinzi.jpg",
+    "space": "https://space.bilibili.com/1008958826",
+    "persona": "尹紫鹭 / HermitST OC",
+    "note": "26 岁助理教授，INTJ，相信“秩序、概率与选择”；IX 星灯胸针与塔罗“隐者”是她的识别锚点。",
+    "accent": "#7764ad",
+    "portrait": true,
+    "images": [
+      {
+        "src": "assets/creators/gallery/yinzi-fullbody.webp",
+        "label": "尹紫鹭 · 全身立绘",
+        "source": "https://www.hermitst.com/characters/yinzilu/",
+        "download": "assets/creators/gallery/yinzi-fullbody.webp"
+      },
+      {
+        "src": "assets/creators/gallery/yinzi-sheet.webp",
+        "label": "尹紫鹭 · 披发设定",
+        "source": "https://www.hermitst.com/characters/yinzilu/",
+        "download": "assets/creators/gallery/yinzi-sheet.webp"
+      },
+      {
+        "src": "assets/creators/gallery/yinzi-ponytail.webp",
+        "label": "尹紫鹭 · 高马尾设定",
+        "source": "https://www.hermitst.com/characters/yinzilu/",
+        "download": "assets/creators/gallery/yinzi-ponytail.webp"
+      }
+    ]
+  },
+  {
+    "slug": "mengde",
+    "name": "蒙德砍壬",
+    "mid": "1931150416",
+    "role": "AI娘二创 / 视频制作",
+    "avatar": "assets/creators/mengde.jpg",
+    "space": "https://space.bilibili.com/1931150416",
+    "persona": "3D 大肥鱼 / 短剧版",
+    "note": "以 3D、Q 版短片和轻叙事继续扩写大肥鱼；这里补的是他常用的“版本演绎”，不是独立官方角色。",
+    "accent": "#d57a39",
+    "portrait": false,
+    "images": [
+      {
+        "src": "assets/creators/gallery/mengde_01.webp",
+        "label": "Q 版大肥鱼 · xAI 剧场",
+        "source": "https://www.bilibili.com/video/BV1NxySzyETd",
+        "download": "assets/creators/gallery/mengde_01.jpg"
+      },
+      {
+        "src": "assets/creators/gallery/mengde_02.webp",
+        "label": "大肥鱼 · 冰冰冰",
+        "source": "https://www.bilibili.com/video/BV1GwWm6DE2V",
+        "download": "assets/creators/gallery/mengde_02.jpg"
+      },
+      {
+        "src": "assets/creators/gallery/mengde_03.webp",
+        "label": "大肥鱼 · 恶鱼咆哮",
+        "source": "https://www.bilibili.com/video/BV19M4B6vExj",
+        "download": "assets/creators/gallery/mengde_03.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "zhencheng",
+    "name": "真誠最高",
+    "mid": "570592",
+    "role": "灵感来源 / AI创作",
+    "avatar": "assets/creators/zhencheng.jpg",
+    "space": "https://space.bilibili.com/570592",
+    "persona": "大肥鱼 × 白龙娘短剧版",
+    "note": "“AI 整活放映厅”式短剧，把大肥鱼、GPT 白龙娘等放进连续小剧场；这里补的是剧情版角色图。",
+    "accent": "#546ad6",
+    "portrait": false,
+    "images": [
+      {
+        "src": "assets/creators/gallery/zhencheng_01.webp",
+        "label": "大肥鱼 · 下班接女儿",
+        "source": "https://www.bilibili.com/video/BV1yKyUzBEdr",
+        "download": "assets/creators/gallery/zhencheng_01.jpg"
+      },
+      {
+        "src": "assets/creators/gallery/zhencheng_02.webp",
+        "label": "大肥鱼 · 东京干饭",
+        "source": "https://www.bilibili.com/video/BV1Nt1Wz3EXd",
+        "download": "assets/creators/gallery/zhencheng_02.jpg"
+      },
+      {
+        "src": "assets/creators/gallery/zhencheng_03.webp",
+        "label": "大肥鱼 × 白龙娘",
+        "source": "https://www.bilibili.com/video/BV1rV1FzYEbP",
+        "download": "assets/creators/gallery/zhencheng_03.jpg"
+      }
+    ]
+  }
+]
