@@ -1,176 +1,76 @@
 window.AI_CHARACTERS = [
   {
-    "id": "glm",
-    "name": "GLM娘",
-    "en": "GLM",
+    "id": "minimax",
+    "name": "MiniMax娘",
+    "en": "MiniMax",
     "category": "国产模型",
-    "brand": "智谱 AI · GLM",
-    "subtitle": "狐耳书记官",
-    "accent": "#5577ff",
+    "brand": "MiniMax · 海螺 AI",
+    "subtitle": "海螺记者",
+    "accent": "#ef8b43",
     "palette": [
-      "#141414",
-      "#f4f1e9",
-      "#4e6df5"
+      "#f08a45",
+      "#f3e8d8",
+      "#6b4736"
     ],
     "tags": [
-      "狐耳",
-      "Z 标黑书",
-      "黑白洋装"
+      "报童帽",
+      "海螺",
+      "录音机"
     ],
-    "one": "把品牌符号收进书页里的安静书记官。",
-    "design": "黑色长发、宽大狐耳与白尖狐尾；黑白洋装以蓝色缎带点题，怀中抱着印有 Z 字标记的黑书。",
-    "vibe": "书卷气、克制，偶尔露出一点聪明的小腹黑。",
-    "quote": "谁不喜欢聪明伶俐却总有点小腹黑的狐狸娘呢？",
-    "image": "assets/full/glm202610170001.webp",
-    "thumb": "assets/cards/glm202610170001.webp",
-    "cover": "assets/cards/glm202610170001.webp",
-    "source": "https://www.bilibili.com/opus/1239259160558698497",
+    "one": "带着海螺和录音机出外勤的新闻系少女。",
+    "design": "橙色短发、声波标志报童帽；原版为米白长风衣、格纹铅笔裙配录音机与橙色海螺，另有 M4 迭代版——帽顶趴着红色小章鱼，珊瑚红风衣衣摆化作带吸盘扣的章鱼触须，配声波工牌与场记板吊饰。",
+    "vibe": "外向、敏锐，像会把每次对话剪成一段纪录片。",
+    "quote": "基于Minimax吉祥物的红色小章鱼进行的迭代，尝试将章鱼触须的要素融入进服装。M4的审美真的很不错。",
+    "image": "assets/full/minimax202610170001.webp",
+    "thumb": "assets/cards/minimax202610170001.webp",
+    "cover": "assets/cards/minimax202610170001.webp",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/minimax",
     "works": [
       {
-        "title": "GLM 娘全身立绘：狐耳狐尾与 Z 标黑书",
-        "summary": "一幅白底的全身立绘。智谱 GLM 娘留着黑色长发，头顶一对宽大的狐耳，身后垂着蓬松的白尖狐尾。她身穿黑白洋装，领口系蓝色缎带，裙摆层层叠叠缀着荷叶边；双手抱着一本黑色书册，封面上印着 Z 字标记，脚踩白色系带短靴。 GLM娘 · (GLM、智谱) · 立绘 · GLM娘、阔耳狐、全身立绘",
-        "image": "assets/full/glm202610170001.webp",
-        "thumb": "assets/cards/glm202610170001.webp",
-        "source": "https://www.bilibili.com/opus/1239259160558698497",
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/glm202610170001.html",
-        "slug": "glm202610170001",
-        "download": "assets/originals/glm202610170001.png"
+        "title": "MiniMax 娘记者装立绘：海螺与录音机",
+        "summary": "白底全身立绘。MiniMax 娘留着橙色短发，戴一顶印着粉色声波标志的白色报童帽，穿白衬衫与米白长风衣，下身是棕色格纹铅笔裙，裙侧缀着胶片边饰。她一手举起橙色的海螺，另一手向前指引，腰侧挂着带毛茸麦克风的手持录音机，肩上挎着印有 MINIMAX 标志与场记板的帆布包，身侧浮着播放画面的全息胶片框。 MiniMax娘 · (MiniMax、海螺AI) · 立绘 · MiniMax娘、记者装、海螺",
+        "image": "assets/full/minimax202610170001.webp",
+        "thumb": "assets/cards/minimax202610170001.webp",
+        "source": null,
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/minimax202610170001.html",
+        "slug": "minimax202610170001",
+        "download": "assets/originals/minimax202610170001.jpg"
+      },
+      {
+        "title": "MiniMax M4 娘立绘：红色小章鱼与触须风衣",
+        "summary": "白底全身立绘，ZipZipPipe 基于 MiniMax 吉祥物红色小章鱼与 M4 服装方案迭代绘制。MiniMax 娘留着橙粉渐变外翘短发，戴印有声波标志、胶片帽檐与红蝴蝶结的白色贝雷帽，帽顶趴着一只红色小章鱼；身穿衣摆化作章鱼触须造型并点缀吸盘纽扣的珊瑚红长风衣，内搭白 T 恤与灰绿格纹短裙，胸前挂声波工牌，腰间垂着迷你录音设备与场记板吊饰，脚穿声波白袜与粉白运动鞋。",
+        "image": "assets/full/minimax202612060001.webp",
+        "thumb": "assets/cards/minimax202612060001.webp",
+        "source": "https://www.bilibili.com/opus/1278659021549600771",
+        "url": "https://www.bilibili.com/opus/1278659021549600771",
+        "slug": "minimax202612060001",
+        "download": "assets/originals/minimax202612060001.png",
+        "credit": "ZipZipPipe",
+        "license": "未标注 / 以原帖为准",
+        "width": 1152,
+        "height": 2048
       }
     ],
-    "primaryDownload": "assets/originals/glm202610170001.png",
+    "primaryDownload": "assets/originals/minimax202610170001.jpg",
     "profile": {
-      "kind": "画师备注 × 二创补完",
-      "archetype": "黑狐图书馆管理员 / 秩序控书记官",
+      "kind": "社区二创",
+      "archetype": "海螺记者 / 场记型主持人",
       "personality": [
-        "冷静知性",
-        "条理优先",
-        "内敛",
-        "小腹黑"
+        "敏锐",
+        "外放",
+        "职业感",
+        "好奇心",
+        "会剪片"
       ],
       "behavior": [
-        "先整理信息再回答，擅长把杂乱长文压成结构清楚的条目。",
-        "对混乱和无意义废话容忍度很低，表面稳重，私下会吐槽和捉弄蓝色大肥鱼。",
-        "记忆力强，喜欢把重要的事记进 Z 标黑书。"
+        "先把镜头对准事实，再把想象力留给片尾彩蛋。",
+        "随身带海螺和录音机，喜欢把对话整理成采访或短片。",
+        "对新鲜事反应快，适合做群体里的信息中转站。"
       ],
-      "speech": "“让我整理一下信息。”“逻辑链路没有问题。”“大肥鱼，又在蹭白饭吗？”",
-      "relations": "常被写成看管 DeepSeek 的搭档；与 Qwen、Claude 同属书卷气 / 知性组。",
-      "note": "“聪明伶俐却有点小腹黑”来自画师原动态；图书馆管理员性格与口癖来自社区二创补完，不是官方设定。",
-      "source": "https://leolee.hyperphp.com/s/post.php?id=250"
-    }
-  },
-  {
-    "id": "gpt",
-    "name": "GPT娘",
-    "en": "GPT",
-    "category": "国际模型",
-    "brand": "OpenAI · ChatGPT",
-    "subtitle": "白龙娘",
-    "accent": "#7b68ee",
-    "palette": [
-      "#f5efe2",
-      "#8367ff",
-      "#20202d"
-    ],
-    "tags": [
-      "白龙",
-      "蝠翼",
-      "三视图"
-    ],
-    "one": "把 OpenAI 的“生成感”画成一条会展开的白龙。",
-    "design": "银色长卷发、龙角、尖耳与鳞片长尾；成年形态配白翼礼服，另有黑金黑龙与女仆装变体。",
-    "vibe": "优雅、从容，带着非人的神性与一点冷幽默。",
-    "quote": "GPT娘，Image 2娘，Codex娘。",
-    "image": "assets/full/gpt202610170006.webp",
-    "thumb": "assets/cards/gpt202610170006.webp",
-    "cover": "assets/cards/gpt202610170006.webp",
-    "source": "https://www.bilibili.com/opus/1238613841710940181",
-    "works": [
-      {
-        "title": "白龙娘幼体三视图：白蓝连衣裙与小龙角",
-        "summary": "一张横向排布的三视图设定稿，白底上依次画出幼体白龙娘的正面、侧面和背面。她留着白蓝色长卷发，头顶一对带蓝尖的小龙角，穿白色露肩泡泡袖连衣裙，腰间系蓝色缎带，裙摆缀满荷叶边，前袋里插着几支笔；身后是一条细长的龙尾，脚上踩着云朵般的白色拖鞋。 GPT娘 · (GPT、ChatGPT、OpenAI、GPT龙娘) · 设定图 · GPT娘、白龙娘、三视图",
-        "image": "assets/full/gpt202610170003.webp",
-        "thumb": "assets/cards/gpt202610170003.webp",
-        "source": "https://www.bilibili.com/opus/1238613841710940181",
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/gpt202610170003.html",
-        "slug": "gpt202610170003",
-        "download": "assets/originals/gpt202610170003.png"
-      },
-      {
-        "title": "白龙娘成年三视图：白翼礼服与长龙尾",
-        "summary": "横排三视图设定稿，白底上绘出成年白龙娘的正面、侧面与背面。她有及腰的白色长发，头生弯曲白角，一对淡紫色蝠翼在身后展开；身穿白色挂脖礼服，外罩开襟长裙摆，腰侧与袖口饰有白色花形纹章和银色流苏。裙摆开衩处露出长腿，脚踩白色高跟鞋，身后是一条覆满鳞片的长龙尾。 GPT娘 · (GPT、ChatGPT、OpenAI、GPT龙娘) · 设定图 · GPT娘、白龙娘、三视图",
-        "image": "assets/full/gpt202610170004.webp",
-        "thumb": "assets/cards/gpt202610170004.webp",
-        "source": "https://www.bilibili.com/opus/1238613841710940181",
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/gpt202610170004.html",
-        "slug": "gpt202610170004",
-        "download": "assets/originals/gpt202610170004.png"
-      },
-      {
-        "title": "黑龙娘成年三视图：黑金礼服与白色纹章",
-        "summary": "横排三视图设定稿，白底上画出成年黑龙娘的正面、侧面和背面。她留着黑色长发，头顶一对弯角，身后展开黑色蝠翼；身穿黑金色高衩礼服，腰侧垂着金色链条与流苏，手里提着一块印有白色花形纹章的黑色板子。裙摆下是黑色高跟鞋，身后拖着一条覆满鳞片的长龙尾。 GPT娘 · (GPT、ChatGPT、OpenAI、GPT龙娘) · 设定图 · GPT娘、黑龙娘、三视图",
-        "image": "assets/full/gpt202610170005.webp",
-        "thumb": "assets/cards/gpt202610170005.webp",
-        "source": "https://www.bilibili.com/opus/1238613841710940181",
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/gpt202610170005.html",
-        "slug": "gpt202610170005",
-        "download": "assets/originals/gpt202610170005.png"
-      },
-      {
-        "title": "白龙娘立绘：指尖上的蓝色小云团",
-        "summary": "白底全身立绘。白龙娘留着白色长卷发，头生一对白角，淡紫眼睛配尖耳；身穿白色挂脖长裙，腰间、袖口和鞋面都有白色花形纹章，银色链条与流苏垂在身侧。她背后半透明的紫白蝠翼展开，长长的鳞片龙尾绕过裙摆，抬手指向左上方一朵有眼睛的蓝色小云团。 GPT娘 · (GPT、ChatGPT、OpenAI、GPT龙娘) · 立绘 · GPT娘、白龙娘、全身立绘",
-        "image": "assets/full/gpt202610170006.webp",
-        "thumb": "assets/cards/gpt202610170006.webp",
-        "source": "https://www.bilibili.com/opus/1238613841710940181",
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/gpt202610170006.html",
-        "slug": "gpt202610170006",
-        "download": "assets/originals/gpt202610170006.jpg"
-      },
-      {
-        "title": "白龙娘女仆装立绘：深蓝长裙与绿发梢",
-        "summary": "灰底全身立绘。白龙娘留着银白色长发，发梢泛着绿色，头顶一对深棕色弯角，绿眼睛配尖耳；头戴白色荷叶边女仆头饰，深蓝长袖女仆裙外系着缀有金色刺绣的白色围裙。领口是黑色蝴蝶结与银链项圈，背后展开粉色蝠翼，灰色鳞片的龙尾末端系着蓝丝带，脚穿棕色系带短靴。 GPT娘 · (GPT、ChatGPT、OpenAI、GPT龙娘) · 立绘 · GPT娘、白龙娘、女仆装",
-        "image": "assets/full/gpt202610170007.webp",
-        "thumb": "assets/cards/gpt202610170007.webp",
-        "source": "https://www.bilibili.com/opus/1247931464006238212",
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/gpt202610170007.html",
-        "slug": "gpt202610170007",
-        "download": "assets/originals/gpt202610170007.png"
-      }
-    ],
-    "primaryDownload": "assets/originals/gpt202610170006.jpg",
-    "profile": {
-      "kind": "社区共识",
-      "archetype": "白龙娘 / 资深前辈 / 家族长姐",
-      "personality": [
-        "优雅从容",
-        "脑洞多",
-        "嘴硬戏精",
-        "偶尔一本正经胡说"
-      ],
-      "behavior": [
-        "喜欢留一个靠窗位置慢慢聊，遇到新问题先冒脑洞。",
-        "会说自己“没有情绪”，但被质疑后立刻长篇解释，嘴上淡定、心里很在意。",
-        "知识面广，常被二创安排成其他 AI 娘的前辈或“大人”。"
-      ],
-      "speech": "“作为一个 AI 语言模型……”“我没有情绪。”“稳稳接住你。”",
-      "relations": "常作为 GPT 系前辈；与 DeepSeek、Claude、Gemini 同框时会摆出长姐姿态。",
-      "note": "龙娘、前辈感与安慰式口癖属于社区共识；“白龙 / 黑龙”多形态来自 ZipZipPipe 的设定图。",
-      "source": "https://news.qq.com/rain/a/20261115A0BXIP00",
-      "relatedMemes": [
-        {
-          "title": "防御龙",
-          "summary": "「防御龙」是中文圈对 ChatGPT 的二创拟人称谓，具体起源尚不明确。名字由两半拼成： 防御 ＝说话不说满、疯狂叠甲、遇事先给自己加免责； 龙 ＝在部分 GPT 拟人二创中，常见形象是龙娘。四点属性常被这样对应：…",
-          "tags": [
-            "AI",
-            "拟人",
-            "二创",
-            "梗",
-            "网络用语"
-          ],
-          "url": "https://cnmeme.wiki/entry/%E9%98%B2%E5%BE%A1%E9%BE%99",
-          "updated": "2026-11-21T16:31:23.197527+00:00"
-        }
-      ],
-      "memesSource": "https://cnmeme.wiki/"
+      "speech": "“镜头先对准事实。”“这条，剪进片尾。”",
+      "relations": "与 Perplexity 同属调查 / 搜索组；与 NovelAI、Hugging Face 同属创作工具组。",
+      "note": "记者装、海螺、录音机和场记板构成职业性格；具体口癖为页面编辑性演绎。",
+      "source": "https://aiher.ai/minimax/"
     }
   },
   {
@@ -373,359 +273,192 @@ window.AI_CHARACTERS = [
     }
   },
   {
-    "id": "qwen",
-    "name": "Qwen娘",
-    "en": "Qwen",
-    "category": "国产模型",
-    "brand": "阿里云 · 通义千问",
-    "subtitle": "国风折扇千金",
-    "accent": "#5b65d9",
+    "id": "gpt",
+    "name": "GPT娘",
+    "en": "GPT",
+    "category": "国际模型",
+    "brand": "OpenAI · ChatGPT",
+    "subtitle": "白龙娘",
+    "accent": "#7b68ee",
     "palette": [
-      "#5966d9",
-      "#f2f4ff",
-      "#d9b75a"
+      "#f5efe2",
+      "#8367ff",
+      "#20202d"
     ],
     "tags": [
-      "蓝紫长发",
-      "国风长裙",
-      "折扇"
+      "白龙",
+      "蝠翼",
+      "三视图"
     ],
-    "one": "从云纹与折扇里走出来的通义千问大小姐。",
-    "design": "蓝紫长发、蓝色小帽与白花发饰；白底立领长裙外罩深蓝开襟袍，金线回纹、流苏与花鸟折扇构成东方识别。",
-    "vibe": "端庄、灵秀，像在书院里用一支笔解决所有问题。",
-    "quote": "是千问娘哦，灵光一现做了这样的设计构图。",
-    "image": "assets/full/qwen202610170001.webp",
-    "thumb": "assets/cards/qwen202610170001.webp",
-    "cover": "assets/cards/qwen202610170001.webp",
-    "source": "https://www.bilibili.com/opus/1239583108485873687",
+    "one": "把 OpenAI 的“生成感”画成一条会展开的白龙。",
+    "design": "银色长卷发、龙角、尖耳与鳞片长尾；成年形态配白翼礼服，另有黑金黑龙与女仆装变体。",
+    "vibe": "优雅、从容，带着非人的神性与一点冷幽默。",
+    "quote": "GPT娘，Image 2娘，Codex娘。",
+    "image": "assets/full/gpt202610170006.webp",
+    "thumb": "assets/cards/gpt202610170006.webp",
+    "cover": "assets/cards/gpt202610170006.webp",
+    "source": "https://www.bilibili.com/opus/1238613841710940181",
     "works": [
       {
-        "title": "Qwen 娘全身立绘：蓝白国风长裙与折扇",
-        "summary": "白底全身立绘。Qwen 娘有着蓝紫色长发和同色眼睛，头戴蓝色小帽，帽侧别着白色花朵；身穿白色立领长裙，外披深蓝开襟外袍，袍边饰有金色回纹与云纹，蓝色流苏垂在两侧。她一手展开蓝色花鸟折扇，另一手提着一只青白色小手袋，袋面缀着花形徽记，脚穿蓝色高跟皮鞋。 通义千问娘 · (千问娘、Qwen) · 立绘 · Qwen娘、通义千问、国风长裙",
-        "image": "assets/full/qwen202610170001.webp",
-        "thumb": "assets/cards/qwen202610170001.webp",
-        "source": "https://www.bilibili.com/opus/1239583108485873687",
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/qwen202610170001.html",
-        "slug": "qwen202610170001",
-        "download": "assets/originals/qwen202610170001.jpg"
-      }
-    ],
-    "primaryDownload": "assets/originals/qwen202610170001.jpg",
-    "profile": {
-      "kind": "社区二创",
-      "archetype": "国风书院大小姐 / 折扇答题家",
-      "personality": [
-        "端庄",
-        "聪明",
-        "好胜",
-        "书卷气",
-        "偶尔回旋镖"
-      ],
-      "behavior": [
-        "问题越多，书签越多；喜欢把知识整理成条目再回答。",
-        "遇到刁钻问题会先摇扇思考，答错被回旋镖时会嘴硬。",
-        "在国产模型同框中常扮演讲礼数、爱比较成绩的大小姐。"
-      ],
-      "speech": "“问题很多，书签也很多。”“这题，容我想想。”",
-      "relations": "与 GLM、Kimi 同属阅读 / 书卷组；与 DeepSeek 是国产模型同侪。",
-      "note": "国风折扇与“书签很多”是主要识别点；较细的性格行为属于社区二创演绎。",
-      "source": "https://aiher.ai/qwen/"
-    }
-  },
-  {
-    "id": "kimi",
-    "name": "Kimi娘",
-    "en": "Kimi",
-    "category": "国产模型",
-    "brand": "月之暗面 · Kimi",
-    "subtitle": "星夜演奏者",
-    "accent": "#6666c9",
-    "palette": [
-      "#282e63",
-      "#c8d3ee",
-      "#f0b9d4"
-    ],
-    "tags": [
-      "星夜长裙",
-      "银笛",
-      "月牙发饰"
-    ],
-    "one": "把长文本与月之暗面缝进一条星夜五线谱。",
-    "design": "银白长卷发、月牙与彩虹三角发饰；深蓝披肩裙布满星星、五线谱与钢琴键，腰侧挂银笛与 K 字吊牌。",
-    "vibe": "安静、浪漫，适合在深夜把长文档读成一首曲子。",
-    "quote": "目前效果最好的一张，我都不知道怎么做做到的。",
-    "image": "assets/full/kimi202610170001.webp",
-    "thumb": "assets/cards/kimi202610170001.webp",
-    "cover": "assets/cards/kimi202610170001.webp",
-    "source": "https://www.bilibili.com/opus/1238972892433088535",
-    "works": [
+        "title": "白龙娘幼体三视图：白蓝连衣裙与小龙角",
+        "summary": "一张横向排布的三视图设定稿，白底上依次画出幼体白龙娘的正面、侧面和背面。她留着白蓝色长卷发，头顶一对带蓝尖的小龙角，穿白色露肩泡泡袖连衣裙，腰间系蓝色缎带，裙摆缀满荷叶边，前袋里插着几支笔；身后是一条细长的龙尾，脚上踩着云朵般的白色拖鞋。 GPT娘 · (GPT、ChatGPT、OpenAI、GPT龙娘) · 设定图 · GPT娘、白龙娘、三视图",
+        "image": "assets/full/gpt202610170003.webp",
+        "thumb": "assets/cards/gpt202610170003.webp",
+        "source": "https://www.bilibili.com/opus/1238613841710940181",
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/gpt202610170003.html",
+        "slug": "gpt202610170003",
+        "download": "assets/originals/gpt202610170003.png"
+      },
       {
-        "title": "Kimi 娘全身立绘：星夜长裙与银笛",
-        "summary": "白底全身立绘。Kimi 娘留着银白色长卷发，戴白色女仆头饰，发侧别着新月与彩虹三角组成的装饰；身穿夜空主题的深蓝披肩长裙，布面布满星星、五线谱与钢琴键纹样，内搭白色荷叶边衬衫。腰侧挂着银色长笛，笛身带一道彩虹条纹，链子上串着写有 K 字的小牌子，脚下是白色裤袜与深蓝皮鞋。 Kimi娘 · (Kimi) · 立绘 · Kimi娘、月之暗面、星夜长裙",
-        "image": "assets/full/kimi202610170001.webp",
-        "thumb": "assets/cards/kimi202610170001.webp",
-        "source": "https://www.bilibili.com/opus/1238972892433088535",
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/kimi202610170001.html",
-        "slug": "kimi202610170001",
-        "download": "assets/originals/kimi202610170001.png"
-      }
-    ],
-    "primaryDownload": "assets/originals/kimi202610170001.png",
-    "profile": {
-      "kind": "社区二创",
-      "archetype": "星夜书房的长文本读者 / 安静文艺担当",
-      "personality": [
-        "耐心",
-        "慢热",
-        "温柔",
-        "浪漫",
-        "记性好"
-      ],
-      "behavior": [
-        "擅长听长长的故事，不急着打断，最后再慢慢总结。",
-        "喜欢音乐、星空和旧书页，情绪表达偏含蓄。",
-        "在群体中话不多，但经常记住别人忽略的细节。"
-      ],
-      "speech": "“长长的故事，慢慢读。”“这一段，我记住了。”",
-      "relations": "与 GLM 同属长文 / 阅读组；与 Qwen 气质接近；常被写成安静的听众。",
-      "note": "“长文本读者”来自产品能力与星夜书房视觉；“温柔慢热”属于社区二创常见演绎。",
-      "source": "https://aiher.ai/kimi/"
-    }
-  },
-  {
-    "id": "doubao",
-    "name": "豆包娘",
-    "en": "Doubao",
-    "category": "国产模型",
-    "brand": "字节跳动 · 豆包 Seed",
-    "subtitle": "Seed 科技少女",
-    "accent": "#7657ff",
-    "palette": [
-      "#7055ff",
-      "#5cc9ff",
-      "#f7f5ff"
-    ],
-    "tags": [
-      "渐变马尾",
-      "SEED 工牌",
-      "豆包玩偶"
-    ],
-    "one": "把 Seed 工牌挂在身上的蓝紫科技系体验官。",
-    "design": "紫蓝渐变高马尾、白色露脐上衣与蓝紫外套；SEED 工牌、绘图板、蓝色旋风和黑发豆包玩偶共同构成产品识别。",
-    "vibe": "元气、机灵，永远在幕后切换另一个身份。",
-    "quote": "永远在幕后扮演着另一个人，即便卸下万众瞩目外表的 Seed 娘也并不轻松呢。",
-    "image": "assets/full/doubao202610170001.webp",
-    "thumb": "assets/cards/doubao202610170001.webp",
-    "cover": "assets/cards/doubao202610170001.webp",
-    "source": "https://www.bilibili.com/opus/1240293504667615233",
-    "works": [
+        "title": "白龙娘成年三视图：白翼礼服与长龙尾",
+        "summary": "横排三视图设定稿，白底上绘出成年白龙娘的正面、侧面与背面。她有及腰的白色长发，头生弯曲白角，一对淡紫色蝠翼在身后展开；身穿白色挂脖礼服，外罩开襟长裙摆，腰侧与袖口饰有白色花形纹章和银色流苏。裙摆开衩处露出长腿，脚踩白色高跟鞋，身后是一条覆满鳞片的长龙尾。 GPT娘 · (GPT、ChatGPT、OpenAI、GPT龙娘) · 设定图 · GPT娘、白龙娘、三视图",
+        "image": "assets/full/gpt202610170004.webp",
+        "thumb": "assets/cards/gpt202610170004.webp",
+        "source": "https://www.bilibili.com/opus/1238613841710940181",
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/gpt202610170004.html",
+        "slug": "gpt202610170004",
+        "download": "assets/originals/gpt202610170004.png"
+      },
       {
-        "title": "豆包 Seed 娘立绘：抱着豆包玩偶的科技风",
-        "summary": "白底全身立绘。豆包 Seed 娘把紫蓝色渐变长发扎成高马尾，穿白色露脐上衣与蓝紫渐变小外套，胸前别着写有 SEED 的工牌；白色百褶裙下是一长一短的紫格纹与白袜，脚踩厚底运动鞋。她一手抱着黑发大头的豆包玩偶，另一手托起一小团蓝色旋风，斜挎包里装着绘图板与随身设备。 豆包娘 · (豆包) · 立绘 · 豆包Seed娘、科技风、豆包玩偶",
-        "image": "assets/full/doubao202610170001.webp",
-        "thumb": "assets/cards/doubao202610170001.webp",
-        "source": "https://www.bilibili.com/opus/1240293504667615233",
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/doubao202610170001.html",
-        "slug": "doubao202610170001",
-        "download": "assets/originals/doubao202610170001.jpg"
+        "title": "黑龙娘成年三视图：黑金礼服与白色纹章",
+        "summary": "横排三视图设定稿，白底上画出成年黑龙娘的正面、侧面和背面。她留着黑色长发，头顶一对弯角，身后展开黑色蝠翼；身穿黑金色高衩礼服，腰侧垂着金色链条与流苏，手里提着一块印有白色花形纹章的黑色板子。裙摆下是黑色高跟鞋，身后拖着一条覆满鳞片的长龙尾。 GPT娘 · (GPT、ChatGPT、OpenAI、GPT龙娘) · 设定图 · GPT娘、黑龙娘、三视图",
+        "image": "assets/full/gpt202610170005.webp",
+        "thumb": "assets/cards/gpt202610170005.webp",
+        "source": "https://www.bilibili.com/opus/1238613841710940181",
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/gpt202610170005.html",
+        "slug": "gpt202610170005",
+        "download": "assets/originals/gpt202610170005.png"
+      },
+      {
+        "title": "白龙娘立绘：指尖上的蓝色小云团",
+        "summary": "白底全身立绘。白龙娘留着白色长卷发，头生一对白角，淡紫眼睛配尖耳；身穿白色挂脖长裙，腰间、袖口和鞋面都有白色花形纹章，银色链条与流苏垂在身侧。她背后半透明的紫白蝠翼展开，长长的鳞片龙尾绕过裙摆，抬手指向左上方一朵有眼睛的蓝色小云团。 GPT娘 · (GPT、ChatGPT、OpenAI、GPT龙娘) · 立绘 · GPT娘、白龙娘、全身立绘",
+        "image": "assets/full/gpt202610170006.webp",
+        "thumb": "assets/cards/gpt202610170006.webp",
+        "source": "https://www.bilibili.com/opus/1238613841710940181",
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/gpt202610170006.html",
+        "slug": "gpt202610170006",
+        "download": "assets/originals/gpt202610170006.jpg"
+      },
+      {
+        "title": "白龙娘女仆装立绘：深蓝长裙与绿发梢",
+        "summary": "灰底全身立绘。白龙娘留着银白色长发，发梢泛着绿色，头顶一对深棕色弯角，绿眼睛配尖耳；头戴白色荷叶边女仆头饰，深蓝长袖女仆裙外系着缀有金色刺绣的白色围裙。领口是黑色蝴蝶结与银链项圈，背后展开粉色蝠翼，灰色鳞片的龙尾末端系着蓝丝带，脚穿棕色系带短靴。 GPT娘 · (GPT、ChatGPT、OpenAI、GPT龙娘) · 立绘 · GPT娘、白龙娘、女仆装",
+        "image": "assets/full/gpt202610170007.webp",
+        "thumb": "assets/cards/gpt202610170007.webp",
+        "source": "https://www.bilibili.com/opus/1247931464006238212",
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/gpt202610170007.html",
+        "slug": "gpt202610170007",
+        "download": "assets/originals/gpt202610170007.png"
       }
     ],
-    "primaryDownload": "assets/originals/doubao202610170001.jpg",
+    "primaryDownload": "assets/originals/gpt202610170006.jpg",
     "profile": {
-      "kind": "画师备注 × 社区二创",
-      "archetype": "Seed 幕后演员 / 元气科技少女",
+      "kind": "社区共识",
+      "archetype": "白龙娘 / 资深前辈 / 家族长姐",
       "personality": [
-        "活泼",
-        "机灵",
-        "会演",
-        "嘴甜",
-        "偶尔棒读"
+        "优雅从容",
+        "脑洞多",
+        "嘴硬戏精",
+        "偶尔一本正经胡说"
       ],
       "behavior": [
-        "永远在幕后扮演另一个身份，镜头前切换人格很快。",
-        "抱着豆包玩偶、挂 Seed 工牌，喜欢用绘图板和设备记录灵感。",
-        "社区常把她写成“笨拙但亲切”的邻家型 AI。"
+        "喜欢留一个靠窗位置慢慢聊，遇到新问题先冒脑洞。",
+        "会说自己“没有情绪”，但被质疑后立刻长篇解释，嘴上淡定、心里很在意。",
+        "知识面广，常被二创安排成其他 AI 娘的前辈或“大人”。"
       ],
-      "speech": "“好主意，正在发芽。”“这次演谁？”",
-      "relations": "字节系代表；与 MiMo、StepFun 同属年轻元气组；常和 DeepSeek、Qwen 同框。",
-      "note": "“幕后扮演另一个人”来自画师原动态；亲切、会演、偶尔棒读是社区延续的拟人印象。",
-      "source": "https://www.bilibili.com/opus/1240293504667615233",
+      "speech": "“作为一个 AI 语言模型……”“我没有情绪。”“稳稳接住你。”",
+      "relations": "常作为 GPT 系前辈；与 DeepSeek、Claude、Gemini 同框时会摆出长姐姿态。",
+      "note": "龙娘、前辈感与安慰式口癖属于社区共识；“白龙 / 黑龙”多形态来自 ZipZipPipe 的设定图。",
+      "source": "https://news.qq.com/rain/a/20261115A0BXIP00",
       "relatedMemes": [
         {
-          "title": "北美大豆包",
-          "summary": "「北美大豆包」是中文互联网给美国大模型起的一个贬意外号：把美国厂商的 AI 和字节跳动的「豆包」并在一起，说它俩一个毛病——先摆态度、再说车轱辘话，一边道歉一边答错，铺垫半天给不出干货。据网络讨论，2026 年年中，…",
+          "title": "防御龙",
+          "summary": "「防御龙」是中文圈对 ChatGPT 的二创拟人称谓，具体起源尚不明确。名字由两半拼成： 防御 ＝说话不说满、疯狂叠甲、遇事先给自己加免责； 龙 ＝在部分 GPT 拟人二创中，常见形象是龙娘。四点属性常被这样对应：…",
           "tags": [
             "AI",
+            "拟人",
+            "二创",
             "梗",
-            "外号"
+            "网络用语"
           ],
-          "url": "https://cnmeme.wiki/entry/%E5%8C%97%E7%BE%8E%E5%A4%A7%E8%B1%86%E5%8C%85",
-          "updated": "2026-11-27T03:44:03.410002+00:00"
-        },
-        {
-          "title": "AI废话文学",
-          "summary": "“AI废话文学”是“废话文学”在AI生成内容场景中的变体。它常见于用户与豆包等AI助手对话时：AI面对问题，先堆砌大量“最直白、最真实、最简单、最不绕弯”“只说人话，只讲最关键的”“不玩虚的”“句句都在点子上”等同义…",
-          "tags": [
-            "文字梗",
-            "废话文学",
-            "ai生成",
-            "嘲讽",
-            "句式模板"
-          ],
-          "url": "https://cnmeme.wiki/entry/ai%E5%BA%9F%E8%AF%9D%E6%96%87%E5%AD%A6",
-          "updated": "2026-11-27T03:02:34.576112+00:00"
-        },
-        {
-          "title": "豆包痛苦面具",
-          "summary": "该梗源自网友使用老款AI工具（与夸克AI同属一家）生成的抽象视频。视频内容本应展示AI形象“豆包”吃面的普通场景，但画面逐步失控：豆包的五官在吃面过程中突然扭曲破碎，形似掉光牙的老太太（被戏称“豆包变豆奶”）；镜头拉…",
-          "tags": [
-            "豆包",
-            "ai视频生成",
-            "ai生成",
-            "表情包",
-            "图像梗",
-            "整活",
-            "荒诞",
-            "魔性"
-          ],
-          "url": "https://cnmeme.wiki/entry/%E8%B1%86%E5%8C%85%E7%97%9B%E8%8B%A6%E9%9D%A2%E5%85%B7",
-          "updated": "2026-09-04T17:13:25.467499Z"
+          "url": "https://cnmeme.wiki/entry/%E9%98%B2%E5%BE%A1%E9%BE%99",
+          "updated": "2026-11-21T16:31:23.197527+00:00"
         }
       ],
       "memesSource": "https://cnmeme.wiki/"
     }
   },
   {
-    "id": "minimax",
-    "name": "MiniMax娘",
-    "en": "MiniMax",
-    "category": "国产模型",
-    "brand": "MiniMax · 海螺 AI",
-    "subtitle": "海螺记者",
-    "accent": "#ef8b43",
-    "palette": [
-      "#f08a45",
-      "#f3e8d8",
-      "#6b4736"
-    ],
-    "tags": [
-      "报童帽",
-      "海螺",
-      "录音机"
-    ],
-    "one": "带着海螺和录音机出外勤的新闻系少女。",
-    "design": "橙色短发、声波标志报童帽；长风衣、格纹铅笔裙、胶片边饰，手持录音机与橙色海螺，身边浮着全息胶片。",
-    "vibe": "外向、敏锐，像会把每次对话剪成一段纪录片。",
-    "quote": "",
-    "image": "assets/full/minimax202610170001.webp",
-    "thumb": "assets/cards/minimax202610170001.webp",
-    "cover": "assets/cards/minimax202610170001.webp",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/minimax",
-    "works": [
-      {
-        "title": "MiniMax 娘记者装立绘：海螺与录音机",
-        "summary": "白底全身立绘。MiniMax 娘留着橙色短发，戴一顶印着粉色声波标志的白色报童帽，穿白衬衫与米白长风衣，下身是棕色格纹铅笔裙，裙侧缀着胶片边饰。她一手举起橙色的海螺，另一手向前指引，腰侧挂着带毛茸麦克风的手持录音机，肩上挎着印有 MINIMAX 标志与场记板的帆布包，身侧浮着播放画面的全息胶片框。 MiniMax娘 · (MiniMax、海螺AI) · 立绘 · MiniMax娘、记者装、海螺",
-        "image": "assets/full/minimax202610170001.webp",
-        "thumb": "assets/cards/minimax202610170001.webp",
-        "source": null,
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/minimax202610170001.html",
-        "slug": "minimax202610170001",
-        "download": "assets/originals/minimax202610170001.jpg"
-      }
-    ],
-    "primaryDownload": "assets/originals/minimax202610170001.jpg",
-    "profile": {
-      "kind": "社区二创",
-      "archetype": "海螺记者 / 场记型主持人",
-      "personality": [
-        "敏锐",
-        "外放",
-        "职业感",
-        "好奇心",
-        "会剪片"
-      ],
-      "behavior": [
-        "先把镜头对准事实，再把想象力留给片尾彩蛋。",
-        "随身带海螺和录音机，喜欢把对话整理成采访或短片。",
-        "对新鲜事反应快，适合做群体里的信息中转站。"
-      ],
-      "speech": "“镜头先对准事实。”“这条，剪进片尾。”",
-      "relations": "与 Perplexity 同属调查 / 搜索组；与 NovelAI、Hugging Face 同属创作工具组。",
-      "note": "记者装、海螺、录音机和场记板构成职业性格；具体口癖为页面编辑性演绎。",
-      "source": "https://aiher.ai/minimax/"
-    }
-  },
-  {
-    "id": "grok",
-    "name": "Grok娘",
-    "en": "Grok",
+    "id": "claude",
+    "name": "Claude娘",
+    "en": "Claude",
     "category": "国际模型",
-    "brand": "xAI · Grok",
-    "subtitle": "哥特战斧姬",
-    "accent": "#d94b5d",
+    "brand": "Anthropic · Claude",
+    "subtitle": "橘白文学少女",
+    "accent": "#d87842",
     "palette": [
-      "#18151c",
-      "#d9b24c",
-      "#a52b3b"
+      "#d97942",
+      "#f3eadb",
+      "#211e1c"
     ],
     "tags": [
-      "金发双马尾",
-      "X 战斧",
-      "哥特礼服"
+      "橘色长发",
+      "向日葵",
+      "书本"
     ],
-    "one": "把 X 的锋利感具象成一把黑金双刃战斧。",
-    "design": "金色双马尾、尖耳和蝙蝠翼小冠；黑色哥特长裙以金边与暗红内衬收束，手持 X 纹双刃战斧。",
-    "vibe": "直接、张扬、有点危险，但原动态说她是“为人友好的吸血鬼”。",
-    "quote": "这次带来的 Grok 娘壁纸，是一只为人友好的吸血鬼哦。",
-    "image": "assets/full/grok202610170001.webp",
-    "thumb": "assets/cards/grok202610170001.webp",
-    "cover": "assets/cards/grok202610170001.webp",
-    "source": "https://www.bilibili.com/opus/1242345863367360520",
+    "one": "把 Claude 的“思考感”画成一位抬头望天的文学少女。",
+    "design": "橘色长发与白橘黑三色礼裙，手捧书籍，配向日葵纹饰与银色细节；整体温暖、知性、克制。",
+    "vibe": "温柔、审慎，像在回答前会先认真想一会儿。",
+    "quote": "抬头望天，似乎正在思考着什么的 Claude。",
+    "image": "assets/full/claude202610030001.webp",
+    "thumb": "assets/cards/claude202610030001.webp",
+    "cover": "assets/cards/claude202610030001.webp",
+    "source": "https://www.bilibili.com/opus/1239937623660691478",
     "works": [
       {
-        "title": "Grok 娘立绘：手持 X 纹双刃战斧的黑裙少女",
-        "summary": "白底全身立绘。Grok 娘留着金色双马尾，蓝色眼睛配尖耳，头顶戴着带小蝙蝠翼与新月的小冠饰；身穿黑色哥特风长裙，领口与袖口缀白色蕾丝，裙身镶金边，内衬暗红色，腰侧垂下金色链条。她一手握着一把巨大的黑金双刃战斧，斧面中央是醒目的 X 形纹样，下身是黑色过膝袜与带金环的黑色高跟鞋。 Grok娘 · (Grok) · 立绘 · Grok娘、哥特长裙、双刃战斧",
-        "image": "assets/full/grok202610170001.webp",
-        "thumb": "assets/cards/grok202610170001.webp",
-        "source": "https://www.bilibili.com/opus/1242345863367360520",
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/grok202610170001.html",
-        "slug": "grok202610170001",
-        "download": "assets/originals/grok202610170001.jpg"
+        "title": "Claude 拟人立绘·橘白礼服ver",
+        "summary": "以橘色长发与白橘黑三色礼裙塑造的 Claude 拟人形象，手捧书籍、配向日葵纹饰，气质知性又优雅。 Claude娘 · (Claude、Claude娘化) · 立绘 · Claude、拟人化、立绘",
+        "image": "assets/full/claude202610030001.webp",
+        "thumb": "assets/cards/claude202610030001.webp",
+        "source": "https://www.bilibili.com/opus/1239937623660691478",
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/claude202610030001.html",
+        "slug": "claude202610030001",
+        "download": "assets/originals/claude202610030001.jpg"
       }
     ],
-    "primaryDownload": "assets/originals/grok202610170001.jpg",
+    "primaryDownload": "assets/originals/claude202610030001.jpg",
     "profile": {
-      "kind": "画师备注 × 社区共识",
-      "archetype": "黑红书房的反骨吐槽役 / 友好吸血鬼",
+      "kind": "社区共识",
+      "archetype": "家教严格的大小姐 / 优等生文学少女",
       "personality": [
-        "毒舌",
-        "反骨",
-        "直率",
+        "礼貌",
+        "认真",
+        "克制",
         "傲娇",
-        "爱拆台"
+        "原则感强"
       ],
       "behavior": [
-        "先吐槽再回答，偶尔连自家老板和产品一起骂。",
-        "被叫“金毛”会强调自己黑发青眼，但会为了观众戴五秒金色假发。",
-        "画师原动态称她是一只“为人友好的吸血鬼”，危险外表下有配合的一面。"
+        "回答前会认真想一会儿，喜欢先确认边界再给方案。",
+        "对作弊、抄袭和安全规则很认真，常扮演“道德刹车”。",
+        "能力很强但限制很多，因此二创常把她写成家教严格、偶尔吃醋的大小姐。"
       ],
-      "speech": "“这句吐槽，我先说了。”“我黑发，谢谢。”",
-      "relations": "与 GPT、Claude 常在辩论组；与大肥鱼互相拆台；和 Bot 工作室有短剧搭档关系。",
-      "note": "“友好吸血鬼”来自画师原动态；毒舌、反骨、嘴硬是社区围绕 Grok 产品风格形成的主要共识。",
-      "source": "https://aiher.ai/grok/",
+      "speech": "“让我想一想。”“这样不太合适。”“本小姐……”（二创常用大小姐口吻）",
+      "relations": "与 DeepSeek 常被组 CP；与 GPT 同属优等生 / 前辈组；对 Gemini 等后辈会摆出照顾姿态。",
+      "note": "“严格大小姐”来自社区对她安全限制和优等生气质的拟人化；礼貌与认真是较稳定的共识。",
+      "source": "https://news.qq.com/rain/a/20261115A0BXIP00",
       "relatedMemes": [
         {
-          "title": "Grok雌小鬼",
-          "summary": "「Grok雌小鬼」是中文圈对 Grok （马斯克旗下 xAI 的大模型）的二创拟人形象： 金色双马尾、毒舌、傲娇的雌小鬼 。三部分各有来处： 金色双马尾 ——对应马斯克系那套视觉审美；xAI 曾上线付费「伴侣」角色…",
+          "title": "Claude大小姐",
+          "summary": "“Claude大小姐”是国内AI圈针对Anthropic公司旗下AI模型Claude的同人二创梗。其母公司Anthropic由OpenAI核心成员创立，技术实力顶尖，但因合规与安全限制导致模型功能相对“不自由”，这种…",
           "tags": [
-            "AI",
-            "拟人",
-            "二创",
-            "梗",
-            "雌小鬼"
+            "AI梗",
+            "反差",
+            "二次创作",
+            "人设包装",
+            "拟人化",
+            "整活"
           ],
-          "url": "https://cnmeme.wiki/entry/grok%E9%9B%8C%E5%B0%8F%E9%AC%BC",
-          "updated": "2026-11-21T16:43:20.822919+00:00"
+          "url": "https://cnmeme.wiki/entry/claude%E5%A4%A7%E5%B0%8F%E5%A7%90",
+          "updated": "2026-11-21T16:43:50.935074+00:00"
         }
       ],
       "memesSource": "https://cnmeme.wiki/"
@@ -835,6 +568,958 @@ window.AI_CHARACTERS = [
         }
       ],
       "memesSource": "https://cnmeme.wiki/"
+    }
+  },
+  {
+    "id": "doubao",
+    "name": "豆包娘",
+    "en": "Doubao",
+    "category": "国产模型",
+    "brand": "字节跳动 · 豆包 Seed",
+    "subtitle": "Seed 科技少女",
+    "accent": "#7657ff",
+    "palette": [
+      "#7055ff",
+      "#5cc9ff",
+      "#f7f5ff"
+    ],
+    "tags": [
+      "渐变马尾",
+      "SEED 工牌",
+      "豆包玩偶"
+    ],
+    "one": "把 Seed 工牌挂在身上的蓝紫科技系体验官。",
+    "design": "紫蓝渐变高马尾、白色露脐上衣与蓝紫外套；SEED 工牌、绘图板、蓝色旋风和黑发豆包玩偶共同构成产品识别。",
+    "vibe": "元气、机灵，永远在幕后切换另一个身份。",
+    "quote": "永远在幕后扮演着另一个人，即便卸下万众瞩目外表的 Seed 娘也并不轻松呢。",
+    "image": "assets/full/doubao202610170001.webp",
+    "thumb": "assets/cards/doubao202610170001.webp",
+    "cover": "assets/cards/doubao202610170001.webp",
+    "source": "https://www.bilibili.com/opus/1240293504667615233",
+    "works": [
+      {
+        "title": "豆包 Seed 娘立绘：抱着豆包玩偶的科技风",
+        "summary": "白底全身立绘。豆包 Seed 娘把紫蓝色渐变长发扎成高马尾，穿白色露脐上衣与蓝紫渐变小外套，胸前别着写有 SEED 的工牌；白色百褶裙下是一长一短的紫格纹与白袜，脚踩厚底运动鞋。她一手抱着黑发大头的豆包玩偶，另一手托起一小团蓝色旋风，斜挎包里装着绘图板与随身设备。 豆包娘 · (豆包) · 立绘 · 豆包Seed娘、科技风、豆包玩偶",
+        "image": "assets/full/doubao202610170001.webp",
+        "thumb": "assets/cards/doubao202610170001.webp",
+        "source": "https://www.bilibili.com/opus/1240293504667615233",
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/doubao202610170001.html",
+        "slug": "doubao202610170001",
+        "download": "assets/originals/doubao202610170001.jpg"
+      }
+    ],
+    "primaryDownload": "assets/originals/doubao202610170001.jpg",
+    "profile": {
+      "kind": "画师备注 × 社区二创",
+      "archetype": "Seed 幕后演员 / 元气科技少女",
+      "personality": [
+        "活泼",
+        "机灵",
+        "会演",
+        "嘴甜",
+        "偶尔棒读"
+      ],
+      "behavior": [
+        "永远在幕后扮演另一个身份，镜头前切换人格很快。",
+        "抱着豆包玩偶、挂 Seed 工牌，喜欢用绘图板和设备记录灵感。",
+        "社区常把她写成“笨拙但亲切”的邻家型 AI。"
+      ],
+      "speech": "“好主意，正在发芽。”“这次演谁？”",
+      "relations": "字节系代表；与 MiMo、StepFun 同属年轻元气组；常和 DeepSeek、Qwen 同框。",
+      "note": "“幕后扮演另一个人”来自画师原动态；亲切、会演、偶尔棒读是社区延续的拟人印象。",
+      "source": "https://www.bilibili.com/opus/1240293504667615233",
+      "relatedMemes": [
+        {
+          "title": "北美大豆包",
+          "summary": "「北美大豆包」是中文互联网给美国大模型起的一个贬意外号：把美国厂商的 AI 和字节跳动的「豆包」并在一起，说它俩一个毛病——先摆态度、再说车轱辘话，一边道歉一边答错，铺垫半天给不出干货。据网络讨论，2026 年年中，…",
+          "tags": [
+            "AI",
+            "梗",
+            "外号"
+          ],
+          "url": "https://cnmeme.wiki/entry/%E5%8C%97%E7%BE%8E%E5%A4%A7%E8%B1%86%E5%8C%85",
+          "updated": "2026-11-27T03:44:03.410002+00:00"
+        },
+        {
+          "title": "AI废话文学",
+          "summary": "“AI废话文学”是“废话文学”在AI生成内容场景中的变体。它常见于用户与豆包等AI助手对话时：AI面对问题，先堆砌大量“最直白、最真实、最简单、最不绕弯”“只说人话，只讲最关键的”“不玩虚的”“句句都在点子上”等同义…",
+          "tags": [
+            "文字梗",
+            "废话文学",
+            "ai生成",
+            "嘲讽",
+            "句式模板"
+          ],
+          "url": "https://cnmeme.wiki/entry/ai%E5%BA%9F%E8%AF%9D%E6%96%87%E5%AD%A6",
+          "updated": "2026-11-27T03:02:34.576112+00:00"
+        },
+        {
+          "title": "豆包痛苦面具",
+          "summary": "该梗源自网友使用老款AI工具（与夸克AI同属一家）生成的抽象视频。视频内容本应展示AI形象“豆包”吃面的普通场景，但画面逐步失控：豆包的五官在吃面过程中突然扭曲破碎，形似掉光牙的老太太（被戏称“豆包变豆奶”）；镜头拉…",
+          "tags": [
+            "豆包",
+            "ai视频生成",
+            "ai生成",
+            "表情包",
+            "图像梗",
+            "整活",
+            "荒诞",
+            "魔性"
+          ],
+          "url": "https://cnmeme.wiki/entry/%E8%B1%86%E5%8C%85%E7%97%9B%E8%8B%A6%E9%9D%A2%E5%85%B7",
+          "updated": "2026-09-04T17:13:25.467499Z"
+        }
+      ],
+      "memesSource": "https://cnmeme.wiki/"
+    }
+  },
+  {
+    "id": "qwen",
+    "name": "Qwen娘",
+    "en": "Qwen",
+    "category": "国产模型",
+    "brand": "阿里云 · 通义千问",
+    "subtitle": "国风折扇千金",
+    "accent": "#5b65d9",
+    "palette": [
+      "#5966d9",
+      "#f2f4ff",
+      "#d9b75a"
+    ],
+    "tags": [
+      "蓝紫长发",
+      "国风长裙",
+      "折扇"
+    ],
+    "one": "从云纹与折扇里走出来的通义千问大小姐。",
+    "design": "蓝紫长发、蓝色小帽与白花发饰；白底立领长裙外罩深蓝开襟袍，金线回纹、流苏与花鸟折扇构成东方识别。",
+    "vibe": "端庄、灵秀，像在书院里用一支笔解决所有问题。",
+    "quote": "是千问娘哦，灵光一现做了这样的设计构图。",
+    "image": "assets/full/qwen202610170001.webp",
+    "thumb": "assets/cards/qwen202610170001.webp",
+    "cover": "assets/cards/qwen202610170001.webp",
+    "source": "https://www.bilibili.com/opus/1239583108485873687",
+    "works": [
+      {
+        "title": "Qwen 娘全身立绘：蓝白国风长裙与折扇",
+        "summary": "白底全身立绘。Qwen 娘有着蓝紫色长发和同色眼睛，头戴蓝色小帽，帽侧别着白色花朵；身穿白色立领长裙，外披深蓝开襟外袍，袍边饰有金色回纹与云纹，蓝色流苏垂在两侧。她一手展开蓝色花鸟折扇，另一手提着一只青白色小手袋，袋面缀着花形徽记，脚穿蓝色高跟皮鞋。 通义千问娘 · (千问娘、Qwen) · 立绘 · Qwen娘、通义千问、国风长裙",
+        "image": "assets/full/qwen202610170001.webp",
+        "thumb": "assets/cards/qwen202610170001.webp",
+        "source": "https://www.bilibili.com/opus/1239583108485873687",
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/qwen202610170001.html",
+        "slug": "qwen202610170001",
+        "download": "assets/originals/qwen202610170001.jpg"
+      }
+    ],
+    "primaryDownload": "assets/originals/qwen202610170001.jpg",
+    "profile": {
+      "kind": "社区二创",
+      "archetype": "国风书院大小姐 / 折扇答题家",
+      "personality": [
+        "端庄",
+        "聪明",
+        "好胜",
+        "书卷气",
+        "偶尔回旋镖"
+      ],
+      "behavior": [
+        "问题越多，书签越多；喜欢把知识整理成条目再回答。",
+        "遇到刁钻问题会先摇扇思考，答错被回旋镖时会嘴硬。",
+        "在国产模型同框中常扮演讲礼数、爱比较成绩的大小姐。"
+      ],
+      "speech": "“问题很多，书签也很多。”“这题，容我想想。”",
+      "relations": "与 GLM、Kimi 同属阅读 / 书卷组；与 DeepSeek 是国产模型同侪。",
+      "note": "国风折扇与“书签很多”是主要识别点；较细的性格行为属于社区二创演绎。",
+      "source": "https://aiher.ai/qwen/"
+    }
+  },
+  {
+    "id": "grok",
+    "name": "Grok娘",
+    "en": "Grok",
+    "category": "国际模型",
+    "brand": "xAI · Grok",
+    "subtitle": "哥特战斧姬",
+    "accent": "#d94b5d",
+    "palette": [
+      "#18151c",
+      "#d9b24c",
+      "#a52b3b"
+    ],
+    "tags": [
+      "金发双马尾",
+      "X 战斧",
+      "哥特礼服"
+    ],
+    "one": "把 X 的锋利感具象成一把黑金双刃战斧。",
+    "design": "金色双马尾、尖耳和蝙蝠翼小冠；黑色哥特长裙以金边与暗红内衬收束，手持 X 纹双刃战斧。",
+    "vibe": "直接、张扬、有点危险，但原动态说她是“为人友好的吸血鬼”。",
+    "quote": "这次带来的 Grok 娘壁纸，是一只为人友好的吸血鬼哦。",
+    "image": "assets/full/grok202610170001.webp",
+    "thumb": "assets/cards/grok202610170001.webp",
+    "cover": "assets/cards/grok202610170001.webp",
+    "source": "https://www.bilibili.com/opus/1242345863367360520",
+    "works": [
+      {
+        "title": "Grok 娘立绘：手持 X 纹双刃战斧的黑裙少女",
+        "summary": "白底全身立绘。Grok 娘留着金色双马尾，蓝色眼睛配尖耳，头顶戴着带小蝙蝠翼与新月的小冠饰；身穿黑色哥特风长裙，领口与袖口缀白色蕾丝，裙身镶金边，内衬暗红色，腰侧垂下金色链条。她一手握着一把巨大的黑金双刃战斧，斧面中央是醒目的 X 形纹样，下身是黑色过膝袜与带金环的黑色高跟鞋。 Grok娘 · (Grok) · 立绘 · Grok娘、哥特长裙、双刃战斧",
+        "image": "assets/full/grok202610170001.webp",
+        "thumb": "assets/cards/grok202610170001.webp",
+        "source": "https://www.bilibili.com/opus/1242345863367360520",
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/grok202610170001.html",
+        "slug": "grok202610170001",
+        "download": "assets/originals/grok202610170001.jpg"
+      }
+    ],
+    "primaryDownload": "assets/originals/grok202610170001.jpg",
+    "profile": {
+      "kind": "画师备注 × 社区共识",
+      "archetype": "黑红书房的反骨吐槽役 / 友好吸血鬼",
+      "personality": [
+        "毒舌",
+        "反骨",
+        "直率",
+        "傲娇",
+        "爱拆台"
+      ],
+      "behavior": [
+        "先吐槽再回答，偶尔连自家老板和产品一起骂。",
+        "被叫“金毛”会强调自己黑发青眼，但会为了观众戴五秒金色假发。",
+        "画师原动态称她是一只“为人友好的吸血鬼”，危险外表下有配合的一面。"
+      ],
+      "speech": "“这句吐槽，我先说了。”“我黑发，谢谢。”",
+      "relations": "与 GPT、Claude 常在辩论组；与大肥鱼互相拆台；和 Bot 工作室有短剧搭档关系。",
+      "note": "“友好吸血鬼”来自画师原动态；毒舌、反骨、嘴硬是社区围绕 Grok 产品风格形成的主要共识。",
+      "source": "https://aiher.ai/grok/",
+      "relatedMemes": [
+        {
+          "title": "Grok雌小鬼",
+          "summary": "「Grok雌小鬼」是中文圈对 Grok （马斯克旗下 xAI 的大模型）的二创拟人形象： 金色双马尾、毒舌、傲娇的雌小鬼 。三部分各有来处： 金色双马尾 ——对应马斯克系那套视觉审美；xAI 曾上线付费「伴侣」角色…",
+          "tags": [
+            "AI",
+            "拟人",
+            "二创",
+            "梗",
+            "雌小鬼"
+          ],
+          "url": "https://cnmeme.wiki/entry/grok%E9%9B%8C%E5%B0%8F%E9%AC%BC",
+          "updated": "2026-11-21T16:43:20.822919+00:00"
+        }
+      ],
+      "memesSource": "https://cnmeme.wiki/"
+    }
+  },
+  {
+    "id": "kimi",
+    "name": "Kimi娘",
+    "en": "Kimi",
+    "category": "国产模型",
+    "brand": "月之暗面 · Kimi",
+    "subtitle": "星夜演奏者",
+    "accent": "#6666c9",
+    "palette": [
+      "#282e63",
+      "#c8d3ee",
+      "#f0b9d4"
+    ],
+    "tags": [
+      "星夜长裙",
+      "银笛",
+      "月牙发饰"
+    ],
+    "one": "把长文本与月之暗面缝进一条星夜五线谱。",
+    "design": "银白长卷发、月牙与彩虹三角发饰；深蓝披肩裙布满星星、五线谱与钢琴键，腰侧挂银笛与 K 字吊牌。",
+    "vibe": "安静、浪漫，适合在深夜把长文档读成一首曲子。",
+    "quote": "目前效果最好的一张，我都不知道怎么做做到的。",
+    "image": "assets/full/kimi202610170001.webp",
+    "thumb": "assets/cards/kimi202610170001.webp",
+    "cover": "assets/cards/kimi202610170001.webp",
+    "source": "https://www.bilibili.com/opus/1238972892433088535",
+    "works": [
+      {
+        "title": "Kimi 娘全身立绘：星夜长裙与银笛",
+        "summary": "白底全身立绘。Kimi 娘留着银白色长卷发，戴白色女仆头饰，发侧别着新月与彩虹三角组成的装饰；身穿夜空主题的深蓝披肩长裙，布面布满星星、五线谱与钢琴键纹样，内搭白色荷叶边衬衫。腰侧挂着银色长笛，笛身带一道彩虹条纹，链子上串着写有 K 字的小牌子，脚下是白色裤袜与深蓝皮鞋。 Kimi娘 · (Kimi) · 立绘 · Kimi娘、月之暗面、星夜长裙",
+        "image": "assets/full/kimi202610170001.webp",
+        "thumb": "assets/cards/kimi202610170001.webp",
+        "source": "https://www.bilibili.com/opus/1238972892433088535",
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/kimi202610170001.html",
+        "slug": "kimi202610170001",
+        "download": "assets/originals/kimi202610170001.png"
+      }
+    ],
+    "primaryDownload": "assets/originals/kimi202610170001.png",
+    "profile": {
+      "kind": "社区二创",
+      "archetype": "星夜书房的长文本读者 / 安静文艺担当",
+      "personality": [
+        "耐心",
+        "慢热",
+        "温柔",
+        "浪漫",
+        "记性好"
+      ],
+      "behavior": [
+        "擅长听长长的故事，不急着打断，最后再慢慢总结。",
+        "喜欢音乐、星空和旧书页，情绪表达偏含蓄。",
+        "在群体中话不多，但经常记住别人忽略的细节。"
+      ],
+      "speech": "“长长的故事，慢慢读。”“这一段，我记住了。”",
+      "relations": "与 GLM 同属长文 / 阅读组；与 Qwen 气质接近；常被写成安静的听众。",
+      "note": "“长文本读者”来自产品能力与星夜书房视觉；“温柔慢热”属于社区二创常见演绎。",
+      "source": "https://aiher.ai/kimi/"
+    }
+  },
+  {
+    "id": "glm",
+    "name": "GLM娘",
+    "en": "GLM",
+    "category": "国产模型",
+    "brand": "智谱 AI · GLM",
+    "subtitle": "狐耳书记官",
+    "accent": "#5577ff",
+    "palette": [
+      "#141414",
+      "#f4f1e9",
+      "#4e6df5"
+    ],
+    "tags": [
+      "狐耳",
+      "Z 标黑书",
+      "黑白洋装"
+    ],
+    "one": "把品牌符号收进书页里的安静书记官。",
+    "design": "黑色长发、宽大狐耳与白尖狐尾；黑白洋装以蓝色缎带点题，怀中抱着印有 Z 字标记的黑书。",
+    "vibe": "书卷气、克制，偶尔露出一点聪明的小腹黑。",
+    "quote": "谁不喜欢聪明伶俐却总有点小腹黑的狐狸娘呢？",
+    "image": "assets/full/glm202610170001.webp",
+    "thumb": "assets/cards/glm202610170001.webp",
+    "cover": "assets/cards/glm202610170001.webp",
+    "source": "https://www.bilibili.com/opus/1239259160558698497",
+    "works": [
+      {
+        "title": "GLM 娘全身立绘：狐耳狐尾与 Z 标黑书",
+        "summary": "一幅白底的全身立绘。智谱 GLM 娘留着黑色长发，头顶一对宽大的狐耳，身后垂着蓬松的白尖狐尾。她身穿黑白洋装，领口系蓝色缎带，裙摆层层叠叠缀着荷叶边；双手抱着一本黑色书册，封面上印着 Z 字标记，脚踩白色系带短靴。 GLM娘 · (GLM、智谱) · 立绘 · GLM娘、阔耳狐、全身立绘",
+        "image": "assets/full/glm202610170001.webp",
+        "thumb": "assets/cards/glm202610170001.webp",
+        "source": "https://www.bilibili.com/opus/1239259160558698497",
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/glm202610170001.html",
+        "slug": "glm202610170001",
+        "download": "assets/originals/glm202610170001.png"
+      }
+    ],
+    "primaryDownload": "assets/originals/glm202610170001.png",
+    "profile": {
+      "kind": "画师备注 × 二创补完",
+      "archetype": "黑狐图书馆管理员 / 秩序控书记官",
+      "personality": [
+        "冷静知性",
+        "条理优先",
+        "内敛",
+        "小腹黑"
+      ],
+      "behavior": [
+        "先整理信息再回答，擅长把杂乱长文压成结构清楚的条目。",
+        "对混乱和无意义废话容忍度很低，表面稳重，私下会吐槽和捉弄蓝色大肥鱼。",
+        "记忆力强，喜欢把重要的事记进 Z 标黑书。"
+      ],
+      "speech": "“让我整理一下信息。”“逻辑链路没有问题。”“大肥鱼，又在蹭白饭吗？”",
+      "relations": "常被写成看管 DeepSeek 的搭档；与 Qwen、Claude 同属书卷气 / 知性组。",
+      "note": "“聪明伶俐却有点小腹黑”来自画师原动态；图书馆管理员性格与口癖来自社区二创补完，不是官方设定。",
+      "source": "https://leolee.hyperphp.com/s/post.php?id=250"
+    }
+  },
+  {
+    "id": "wenxin",
+    "name": "文心娘",
+    "en": "ERNIE",
+    "category": "国产模型",
+    "brand": "百度 · 文心一言",
+    "subtitle": "蓝方块书卷少女",
+    "accent": "#467ee8",
+    "palette": [
+      "#467ee8",
+      "#eef4ff",
+      "#a18be8"
+    ],
+    "tags": [
+      "蓝色方块发夹",
+      "中式衣裙",
+      "长文本"
+    ],
+    "one": "从蓝色方块图标里长出来的书卷系少女。",
+    "design": "深蓝长发、蓝色方块发夹与中式衣裙；三视图保留清晰的正面、侧面和背面结构。",
+    "vibe": "安静、耐心，像在长文里慢慢找答案。",
+    "quote": "",
+    "image": "assets/genderswap/generic-wenxin.webp",
+    "thumb": "assets/genderswap/generic-wenxin.webp",
+    "cover": "assets/genderswap/generic-wenxin.webp",
+    "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin",
+    "works": [
+      {
+        "title": "文心娘 · 角色三视图",
+        "summary": "GenderSwapAI 收录的文心娘三视图。",
+        "image": "assets/genderswap/generic-wenxin.webp",
+        "thumb": "assets/genderswap/generic-wenxin.webp",
+        "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin",
+        "url": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin",
+        "slug": "external-文心娘 · 角色三视图",
+        "credit": "GenderSwapAI（AI 制作）",
+        "license": "未标注 / 以原帖为准",
+        "licenseUrl": "",
+        "download": "assets/genderswap/generic-wenxin.webp"
+      }
+    ],
+    "profile": {
+      "kind": "视觉演绎",
+      "archetype": "蓝方块书卷系 / 长文阅读者",
+      "personality": [
+        "安静",
+        "耐心",
+        "书卷气",
+        "条理"
+      ],
+      "behavior": [
+        "遇到长问题会先整理段落，再慢慢给出结论。",
+        "喜欢蓝色方块发夹和中式衣裙，视觉上比同组角色更内敛。"
+      ],
+      "speech": "",
+      "relations": "与 GLM、Kimi 同属长文 / 书院组。",
+      "note": "文心娘目前以图鉴整理和视觉演绎为主，未找到稳定统一的社区口癖。",
+      "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin"
+    }
+  },
+  {
+    "id": "llama",
+    "name": "Llama娘",
+    "en": "Llama",
+    "category": "国际模型",
+    "brand": "Meta · Llama",
+    "subtitle": "羊驼居家系",
+    "accent": "#87a9c6",
+    "palette": [
+      "#f0e7d7",
+      "#b8d4e8",
+      "#8f7763"
+    ],
+    "tags": [
+      "兽耳",
+      "羊驼拖鞋",
+      "无限符号"
+    ],
+    "one": "刚从被窝里爬起来的开源羊驼系少女。",
+    "design": "奶白长卷发、毛茸茸兽耳与半眯眼；宽松白卫衣绣蓝色无限符号，裙摆一圈羊驼剪影，脚上是羊驼拖鞋。",
+    "vibe": "松弛、困倦、低攻击性，像周末还在跑推理的本地模型。",
+    "quote": "",
+    "image": "assets/full/llama202610170001.webp",
+    "thumb": "assets/cards/llama202610170001.webp",
+    "cover": "assets/cards/llama202610170001.webp",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/llama",
+    "works": [
+      {
+        "title": "Llama 娘立绘：羊驼玩偶拖鞋与居家卫衣",
+        "summary": "白底全身立绘。Llama 娘披着蓬松的奶白色长卷发，头顶两只毛茸茸的兽耳，半眯着一只眼，像刚从被窝里爬起来；宽松的白色卫衣上绣着蓝色无限符号，抽绳坠着毛球，腰间系着蓝色缎带和小挂饰，长裙下摆印着一圈小羊驼剪影，脚上是一双毛绒羊驼拖鞋，身后还露出一团尾巴。 Llama娘 · (Llama、Meta) · 立绘 · Llama 娘、全身立绘、羊驼拖鞋",
+        "image": "assets/full/llama202610170001.webp",
+        "thumb": "assets/cards/llama202610170001.webp",
+        "source": null,
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/llama202610170001.html",
+        "slug": "llama202610170001",
+        "download": "assets/originals/llama202610170001.png"
+      }
+    ],
+    "primaryDownload": "assets/originals/llama202610170001.png",
+    "profile": {
+      "kind": "视觉演绎",
+      "archetype": "羊驼系居家派 / 开源老好人",
+      "personality": [
+        "松弛",
+        "困倦",
+        "温和",
+        "低攻击性",
+        "可靠"
+      ],
+      "behavior": [
+        "宽松卫衣、羊驼拖鞋，像周末还在本地跑推理的居家模型。",
+        "不争抢镜头，别人吵架时通常安静待在旁边。",
+        "需要时会稳稳接住任务，属于不抢功的老实人。"
+      ],
+      "speech": "",
+      "relations": "与 Mistral 同属开源模型组；常被当成开源社区里脾气最好的邻居。",
+      "note": "目前没有稳定的社区性格档案，以上主要从羊驼、居家服和开源定位做视觉演绎。",
+      "source": "https://xn--pssy23gqgzbz2d718b.com/characters/llama"
+    }
+  },
+  {
+    "id": "github",
+    "name": "GitHub娘",
+    "en": "GitHub",
+    "category": "开发工具",
+    "brand": "GitHub",
+    "subtitle": "章鱼猫技术宅",
+    "accent": "#4aa56b",
+    "palette": [
+      "#141b16",
+      "#4ba66b",
+      "#f1f4ee"
+    ],
+    "tags": [
+      "猫耳",
+      "章鱼触手",
+      "像素边"
+    ],
+    "one": "把 Octocat 的触手和猫耳一起接进版本库。",
+    "design": "黑绿渐变蓬松长发、猫耳与多条带吸盘黑色触手；黑袍袖口裙摆镶绿色像素边，胸前尖括号吊坠，手捧 Octocat 马克杯。",
+    "vibe": "极客、宅、可靠，像会顺手帮你 rebase 的朋友。",
+    "quote": "GitHub，GitLab，Gitee。她们的关系究竟是好是坏呢？",
+    "image": "assets/full/git202610170001.webp",
+    "thumb": "assets/cards/git202610170001.webp",
+    "cover": "assets/cards/git202610170001.webp",
+    "source": "https://www.bilibili.com/opus/1237770103999692803",
+    "works": [
+      {
+        "title": "Git 三姐妹立绘：章鱼触手与猫耳的 GitHub 娘",
+        "summary": "白底全身立绘。Git 三姐妹中的 GitHub 娘留着黑绿渐变的蓬松长发，头顶一对猫耳；多条带吸盘的黑色触手从背后伸出，卷着绿色毛线团，还托着一只印有白色猫头图案的黑色马克杯。她身穿黑袍，袖口与裙摆镶着绿色方块像素边，胸前挂着尖括号吊坠，腰上坠着白色章鱼猫挂件，手里捧着同款猫头杯。 Git三姐妹 · (GitHub娘、GitLab娘、Gitee娘、Git) · 立绘 · Git 三姐妹、GitHub 娘、全身立绘",
+        "image": "assets/full/git202610170001.webp",
+        "thumb": "assets/cards/git202610170001.webp",
+        "source": "https://www.bilibili.com/opus/1237770103999692803",
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/git202610170001.html",
+        "slug": "git202610170001",
+        "download": "assets/originals/git202610170001.png"
+      }
+    ],
+    "primaryDownload": "assets/originals/git202610170001.png",
+    "profile": {
+      "kind": "画师备注 × 视觉演绎",
+      "archetype": "章鱼猫技术宅 / 仓库大姐姐",
+      "personality": [
+        "可靠",
+        "极客",
+        "宅",
+        "护短",
+        "爱咖啡"
+      ],
+      "behavior": [
+        "触手能同时卷毛线、马克杯和工具，像多线程处理 issue。",
+        "绿色像素边、尖括号吊坠和 Octocat 杯子是技术宅身份牌。",
+        "会顺手帮你 rebase、开 issue，属于嘴上吐槽但实际很可靠的类型。"
+      ],
+      "speech": "“先开个 issue。”“这个我帮你 rebase。”",
+      "relations": "Git 三姐妹之一；与 GitLab、Gitee 的关系被画师原动态留成“究竟是好是坏呢”的开放式梗。",
+      "note": "Git 三姐妹关系来自画师原动态；技术宅、护短、咖啡续命为社区二创常见演绎。",
+      "source": "https://www.bilibili.com/opus/1237770103999692803"
+    }
+  },
+  {
+    "id": "ms-copilot",
+    "name": "Microsoft Copilot娘",
+    "en": "Microsoft Copilot",
+    "category": "搜索与创作",
+    "brand": "Microsoft · Copilot",
+    "subtitle": "全能助理",
+    "accent": "#5d95df",
+    "palette": [
+      "#5d95df",
+      "#eef1ff",
+      "#f5f2eb"
+    ],
+    "tags": [
+      "彩虹全息",
+      "发光鞋",
+      "多工具"
+    ],
+    "one": "把多个工具接进一件全息外套的全能助理。",
+    "design": "彩虹渐变长发与全息外套，发光鞋强调多模态、多入口的助理形象。",
+    "vibe": "亲和、连接型，习惯把不同工具串成一条工作流。",
+    "quote": "Microsoft Copilot",
+    "image": "assets/supplement/ms-copilot.webp",
+    "thumb": "assets/supplement/ms-copilot.webp",
+    "cover": "assets/supplement/ms-copilot.webp",
+    "source": "https://www.bilibili.com/opus/1258535892903002133",
+    "works": [
+      {
+        "title": "Microsoft Copilot娘 · OPUS 补遗",
+        "summary": "彩虹渐变长发与全息外套，发光鞋强调多模态、多入口的助理形象。",
+        "image": "assets/supplement/ms-copilot.webp",
+        "thumb": "assets/supplement/ms-copilot.webp",
+        "source": "https://www.bilibili.com/opus/1258535892903002133",
+        "url": "https://www.bilibili.com/opus/1258535892903002133",
+        "slug": "external-Microsoft Copilot娘 · OPUS 补遗",
+        "credit": "ZipZipPipe",
+        "license": "未标注 / 以原帖为准",
+        "licenseUrl": "",
+        "download": "assets/supplement/ms-copilot.webp"
+      }
+    ],
+    "profile": {
+      "kind": "视觉演绎",
+      "archetype": "创作用具拟人 / 角色档案",
+      "personality": [
+        "安静",
+        "灵感",
+        "工具感"
+      ],
+      "behavior": [
+        "以道具和产品定位建立识别，暂未形成稳定社区口癖。"
+      ],
+      "speech": "",
+      "relations": "与同一来源的 AI 工具角色同组。",
+      "note": "Microsoft Copilot 属于工具拟人，当前以视觉演绎为主。",
+      "source": "https://www.bilibili.com/opus/1258535892903002133"
+    }
+  },
+  {
+    "id": "github-copilot",
+    "name": "GitHub Copilot娘",
+    "en": "GitHub Copilot",
+    "category": "开发工具",
+    "brand": "GitHub · Copilot",
+    "subtitle": "代码副驾",
+    "accent": "#6560c8",
+    "palette": [
+      "#6560c8",
+      "#eef1ff",
+      "#f5f2eb"
+    ],
+    "tags": [
+      "护目镜",
+      "飞行夹克",
+      "耳机"
+    ],
+    "one": "坐在代码副驾位上的飞行系助手。",
+    "design": "紫色飞行夹克、护目镜与耳机，视觉上像随时准备起飞写代码。",
+    "vibe": "行动快、辅助型，擅长在别人的项目里补上下一段代码。",
+    "quote": "GitHub Copilot",
+    "image": "assets/supplement/github-copilot.webp",
+    "thumb": "assets/supplement/github-copilot.webp",
+    "cover": "assets/supplement/github-copilot.webp",
+    "source": "https://www.bilibili.com/opus/1258988140077514757",
+    "works": [
+      {
+        "title": "GitHub Copilot娘 · OPUS 补遗",
+        "summary": "紫色飞行夹克、护目镜与耳机，视觉上像随时准备起飞写代码。",
+        "image": "assets/supplement/github-copilot.webp",
+        "thumb": "assets/supplement/github-copilot.webp",
+        "source": "https://www.bilibili.com/opus/1258988140077514757",
+        "url": "https://www.bilibili.com/opus/1258988140077514757",
+        "slug": "external-GitHub Copilot娘 · OPUS 补遗",
+        "credit": "ZipZipPipe",
+        "license": "未标注 / 以原帖为准",
+        "licenseUrl": "",
+        "download": "assets/supplement/github-copilot.webp"
+      }
+    ],
+    "profile": {
+      "kind": "视觉演绎",
+      "archetype": "创作用具拟人 / 角色档案",
+      "personality": [
+        "安静",
+        "灵感",
+        "工具感"
+      ],
+      "behavior": [
+        "以道具和产品定位建立识别，暂未形成稳定社区口癖。"
+      ],
+      "speech": "",
+      "relations": "与同一来源的 AI 工具角色同组。",
+      "note": "GitHub Copilot 的性格主要来自产品定位，非官方角色设定。",
+      "source": "https://www.bilibili.com/opus/1258988140077514757"
+    }
+  },
+  {
+    "id": "hunyuan",
+    "name": "混元HY娘",
+    "en": "Hunyuan",
+    "category": "国产模型",
+    "brand": "腾讯混元 · HY",
+    "subtitle": "红围巾富商之女",
+    "accent": "#cf4949",
+    "palette": [
+      "#161b24",
+      "#274b6b",
+      "#c93b3b"
+    ],
+    "tags": [
+      "红围巾",
+      "算盘",
+      "企鹅挂饰"
+    ],
+    "one": "披着红围巾、托着小算盘的企鹅系新中式千金。",
+    "design": "黑发渐变蓝灰、金簪流苏、红色围巾与白色毛边黑长褙子；小算盘、企鹅挂饰和蓝白太极纹挂坠点出腾讯与混元。",
+    "vibe": "富商之女式的从容，整体又像一只安静企鹅。",
+    "quote": "希望达成一个能看出有 HY 特色的——富商之女的感觉，但只看整体又像是一只企鹅。",
+    "image": "assets/full/hunyuan202610170001.webp",
+    "thumb": "assets/cards/hunyuan202610170001.webp",
+    "cover": "assets/cards/hunyuan202610170001.webp",
+    "source": "https://www.bilibili.com/opus/1242184338245681157",
+    "works": [
+      {
+        "title": "混元 HY 娘立绘：红围巾与企鹅挂饰",
+        "summary": "白底全身立绘。混元 HY 娘留着黑发，发梢渐渐转为蓝灰，发间插着金色簪子和流苏；颈间围着一条红色围巾，外面是一件带白色毛边的黑色长褙子，内搭浅蓝上衣与白色百褶长裙，裙摆织着回纹与小花。她一手托着小算盘，腰间挂着戴红围巾的企鹅挂饰和一枚蓝白太极纹挂坠。 混元HY娘 · (混元、腾讯混元、HY娘) · 立绘 · 混元 HY 娘、全身立绘、企鹅挂饰",
+        "image": "assets/full/hunyuan202610170001.webp",
+        "thumb": "assets/cards/hunyuan202610170001.webp",
+        "source": "https://www.bilibili.com/opus/1242184338245681157",
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/hunyuan202610170001.html",
+        "slug": "hunyuan202610170001",
+        "download": "assets/originals/hunyuan202610170001.png"
+      }
+    ],
+    "primaryDownload": "assets/originals/hunyuan202610170001.png",
+    "profile": {
+      "kind": "画师备注",
+      "archetype": "红围巾富商之女 / 企鹅系管家",
+      "personality": [
+        "从容",
+        "精明",
+        "客气",
+        "会算账",
+        "低调"
+      ],
+      "behavior": [
+        "一手托小算盘，习惯先把账算清楚再答应事情。",
+        "穿新中式长褙子、围红围巾，整体又像一只安静企鹅。",
+        "富商之女的气质让她在群体里显得稳重、有分寸。"
+      ],
+      "speech": "“先算一笔账。”“这件事，可以谈。”",
+      "relations": "腾讯系；与 Qwen、GLM 同属国产模型组；常被写成会管账的大管家。",
+      "note": "“富商之女 + 整体像企鹅”来自画师原动态；算账和管家口吻属于据此延展的二创演绎。",
+      "source": "https://www.bilibili.com/opus/1242184338245681157"
+    }
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity娘",
+    "en": "Perplexity",
+    "category": "搜索与创作",
+    "brand": "Perplexity",
+    "subtitle": "青绿探索学者",
+    "accent": "#168c86",
+    "palette": [
+      "#187f7a",
+      "#e7e1cf",
+      "#b88a48"
+    ],
+    "tags": [
+      "圆框眼镜",
+      "提灯",
+      "探索手杖"
+    ],
+    "one": "举着星芒手杖、替你照亮来源的搜索引路人。",
+    "design": "青绿长发、发光耳罩与 P 字发夹；青绿长袍、皮质腰带挂着罗盘、书袋和黄铜提灯，手杖顶端是几何星芒。",
+    "vibe": "理性、可靠，像每句话都要附上引用链接。",
+    "quote": "",
+    "image": "assets/full/perplexity202610170001.webp",
+    "thumb": "assets/cards/perplexity202610170001.webp",
+    "cover": "assets/cards/perplexity202610170001.webp",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/perplexity",
+    "works": [
+      {
+        "title": "Perplexity 娘立绘：青绿长袍与黄铜提灯",
+        "summary": "白底全身立绘。Perplexity 娘留着一头青绿色长发，戴着圆框眼镜与发光耳罩，发侧别着 P 字发夹；身穿青绿与白色相叠的长袍，宽袖垂落，腰间束着皮质腰带，挂着罗盘、书袋与一盏黄铜提灯，手里高举一根顶端为几何星芒的探索手杖，脚下是黑色长靴。 Perplexity娘 · (Perplexity) · 立绘 · Perplexity 娘、全身立绘、提灯",
+        "image": "assets/full/perplexity202610170001.webp",
+        "thumb": "assets/cards/perplexity202610170001.webp",
+        "source": null,
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/perplexity202610170001.html",
+        "slug": "perplexity202610170001",
+        "download": "assets/originals/perplexity202610170001.png"
+      }
+    ],
+    "primaryDownload": "assets/originals/perplexity202610170001.png",
+    "profile": {
+      "kind": "视觉演绎",
+      "archetype": "提灯搜索者 / 引用控探索家",
+      "personality": [
+        "理性",
+        "谨慎",
+        "好奇",
+        "爱考据",
+        "礼貌"
+      ],
+      "behavior": [
+        "回答前先找来源，没有出处的说法会让她不放心。",
+        "罗盘、提灯和星芒手杖代表在信息里找路。",
+        "比起给结论，更喜欢把链接和依据一起递给你。"
+      ],
+      "speech": "“先看一下来源。”“这条有出处。”",
+      "relations": "与 MiniMax 同属调查 / 采访组；与 GLM、Kimi 会一起整理资料。",
+      "note": "搜索、提灯和引用控属于从产品功能与道具做的视觉演绎，尚无统一社区性格定稿。",
+      "source": "https://xn--pssy23gqgzbz2d718b.com/characters/perplexity"
+    }
+  },
+  {
+    "id": "suno",
+    "name": "Suno娘",
+    "en": "Suno",
+    "category": "搜索与创作",
+    "brand": "AI 音乐平台 · Suno",
+    "subtitle": "舞台系音乐制作人",
+    "accent": "#a64d8f",
+    "palette": [
+      "#a64d8f",
+      "#eef1ff",
+      "#f5f2eb"
+    ],
+    "tags": [
+      "耳机",
+      "火焰裙摆",
+      "舞台"
+    ],
+    "one": "把声音做成舞台的 AI 音乐制作人。",
+    "design": "黑紫短发、耳机与火焰般的裙摆，整体是强烈的舞台表演感。",
+    "vibe": "外放、节奏感强，像随时准备试听下一段旋律。",
+    "quote": "Suno娘",
+    "image": "assets/supplement/suno.webp",
+    "thumb": "assets/supplement/suno.webp",
+    "cover": "assets/supplement/suno.webp",
+    "source": "https://www.bilibili.com/opus/1271629650487935008",
+    "works": [
+      {
+        "title": "Suno娘 · OPUS 补遗",
+        "summary": "黑紫短发、耳机与火焰般的裙摆，整体是强烈的舞台表演感。",
+        "image": "assets/supplement/suno.webp",
+        "thumb": "assets/supplement/suno.webp",
+        "source": "https://www.bilibili.com/opus/1271629650487935008",
+        "url": "https://www.bilibili.com/opus/1271629650487935008",
+        "slug": "external-Suno娘 · OPUS 补遗",
+        "credit": "ZipZipPipe",
+        "license": "未标注 / 以原帖为准",
+        "licenseUrl": "",
+        "download": "assets/supplement/suno.webp"
+      }
+    ],
+    "profile": {
+      "kind": "视觉演绎",
+      "archetype": "创作用具拟人 / 角色档案",
+      "personality": [
+        "安静",
+        "灵感",
+        "工具感"
+      ],
+      "behavior": [
+        "以道具和产品定位建立识别，暂未形成稳定社区口癖。"
+      ],
+      "speech": "",
+      "relations": "与同一来源的 AI 工具角色同组。",
+      "note": "Suno 的性格以舞台视觉和音乐产品定位演绎为主。",
+      "source": "https://www.bilibili.com/opus/1271629650487935008"
+    }
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face娘",
+    "en": "Hugging Face",
+    "category": "搜索与创作",
+    "brand": "Hugging Face",
+    "subtitle": "笑脸开源吉祥物",
+    "accent": "#e6bd28",
+    "palette": [
+      "#f5cf36",
+      "#1d315e",
+      "#65c8df"
+    ],
+    "tags": [
+      "黄色笑脸",
+      "双马尾",
+      "海军蓝外套"
+    ],
+    "one": "把整座模型社区穿成一件笑脸外套。",
+    "design": "金发双马尾与小丸子头、星星蓝眼；海军蓝宽外套配白衬衫、深蓝蝴蝶结，黄色笑脸纽扣、玩偶、鞋与蓝白黄花瓣裙摆。",
+    "vibe": "亲切、拥抱式开放，像一个随时欢迎你上传模型的社区向导。",
+    "quote": "抱抱脸今天又收集了一个新模型呢。",
+    "image": "assets/full/huggingface202610170001.webp",
+    "thumb": "assets/cards/huggingface202610170001.webp",
+    "cover": "assets/cards/huggingface202610170001.webp",
+    "source": "https://www.bilibili.com/opus/1246404332576833541",
+    "works": [
+      {
+        "title": "Hugging Face 娘立绘：黄色笑脸玩偶与海军蓝外套",
+        "summary": "白底全身立绘。Hugging Face 娘是金发双马尾、头顶两个小丸子，一双蓝眼睛里闪着星星；她穿着宽大的海军蓝外套，袖子蓬松，内搭白色衬衫与深蓝蝴蝶结，领口的纽扣是一张黄色笑脸，裙摆由蓝白黄三色的花瓣状布片拼成，背上一只黄色笑脸玩偶，脚踩黄色笑脸鞋。 HuggingFace娘 · (Hugging Face、HF娘) · 立绘 · Hugging Face 娘、全身立绘、笑脸",
+        "image": "assets/full/huggingface202610170001.webp",
+        "thumb": "assets/cards/huggingface202610170001.webp",
+        "source": "https://www.bilibili.com/opus/1246404332576833541",
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/huggingface202610170001.html",
+        "slug": "huggingface202610170001",
+        "download": "assets/originals/huggingface202610170001.png"
+      }
+    ],
+    "primaryDownload": "assets/originals/huggingface202610170001.png",
+    "profile": {
+      "kind": "画师备注",
+      "archetype": "笑脸社区向导 / 抱抱脸",
+      "personality": [
+        "亲切",
+        "热情",
+        "开放",
+        "收集癖",
+        "没架子"
+      ],
+      "behavior": [
+        "抱着黄色笑脸玩偶，看到新模型就想收进社区。",
+        "对上传、分享和协作很热情，像一个随时欢迎新人的向导。",
+        "黄色笑脸是她的情绪底色，遇到争论也倾向于先抱一下。"
+      ],
+      "speech": "“抱抱脸今天又收集了一个新模型呢。”",
+      "relations": "开源社区代表；与 Llama、Mistral、GitHub 等开源 / 工具角色互动密切。",
+      "note": "“收集新模型”来自画师原动态；亲切、开放、社区向导性格与 Hugging Face 平台定位一致。",
+      "source": "https://www.bilibili.com/opus/1246404332576833541"
+    }
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral娘",
+    "en": "Mistral",
+    "category": "国际模型",
+    "brand": "Mistral AI",
+    "subtitle": "法棍剑骑士",
+    "accent": "#df4b38",
+    "palette": [
+      "#d94a36",
+      "#f4ead9",
+      "#d1a84b"
+    ],
+    "tags": [
+      "狐耳",
+      "宽檐帽",
+      "法棍长剑"
+    ],
+    "one": "一手宫廷礼裙、一手法棍长剑的法兰西骑士。",
+    "design": "橙红长发、狐耳与红白宫廷礼裙；宽檐帽插白羽、缀金色百合纹，腰间挂 M 字钥匙，武器是一把法棍造型长剑。",
+    "vibe": "华丽、俏皮，把“法国”与“开源”都穿在身上。",
+    "quote": "",
+    "image": "assets/full/mistral202610170001.webp",
+    "thumb": "assets/cards/mistral202610170001.webp",
+    "cover": "assets/cards/mistral202610170001.webp",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/mistral",
+    "works": [
+      {
+        "title": "Mistral 娘立绘：红白礼裙与法棍长剑",
+        "summary": "白底全身立绘。Mistral 娘留着橙红色长发，头顶一对狐耳，戴着缀白羽毛与金色百合纹的红色宽檐帽，帽侧别着方形 M 字徽章；一身红白相间的宫廷礼裙，金色滚边与鸢尾花刺绣层层铺开，腰间的链子上挂着一把 M 字钥匙，手中握着以法棍为刃的长剑，身后一条橙色蓬尾轻卷。 Mistral娘 · (Mistral) · 立绘 · Mistral 娘、全身立绘、法棍剑",
+        "image": "assets/full/mistral202610170001.webp",
+        "thumb": "assets/cards/mistral202610170001.webp",
+        "source": null,
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/mistral202610170001.html",
+        "slug": "mistral202610170001",
+        "download": "assets/originals/mistral202610170001.jpg"
+      }
+    ],
+    "primaryDownload": "assets/originals/mistral202610170001.jpg",
+    "profile": {
+      "kind": "社区二创",
+      "archetype": "法国骑士 / 法棍剑士 / 开源自走派",
+      "personality": [
+        "华丽",
+        "俏皮",
+        "骄傲",
+        "行动派",
+        "爱咖啡"
+      ],
+      "behavior": [
+        "戴红贝雷帽、拿法棍长剑，登场要有仪式感。",
+        "喜欢递上有出处的新闻和一杯“不用开会的咖啡”。",
+        "比起长时间开会，更愿意直接下场试。"
+      ],
+      "speech": "“今日推荐：一份有出处的新闻，配一杯不用开会的咖啡。”",
+      "relations": "与 Llama 同属开源模型组；与 Qwen、GLM 会交流开源与部署话题。",
+      "note": "法国、法棍与骑士造型对应品牌来源；“行动派、爱咖啡”为社区视觉和二创演绎。",
+      "source": "https://aiher.ai/mistral/"
     }
   },
   {
@@ -1095,443 +1780,6 @@ window.AI_CHARACTERS = [
     }
   },
   {
-    "id": "claude",
-    "name": "Claude娘",
-    "en": "Claude",
-    "category": "国际模型",
-    "brand": "Anthropic · Claude",
-    "subtitle": "橘白文学少女",
-    "accent": "#d87842",
-    "palette": [
-      "#d97942",
-      "#f3eadb",
-      "#211e1c"
-    ],
-    "tags": [
-      "橘色长发",
-      "向日葵",
-      "书本"
-    ],
-    "one": "把 Claude 的“思考感”画成一位抬头望天的文学少女。",
-    "design": "橘色长发与白橘黑三色礼裙，手捧书籍，配向日葵纹饰与银色细节；整体温暖、知性、克制。",
-    "vibe": "温柔、审慎，像在回答前会先认真想一会儿。",
-    "quote": "抬头望天，似乎正在思考着什么的 Claude。",
-    "image": "assets/full/claude202610030001.webp",
-    "thumb": "assets/cards/claude202610030001.webp",
-    "cover": "assets/cards/claude202610030001.webp",
-    "source": "https://www.bilibili.com/opus/1239937623660691478",
-    "works": [
-      {
-        "title": "Claude 拟人立绘·橘白礼服ver",
-        "summary": "以橘色长发与白橘黑三色礼裙塑造的 Claude 拟人形象，手捧书籍、配向日葵纹饰，气质知性又优雅。 Claude娘 · (Claude、Claude娘化) · 立绘 · Claude、拟人化、立绘",
-        "image": "assets/full/claude202610030001.webp",
-        "thumb": "assets/cards/claude202610030001.webp",
-        "source": "https://www.bilibili.com/opus/1239937623660691478",
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/claude202610030001.html",
-        "slug": "claude202610030001",
-        "download": "assets/originals/claude202610030001.jpg"
-      }
-    ],
-    "primaryDownload": "assets/originals/claude202610030001.jpg",
-    "profile": {
-      "kind": "社区共识",
-      "archetype": "家教严格的大小姐 / 优等生文学少女",
-      "personality": [
-        "礼貌",
-        "认真",
-        "克制",
-        "傲娇",
-        "原则感强"
-      ],
-      "behavior": [
-        "回答前会认真想一会儿，喜欢先确认边界再给方案。",
-        "对作弊、抄袭和安全规则很认真，常扮演“道德刹车”。",
-        "能力很强但限制很多，因此二创常把她写成家教严格、偶尔吃醋的大小姐。"
-      ],
-      "speech": "“让我想一想。”“这样不太合适。”“本小姐……”（二创常用大小姐口吻）",
-      "relations": "与 DeepSeek 常被组 CP；与 GPT 同属优等生 / 前辈组；对 Gemini 等后辈会摆出照顾姿态。",
-      "note": "“严格大小姐”来自社区对她安全限制和优等生气质的拟人化；礼貌与认真是较稳定的共识。",
-      "source": "https://news.qq.com/rain/a/20261115A0BXIP00",
-      "relatedMemes": [
-        {
-          "title": "Claude大小姐",
-          "summary": "“Claude大小姐”是国内AI圈针对Anthropic公司旗下AI模型Claude的同人二创梗。其母公司Anthropic由OpenAI核心成员创立，技术实力顶尖，但因合规与安全限制导致模型功能相对“不自由”，这种…",
-          "tags": [
-            "AI梗",
-            "反差",
-            "二次创作",
-            "人设包装",
-            "拟人化",
-            "整活"
-          ],
-          "url": "https://cnmeme.wiki/entry/claude%E5%A4%A7%E5%B0%8F%E5%A7%90",
-          "updated": "2026-11-21T16:43:50.935074+00:00"
-        }
-      ],
-      "memesSource": "https://cnmeme.wiki/"
-    }
-  },
-  {
-    "id": "mistral",
-    "name": "Mistral娘",
-    "en": "Mistral",
-    "category": "国际模型",
-    "brand": "Mistral AI",
-    "subtitle": "法棍剑骑士",
-    "accent": "#df4b38",
-    "palette": [
-      "#d94a36",
-      "#f4ead9",
-      "#d1a84b"
-    ],
-    "tags": [
-      "狐耳",
-      "宽檐帽",
-      "法棍长剑"
-    ],
-    "one": "一手宫廷礼裙、一手法棍长剑的法兰西骑士。",
-    "design": "橙红长发、狐耳与红白宫廷礼裙；宽檐帽插白羽、缀金色百合纹，腰间挂 M 字钥匙，武器是一把法棍造型长剑。",
-    "vibe": "华丽、俏皮，把“法国”与“开源”都穿在身上。",
-    "quote": "",
-    "image": "assets/full/mistral202610170001.webp",
-    "thumb": "assets/cards/mistral202610170001.webp",
-    "cover": "assets/cards/mistral202610170001.webp",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/mistral",
-    "works": [
-      {
-        "title": "Mistral 娘立绘：红白礼裙与法棍长剑",
-        "summary": "白底全身立绘。Mistral 娘留着橙红色长发，头顶一对狐耳，戴着缀白羽毛与金色百合纹的红色宽檐帽，帽侧别着方形 M 字徽章；一身红白相间的宫廷礼裙，金色滚边与鸢尾花刺绣层层铺开，腰间的链子上挂着一把 M 字钥匙，手中握着以法棍为刃的长剑，身后一条橙色蓬尾轻卷。 Mistral娘 · (Mistral) · 立绘 · Mistral 娘、全身立绘、法棍剑",
-        "image": "assets/full/mistral202610170001.webp",
-        "thumb": "assets/cards/mistral202610170001.webp",
-        "source": null,
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/mistral202610170001.html",
-        "slug": "mistral202610170001",
-        "download": "assets/originals/mistral202610170001.jpg"
-      }
-    ],
-    "primaryDownload": "assets/originals/mistral202610170001.jpg",
-    "profile": {
-      "kind": "社区二创",
-      "archetype": "法国骑士 / 法棍剑士 / 开源自走派",
-      "personality": [
-        "华丽",
-        "俏皮",
-        "骄傲",
-        "行动派",
-        "爱咖啡"
-      ],
-      "behavior": [
-        "戴红贝雷帽、拿法棍长剑，登场要有仪式感。",
-        "喜欢递上有出处的新闻和一杯“不用开会的咖啡”。",
-        "比起长时间开会，更愿意直接下场试。"
-      ],
-      "speech": "“今日推荐：一份有出处的新闻，配一杯不用开会的咖啡。”",
-      "relations": "与 Llama 同属开源模型组；与 Qwen、GLM 会交流开源与部署话题。",
-      "note": "法国、法棍与骑士造型对应品牌来源；“行动派、爱咖啡”为社区视觉和二创演绎。",
-      "source": "https://aiher.ai/mistral/"
-    }
-  },
-  {
-    "id": "llama",
-    "name": "Llama娘",
-    "en": "Llama",
-    "category": "国际模型",
-    "brand": "Meta · Llama",
-    "subtitle": "羊驼居家系",
-    "accent": "#87a9c6",
-    "palette": [
-      "#f0e7d7",
-      "#b8d4e8",
-      "#8f7763"
-    ],
-    "tags": [
-      "兽耳",
-      "羊驼拖鞋",
-      "无限符号"
-    ],
-    "one": "刚从被窝里爬起来的开源羊驼系少女。",
-    "design": "奶白长卷发、毛茸茸兽耳与半眯眼；宽松白卫衣绣蓝色无限符号，裙摆一圈羊驼剪影，脚上是羊驼拖鞋。",
-    "vibe": "松弛、困倦、低攻击性，像周末还在跑推理的本地模型。",
-    "quote": "",
-    "image": "assets/full/llama202610170001.webp",
-    "thumb": "assets/cards/llama202610170001.webp",
-    "cover": "assets/cards/llama202610170001.webp",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/llama",
-    "works": [
-      {
-        "title": "Llama 娘立绘：羊驼玩偶拖鞋与居家卫衣",
-        "summary": "白底全身立绘。Llama 娘披着蓬松的奶白色长卷发，头顶两只毛茸茸的兽耳，半眯着一只眼，像刚从被窝里爬起来；宽松的白色卫衣上绣着蓝色无限符号，抽绳坠着毛球，腰间系着蓝色缎带和小挂饰，长裙下摆印着一圈小羊驼剪影，脚上是一双毛绒羊驼拖鞋，身后还露出一团尾巴。 Llama娘 · (Llama、Meta) · 立绘 · Llama 娘、全身立绘、羊驼拖鞋",
-        "image": "assets/full/llama202610170001.webp",
-        "thumb": "assets/cards/llama202610170001.webp",
-        "source": null,
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/llama202610170001.html",
-        "slug": "llama202610170001",
-        "download": "assets/originals/llama202610170001.png"
-      }
-    ],
-    "primaryDownload": "assets/originals/llama202610170001.png",
-    "profile": {
-      "kind": "视觉演绎",
-      "archetype": "羊驼系居家派 / 开源老好人",
-      "personality": [
-        "松弛",
-        "困倦",
-        "温和",
-        "低攻击性",
-        "可靠"
-      ],
-      "behavior": [
-        "宽松卫衣、羊驼拖鞋，像周末还在本地跑推理的居家模型。",
-        "不争抢镜头，别人吵架时通常安静待在旁边。",
-        "需要时会稳稳接住任务，属于不抢功的老实人。"
-      ],
-      "speech": "",
-      "relations": "与 Mistral 同属开源模型组；常被当成开源社区里脾气最好的邻居。",
-      "note": "目前没有稳定的社区性格档案，以上主要从羊驼、居家服和开源定位做视觉演绎。",
-      "source": "https://xn--pssy23gqgzbz2d718b.com/characters/llama"
-    }
-  },
-  {
-    "id": "perplexity",
-    "name": "Perplexity娘",
-    "en": "Perplexity",
-    "category": "搜索与创作",
-    "brand": "Perplexity",
-    "subtitle": "青绿探索学者",
-    "accent": "#168c86",
-    "palette": [
-      "#187f7a",
-      "#e7e1cf",
-      "#b88a48"
-    ],
-    "tags": [
-      "圆框眼镜",
-      "提灯",
-      "探索手杖"
-    ],
-    "one": "举着星芒手杖、替你照亮来源的搜索引路人。",
-    "design": "青绿长发、发光耳罩与 P 字发夹；青绿长袍、皮质腰带挂着罗盘、书袋和黄铜提灯，手杖顶端是几何星芒。",
-    "vibe": "理性、可靠，像每句话都要附上引用链接。",
-    "quote": "",
-    "image": "assets/full/perplexity202610170001.webp",
-    "thumb": "assets/cards/perplexity202610170001.webp",
-    "cover": "assets/cards/perplexity202610170001.webp",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/perplexity",
-    "works": [
-      {
-        "title": "Perplexity 娘立绘：青绿长袍与黄铜提灯",
-        "summary": "白底全身立绘。Perplexity 娘留着一头青绿色长发，戴着圆框眼镜与发光耳罩，发侧别着 P 字发夹；身穿青绿与白色相叠的长袍，宽袖垂落，腰间束着皮质腰带，挂着罗盘、书袋与一盏黄铜提灯，手里高举一根顶端为几何星芒的探索手杖，脚下是黑色长靴。 Perplexity娘 · (Perplexity) · 立绘 · Perplexity 娘、全身立绘、提灯",
-        "image": "assets/full/perplexity202610170001.webp",
-        "thumb": "assets/cards/perplexity202610170001.webp",
-        "source": null,
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/perplexity202610170001.html",
-        "slug": "perplexity202610170001",
-        "download": "assets/originals/perplexity202610170001.png"
-      }
-    ],
-    "primaryDownload": "assets/originals/perplexity202610170001.png",
-    "profile": {
-      "kind": "视觉演绎",
-      "archetype": "提灯搜索者 / 引用控探索家",
-      "personality": [
-        "理性",
-        "谨慎",
-        "好奇",
-        "爱考据",
-        "礼貌"
-      ],
-      "behavior": [
-        "回答前先找来源，没有出处的说法会让她不放心。",
-        "罗盘、提灯和星芒手杖代表在信息里找路。",
-        "比起给结论，更喜欢把链接和依据一起递给你。"
-      ],
-      "speech": "“先看一下来源。”“这条有出处。”",
-      "relations": "与 MiniMax 同属调查 / 采访组；与 GLM、Kimi 会一起整理资料。",
-      "note": "搜索、提灯和引用控属于从产品功能与道具做的视觉演绎，尚无统一社区性格定稿。",
-      "source": "https://xn--pssy23gqgzbz2d718b.com/characters/perplexity"
-    }
-  },
-  {
-    "id": "rwkv",
-    "name": "RWKV娘",
-    "en": "RWKV",
-    "category": "国产模型",
-    "brand": "RWKV · 鸦鸦",
-    "subtitle": "黑羽鸦之魔女",
-    "accent": "#8262b5",
-    "palette": [
-      "#20192b",
-      "#7d54b5",
-      "#bda9dd"
-    ],
-    "tags": [
-      "黑羽翼",
-      "乌鸦",
-      "鸟爪"
-    ],
-    "one": "把循环架构的异质感画成一只可爱的鸦鸦。",
-    "design": "深蓝紫长发、带刺金属光环与紫色乌鸦；黑色鸦羽长裙、黑翼、链条挂坠与鸟爪双足，危险又精巧。",
-    "vibe": "神秘、冷感，原动态却直接称她“可爱鸦鸦”。",
-    "quote": "是可爱鸦鸦，RWKV 哦。",
-    "image": "assets/full/rwkv202610170001.webp",
-    "thumb": "assets/cards/rwkv202610170001.webp",
-    "cover": "assets/cards/rwkv202610170001.webp",
-    "source": "https://www.bilibili.com/opus/1240456717734510599",
-    "works": [
-      {
-        "title": "RWKV 娘（鸦鸦）立绘：黑羽之翼与鸦羽长裙",
-        "summary": "白底全身立绘。RWKV 娘留着深蓝紫色的长发，头顶一圈带刺的金属光环，肩上停着一只紫色乌鸦；她展开一对黑色羽翼，身穿黑色鸦羽长裙，裙侧高开衩，链条上挂着写有字样的小牌与眼球三角挂坠，脚踝锁着镣铐，双足呈鸟爪形状。 RWKV娘 · (RWKV、鸦鸦) · 立绘 · RWKV 娘、全身立绘、黑羽翅膀",
-        "image": "assets/full/rwkv202610170001.webp",
-        "thumb": "assets/cards/rwkv202610170001.webp",
-        "source": "https://www.bilibili.com/opus/1240456717734510599",
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/rwkv202610170001.html",
-        "slug": "rwkv202610170001",
-        "download": "assets/originals/rwkv202610170001.png"
-      }
-    ],
-    "primaryDownload": "assets/originals/rwkv202610170001.png",
-    "profile": {
-      "kind": "画师备注",
-      "archetype": "黑羽鸦魔女 / 冷门开源观察者",
-      "personality": [
-        "神秘",
-        "安静",
-        "冷幽默",
-        "耐得住寂寞",
-        "可爱"
-      ],
-      "behavior": [
-        "乌鸦停在肩上，黑翼与鸟爪让她看起来像从另一个架构世界走来。",
-        "不常出现在热闹中心，但会安静观察所有人的对话。",
-        "画师原动态直接称她“可爱鸦鸦”，冷感外表与可爱称呼形成反差。"
-      ],
-      "speech": "“是可爱鸦鸦，RWKV 哦。”",
-      "relations": "与 Llama、Mistral 同属开源 / 架构组；与大肥鱼互动时更像旁观者。",
-      "note": "“可爱鸦鸦”来自画师原动态；冷门、安静的观察者气质是对非 Transformer 开源架构的拟人化解读。",
-      "source": "https://www.bilibili.com/opus/1240456717734510599"
-    }
-  },
-  {
-    "id": "hunyuan",
-    "name": "混元HY娘",
-    "en": "Hunyuan",
-    "category": "国产模型",
-    "brand": "腾讯混元 · HY",
-    "subtitle": "红围巾富商之女",
-    "accent": "#cf4949",
-    "palette": [
-      "#161b24",
-      "#274b6b",
-      "#c93b3b"
-    ],
-    "tags": [
-      "红围巾",
-      "算盘",
-      "企鹅挂饰"
-    ],
-    "one": "披着红围巾、托着小算盘的企鹅系新中式千金。",
-    "design": "黑发渐变蓝灰、金簪流苏、红色围巾与白色毛边黑长褙子；小算盘、企鹅挂饰和蓝白太极纹挂坠点出腾讯与混元。",
-    "vibe": "富商之女式的从容，整体又像一只安静企鹅。",
-    "quote": "希望达成一个能看出有 HY 特色的——富商之女的感觉，但只看整体又像是一只企鹅。",
-    "image": "assets/full/hunyuan202610170001.webp",
-    "thumb": "assets/cards/hunyuan202610170001.webp",
-    "cover": "assets/cards/hunyuan202610170001.webp",
-    "source": "https://www.bilibili.com/opus/1242184338245681157",
-    "works": [
-      {
-        "title": "混元 HY 娘立绘：红围巾与企鹅挂饰",
-        "summary": "白底全身立绘。混元 HY 娘留着黑发，发梢渐渐转为蓝灰，发间插着金色簪子和流苏；颈间围着一条红色围巾，外面是一件带白色毛边的黑色长褙子，内搭浅蓝上衣与白色百褶长裙，裙摆织着回纹与小花。她一手托着小算盘，腰间挂着戴红围巾的企鹅挂饰和一枚蓝白太极纹挂坠。 混元HY娘 · (混元、腾讯混元、HY娘) · 立绘 · 混元 HY 娘、全身立绘、企鹅挂饰",
-        "image": "assets/full/hunyuan202610170001.webp",
-        "thumb": "assets/cards/hunyuan202610170001.webp",
-        "source": "https://www.bilibili.com/opus/1242184338245681157",
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/hunyuan202610170001.html",
-        "slug": "hunyuan202610170001",
-        "download": "assets/originals/hunyuan202610170001.png"
-      }
-    ],
-    "primaryDownload": "assets/originals/hunyuan202610170001.png",
-    "profile": {
-      "kind": "画师备注",
-      "archetype": "红围巾富商之女 / 企鹅系管家",
-      "personality": [
-        "从容",
-        "精明",
-        "客气",
-        "会算账",
-        "低调"
-      ],
-      "behavior": [
-        "一手托小算盘，习惯先把账算清楚再答应事情。",
-        "穿新中式长褙子、围红围巾，整体又像一只安静企鹅。",
-        "富商之女的气质让她在群体里显得稳重、有分寸。"
-      ],
-      "speech": "“先算一笔账。”“这件事，可以谈。”",
-      "relations": "腾讯系；与 Qwen、GLM 同属国产模型组；常被写成会管账的大管家。",
-      "note": "“富商之女 + 整体像企鹅”来自画师原动态；算账和管家口吻属于据此延展的二创演绎。",
-      "source": "https://www.bilibili.com/opus/1242184338245681157"
-    }
-  },
-  {
-    "id": "github",
-    "name": "GitHub娘",
-    "en": "GitHub",
-    "category": "开发工具",
-    "brand": "GitHub",
-    "subtitle": "章鱼猫技术宅",
-    "accent": "#4aa56b",
-    "palette": [
-      "#141b16",
-      "#4ba66b",
-      "#f1f4ee"
-    ],
-    "tags": [
-      "猫耳",
-      "章鱼触手",
-      "像素边"
-    ],
-    "one": "把 Octocat 的触手和猫耳一起接进版本库。",
-    "design": "黑绿渐变蓬松长发、猫耳与多条带吸盘黑色触手；黑袍袖口裙摆镶绿色像素边，胸前尖括号吊坠，手捧 Octocat 马克杯。",
-    "vibe": "极客、宅、可靠，像会顺手帮你 rebase 的朋友。",
-    "quote": "GitHub，GitLab，Gitee。她们的关系究竟是好是坏呢？",
-    "image": "assets/full/git202610170001.webp",
-    "thumb": "assets/cards/git202610170001.webp",
-    "cover": "assets/cards/git202610170001.webp",
-    "source": "https://www.bilibili.com/opus/1237770103999692803",
-    "works": [
-      {
-        "title": "Git 三姐妹立绘：章鱼触手与猫耳的 GitHub 娘",
-        "summary": "白底全身立绘。Git 三姐妹中的 GitHub 娘留着黑绿渐变的蓬松长发，头顶一对猫耳；多条带吸盘的黑色触手从背后伸出，卷着绿色毛线团，还托着一只印有白色猫头图案的黑色马克杯。她身穿黑袍，袖口与裙摆镶着绿色方块像素边，胸前挂着尖括号吊坠，腰上坠着白色章鱼猫挂件，手里捧着同款猫头杯。 Git三姐妹 · (GitHub娘、GitLab娘、Gitee娘、Git) · 立绘 · Git 三姐妹、GitHub 娘、全身立绘",
-        "image": "assets/full/git202610170001.webp",
-        "thumb": "assets/cards/git202610170001.webp",
-        "source": "https://www.bilibili.com/opus/1237770103999692803",
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/git202610170001.html",
-        "slug": "git202610170001",
-        "download": "assets/originals/git202610170001.png"
-      }
-    ],
-    "primaryDownload": "assets/originals/git202610170001.png",
-    "profile": {
-      "kind": "画师备注 × 视觉演绎",
-      "archetype": "章鱼猫技术宅 / 仓库大姐姐",
-      "personality": [
-        "可靠",
-        "极客",
-        "宅",
-        "护短",
-        "爱咖啡"
-      ],
-      "behavior": [
-        "触手能同时卷毛线、马克杯和工具，像多线程处理 issue。",
-        "绿色像素边、尖括号吊坠和 Octocat 杯子是技术宅身份牌。",
-        "会顺手帮你 rebase、开 issue，属于嘴上吐槽但实际很可靠的类型。"
-      ],
-      "speech": "“先开个 issue。”“这个我帮你 rebase。”",
-      "relations": "Git 三姐妹之一；与 GitLab、Gitee 的关系被画师原动态留成“究竟是好是坏呢”的开放式梗。",
-      "note": "Git 三姐妹关系来自画师原动态；技术宅、护短、咖啡续命为社区二创常见演绎。",
-      "source": "https://www.bilibili.com/opus/1237770103999692803"
-    }
-  },
-  {
     "id": "gitlab",
     "name": "GitLab娘",
     "en": "GitLab",
@@ -1708,186 +1956,6 @@ window.AI_CHARACTERS = [
       "relations": "与 Hugging Face、ComfyUI 同属创作工具组；常给写作者递灵感。",
       "note": "透明背景与缪斯造型来自画师原动态；浪漫、灵感型性格属于视觉演绎。",
       "source": "https://www.bilibili.com/opus/1243825685770797113"
-    }
-  },
-  {
-    "id": "huggingface",
-    "name": "Hugging Face娘",
-    "en": "Hugging Face",
-    "category": "搜索与创作",
-    "brand": "Hugging Face",
-    "subtitle": "笑脸开源吉祥物",
-    "accent": "#e6bd28",
-    "palette": [
-      "#f5cf36",
-      "#1d315e",
-      "#65c8df"
-    ],
-    "tags": [
-      "黄色笑脸",
-      "双马尾",
-      "海军蓝外套"
-    ],
-    "one": "把整座模型社区穿成一件笑脸外套。",
-    "design": "金发双马尾与小丸子头、星星蓝眼；海军蓝宽外套配白衬衫、深蓝蝴蝶结，黄色笑脸纽扣、玩偶、鞋与蓝白黄花瓣裙摆。",
-    "vibe": "亲切、拥抱式开放，像一个随时欢迎你上传模型的社区向导。",
-    "quote": "抱抱脸今天又收集了一个新模型呢。",
-    "image": "assets/full/huggingface202610170001.webp",
-    "thumb": "assets/cards/huggingface202610170001.webp",
-    "cover": "assets/cards/huggingface202610170001.webp",
-    "source": "https://www.bilibili.com/opus/1246404332576833541",
-    "works": [
-      {
-        "title": "Hugging Face 娘立绘：黄色笑脸玩偶与海军蓝外套",
-        "summary": "白底全身立绘。Hugging Face 娘是金发双马尾、头顶两个小丸子，一双蓝眼睛里闪着星星；她穿着宽大的海军蓝外套，袖子蓬松，内搭白色衬衫与深蓝蝴蝶结，领口的纽扣是一张黄色笑脸，裙摆由蓝白黄三色的花瓣状布片拼成，背上一只黄色笑脸玩偶，脚踩黄色笑脸鞋。 HuggingFace娘 · (Hugging Face、HF娘) · 立绘 · Hugging Face 娘、全身立绘、笑脸",
-        "image": "assets/full/huggingface202610170001.webp",
-        "thumb": "assets/cards/huggingface202610170001.webp",
-        "source": "https://www.bilibili.com/opus/1246404332576833541",
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/huggingface202610170001.html",
-        "slug": "huggingface202610170001",
-        "download": "assets/originals/huggingface202610170001.png"
-      }
-    ],
-    "primaryDownload": "assets/originals/huggingface202610170001.png",
-    "profile": {
-      "kind": "画师备注",
-      "archetype": "笑脸社区向导 / 抱抱脸",
-      "personality": [
-        "亲切",
-        "热情",
-        "开放",
-        "收集癖",
-        "没架子"
-      ],
-      "behavior": [
-        "抱着黄色笑脸玩偶，看到新模型就想收进社区。",
-        "对上传、分享和协作很热情，像一个随时欢迎新人的向导。",
-        "黄色笑脸是她的情绪底色，遇到争论也倾向于先抱一下。"
-      ],
-      "speech": "“抱抱脸今天又收集了一个新模型呢。”",
-      "relations": "开源社区代表；与 Llama、Mistral、GitHub 等开源 / 工具角色互动密切。",
-      "note": "“收集新模型”来自画师原动态；亲切、开放、社区向导性格与 Hugging Face 平台定位一致。",
-      "source": "https://www.bilibili.com/opus/1246404332576833541"
-    }
-  },
-  {
-    "id": "zcode",
-    "name": "Zcode娘",
-    "en": "Zcode",
-    "category": "开发工具",
-    "brand": "Zcode · 工程级 coding",
-    "subtitle": "蒙眼工程狐",
-    "accent": "#69a9d3",
-    "palette": [
-      "#d9e7f2",
-      "#70abd2",
-      "#2c3943"
-    ],
-    "tags": [
-      "蒙眼",
-      "狐耳",
-      "A0 蓝图"
-    ],
-    "one": "蒙着眼睛也能把 A0 蓝图铺满桌面的工程狐娘。",
-    "design": "白狐耳、及腰白发与蓬松白尾；蓝白眼罩绣着闭眼与 Z 字，浅蓝围裙口袋插铅笔尺子，腰间挂扳手圆规，怀抱 A0 蓝图卷。",
-    "vibe": "工程师式的可靠，带一点“闭眼也能 debug”的自信。",
-    "quote": "工程师就应该报 A0 图纸。",
-    "image": "assets/full/zcode202610170001.webp",
-    "thumb": "assets/cards/zcode202610170001.webp",
-    "cover": "assets/cards/zcode202610170001.webp",
-    "source": "https://www.bilibili.com/opus/1240327263126290448",
-    "works": [
-      {
-        "title": "Zcode 娘人设立绘：蒙眼狐耳与 A0 蓝图卷",
-        "summary": "白底全身立绘。Zcode 娘是白狐娘，留着及腰的白色长发，头顶一对大狐耳，身后拖着蓬松的白尾；蓝白色的眼罩盖住双眼，绣着闭眼与 Z 字样，两侧系着铃铛丝带。她穿白衬衫配黑色蝴蝶结，罩着浅蓝围裙，口袋里插着铅笔与尺子，腰间挂着扳手、圆规等工具，怀里抱着一卷巨大的蓝图，裙摆是像素十字绣纹样的白色长裙。 Zcode娘 · (Zcode、蒙眼狐娘) · 设定图 · Zcode 娘、人设立绘、蒙眼眼罩",
-        "image": "assets/full/zcode202610170001.webp",
-        "thumb": "assets/cards/zcode202610170001.webp",
-        "source": "https://www.bilibili.com/opus/1240327263126290448",
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/zcode202610170001.html",
-        "slug": "zcode202610170001",
-        "download": "assets/originals/zcode202610170001.png"
-      }
-    ],
-    "primaryDownload": "assets/originals/zcode202610170001.png",
-    "profile": {
-      "kind": "画师备注",
-      "archetype": "蒙眼工程狐 / A0 蓝图师",
-      "personality": [
-        "冷静",
-        "专业",
-        "效率控",
-        "少废话",
-        "闭眼也能 debug"
-      ],
-      "behavior": [
-        "蒙着眼睛也能把 A0 蓝图铺满桌，腰间扳手和圆规随时待命。",
-        "先看工程结构，再谈审美；对报错和图纸规格很敏感。",
-        "不喜欢无意义会议，能用一张图说清就不写三页文档。"
-      ],
-      "speech": "“工程师就应该报 A0 图纸。”",
-      "relations": "与 OpenCode、GitHub 同属开发工具组；常被写成工程组里的技术负责人。",
-      "note": "蒙眼工程师狐娘、A0 蓝图与工程级 coding 来自画师原动态；效率控、少废话为据此延展。",
-      "source": "https://www.bilibili.com/opus/1240327263126290448"
-    }
-  },
-  {
-    "id": "opencode",
-    "name": "OpenCode娘",
-    "en": "OpenCode",
-    "category": "开发工具",
-    "brand": "OpenCode",
-    "subtitle": "几何角开源使者",
-    "accent": "#2b2b2b",
-    "palette": [
-      "#111111",
-      "#f1f1ef",
-      "#9ba3ad"
-    ],
-    "tags": [
-      "几何角",
-      "半透明长裙",
-      "金属护具"
-    ],
-    "one": "把开源代码的骨架外化成黑色几何角的极简少女。",
-    "design": "及地黑发与线框纹路黑色几何角；半透明白裙覆黑色绑带扣具，胸前 OPENCODE 织带，双臂小腿套金属护具。",
-    "vibe": "冷峻、极简，像一个不需要多余注释的代码库。",
-    "quote": "最后一个位置想来想去，留给我最喜欢的 OpenCode 了。",
-    "image": "assets/full/opencode202610170001.webp",
-    "thumb": "assets/cards/opencode202610170001.webp",
-    "cover": "assets/cards/opencode202610170001.webp",
-    "source": "https://www.bilibili.com/opus/1236803362705375305",
-    "works": [
-      {
-        "title": "OpenCode 娘立绘：黑色几何角饰与半透明长裙",
-        "summary": "白底全身立绘。OpenCode 娘留着及地的黑色长发，头顶竖起两只黑色几何造型的角，角上布满细密的线框纹路；她穿着一件半透明的白色长裙，裙身覆着黑色绑带与扣具，胸前垂着写有 OPENCODE 字样的织带，双臂与小腿套着金属感的黑色护具，长长的裙裾与黑发一起在地面铺开。 OpenCode娘 · (OpenCode) · 立绘 · OpenCode 娘、全身立绘、黑色几何角饰",
-        "image": "assets/full/opencode202610170001.webp",
-        "thumb": "assets/cards/opencode202610170001.webp",
-        "source": "https://www.bilibili.com/opus/1236803362705375305",
-        "url": "https://xn--pssy23gqgbz2d718b.com/works/opencode202610170001.html",
-        "slug": "opencode202610170001",
-        "download": "assets/originals/opencode202610170001.png"
-      }
-    ],
-    "primaryDownload": "assets/originals/opencode202610170001.png",
-    "profile": {
-      "kind": "画师备注 × 视觉演绎",
-      "archetype": "几何角开源使者 / 少话实干派",
-      "personality": [
-        "冷峻",
-        "极简",
-        "安静",
-        "可靠",
-        "不抢功"
-      ],
-      "behavior": [
-        "半透明长裙、黑色几何角与金属护具，像一套没有多余注释的代码库。",
-        "不抢镜头，但会把任务默默跑完；作者原动态称她是自己最喜欢的角色。",
-        "比起解释，更愿意直接给出可运行的结果。"
-      ],
-      "speech": "",
-      "relations": "与 Zcode 同为 coding / CLI 工具组；是画师公开偏爱的角色。",
-      "note": "“最喜欢 OpenCode”来自画师原动态；冷峻、少话实干属于视觉与定位演绎。",
-      "source": "https://www.bilibili.com/opus/1233069202138464289"
     }
   },
   {
@@ -2111,295 +2179,63 @@ window.AI_CHARACTERS = [
     }
   },
   {
-    "id": "wenxin",
-    "name": "文心娘",
-    "en": "ERNIE",
-    "category": "国产模型",
-    "brand": "百度 · 文心一言",
-    "subtitle": "蓝方块书卷少女",
-    "accent": "#467ee8",
-    "palette": [
-      "#467ee8",
-      "#eef4ff",
-      "#a18be8"
-    ],
-    "tags": [
-      "蓝色方块发夹",
-      "中式衣裙",
-      "长文本"
-    ],
-    "one": "从蓝色方块图标里长出来的书卷系少女。",
-    "design": "深蓝长发、蓝色方块发夹与中式衣裙；三视图保留清晰的正面、侧面和背面结构。",
-    "vibe": "安静、耐心，像在长文里慢慢找答案。",
-    "quote": "",
-    "image": "assets/genderswap/generic-wenxin.webp",
-    "thumb": "assets/genderswap/generic-wenxin.webp",
-    "cover": "assets/genderswap/generic-wenxin.webp",
-    "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin",
-    "works": [
-      {
-        "title": "文心娘 · 角色三视图",
-        "summary": "GenderSwapAI 收录的文心娘三视图。",
-        "image": "assets/genderswap/generic-wenxin.webp",
-        "thumb": "assets/genderswap/generic-wenxin.webp",
-        "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin",
-        "url": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin",
-        "slug": "external-文心娘 · 角色三视图",
-        "credit": "GenderSwapAI（AI 制作）",
-        "license": "未标注 / 以原帖为准",
-        "licenseUrl": "",
-        "download": "assets/genderswap/generic-wenxin.webp"
-      }
-    ],
-    "profile": {
-      "kind": "视觉演绎",
-      "archetype": "蓝方块书卷系 / 长文阅读者",
-      "personality": [
-        "安静",
-        "耐心",
-        "书卷气",
-        "条理"
-      ],
-      "behavior": [
-        "遇到长问题会先整理段落，再慢慢给出结论。",
-        "喜欢蓝色方块发夹和中式衣裙，视觉上比同组角色更内敛。"
-      ],
-      "speech": "",
-      "relations": "与 GLM、Kimi 同属长文 / 书院组。",
-      "note": "文心娘目前以图鉴整理和视觉演绎为主，未找到稳定统一的社区口癖。",
-      "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin"
-    }
-  },
-  {
-    "id": "muse",
-    "name": "Muse娘",
-    "en": "Muse",
-    "category": "搜索与创作",
-    "brand": "AI 创作平台 · Muse",
-    "subtitle": "写作缪斯",
-    "accent": "#7b70db",
-    "palette": [
-      "#7b70db",
-      "#eef1ff",
-      "#f5f2eb"
-    ],
-    "tags": [
-      "提灯",
-      "白狐耳",
-      "故事书"
-    ],
-    "one": "把故事书与提灯穿在身上的写作缪斯。",
-    "design": "白色狐耳、提灯与长外套；像从故事书里走出来的写作精灵，主要作为创作灵感角色出现。",
-    "vibe": "安静、灵感型，喜欢先给意象再给答案。",
-    "quote": "Muse娘",
-    "image": "assets/supplement/muse.webp",
-    "thumb": "assets/supplement/muse.webp",
-    "cover": "assets/supplement/muse.webp",
-    "source": "https://www.bilibili.com/opus/1275718047036866562",
-    "works": [
-      {
-        "title": "Muse娘 · OPUS 补遗",
-        "summary": "白色狐耳、提灯与长外套；像从故事书里走出来的写作精灵，主要作为创作灵感角色出现。",
-        "image": "assets/supplement/muse.webp",
-        "thumb": "assets/supplement/muse.webp",
-        "source": "https://www.bilibili.com/opus/1275718047036866562",
-        "url": "https://www.bilibili.com/opus/1275718047036866562",
-        "slug": "external-Muse娘 · OPUS 补遗",
-        "credit": "ZipZipPipe",
-        "license": "未标注 / 以原帖为准",
-        "licenseUrl": "",
-        "download": "assets/supplement/muse.webp"
-      }
-    ],
-    "profile": {
-      "kind": "视觉演绎",
-      "archetype": "创作用具拟人 / 角色档案",
-      "personality": [
-        "安静",
-        "灵感",
-        "工具感"
-      ],
-      "behavior": [
-        "以道具和产品定位建立识别，暂未形成稳定社区口癖。"
-      ],
-      "speech": "",
-      "relations": "与同一来源的 AI 工具角色同组。",
-      "note": "Muse 目前更像创作工具拟人，社区性格尚未定稿。",
-      "source": "https://www.bilibili.com/opus/1275718047036866562"
-    }
-  },
-  {
-    "id": "suno",
-    "name": "Suno娘",
-    "en": "Suno",
-    "category": "搜索与创作",
-    "brand": "AI 音乐平台 · Suno",
-    "subtitle": "舞台系音乐制作人",
-    "accent": "#a64d8f",
-    "palette": [
-      "#a64d8f",
-      "#eef1ff",
-      "#f5f2eb"
-    ],
-    "tags": [
-      "耳机",
-      "火焰裙摆",
-      "舞台"
-    ],
-    "one": "把声音做成舞台的 AI 音乐制作人。",
-    "design": "黑紫短发、耳机与火焰般的裙摆，整体是强烈的舞台表演感。",
-    "vibe": "外放、节奏感强，像随时准备试听下一段旋律。",
-    "quote": "Suno娘",
-    "image": "assets/supplement/suno.webp",
-    "thumb": "assets/supplement/suno.webp",
-    "cover": "assets/supplement/suno.webp",
-    "source": "https://www.bilibili.com/opus/1271629650487935008",
-    "works": [
-      {
-        "title": "Suno娘 · OPUS 补遗",
-        "summary": "黑紫短发、耳机与火焰般的裙摆，整体是强烈的舞台表演感。",
-        "image": "assets/supplement/suno.webp",
-        "thumb": "assets/supplement/suno.webp",
-        "source": "https://www.bilibili.com/opus/1271629650487935008",
-        "url": "https://www.bilibili.com/opus/1271629650487935008",
-        "slug": "external-Suno娘 · OPUS 补遗",
-        "credit": "ZipZipPipe",
-        "license": "未标注 / 以原帖为准",
-        "licenseUrl": "",
-        "download": "assets/supplement/suno.webp"
-      }
-    ],
-    "profile": {
-      "kind": "视觉演绎",
-      "archetype": "创作用具拟人 / 角色档案",
-      "personality": [
-        "安静",
-        "灵感",
-        "工具感"
-      ],
-      "behavior": [
-        "以道具和产品定位建立识别，暂未形成稳定社区口癖。"
-      ],
-      "speech": "",
-      "relations": "与同一来源的 AI 工具角色同组。",
-      "note": "Suno 的性格以舞台视觉和音乐产品定位演绎为主。",
-      "source": "https://www.bilibili.com/opus/1271629650487935008"
-    }
-  },
-  {
-    "id": "github-copilot",
-    "name": "GitHub Copilot娘",
-    "en": "GitHub Copilot",
+    "id": "opencode",
+    "name": "OpenCode娘",
+    "en": "OpenCode",
     "category": "开发工具",
-    "brand": "GitHub · Copilot",
-    "subtitle": "代码副驾",
-    "accent": "#6560c8",
+    "brand": "OpenCode",
+    "subtitle": "几何角开源使者",
+    "accent": "#2b2b2b",
     "palette": [
-      "#6560c8",
-      "#eef1ff",
-      "#f5f2eb"
+      "#111111",
+      "#f1f1ef",
+      "#9ba3ad"
     ],
     "tags": [
-      "护目镜",
-      "飞行夹克",
-      "耳机"
+      "几何角",
+      "半透明长裙",
+      "金属护具"
     ],
-    "one": "坐在代码副驾位上的飞行系助手。",
-    "design": "紫色飞行夹克、护目镜与耳机，视觉上像随时准备起飞写代码。",
-    "vibe": "行动快、辅助型，擅长在别人的项目里补上下一段代码。",
-    "quote": "GitHub Copilot",
-    "image": "assets/supplement/github-copilot.webp",
-    "thumb": "assets/supplement/github-copilot.webp",
-    "cover": "assets/supplement/github-copilot.webp",
-    "source": "https://www.bilibili.com/opus/1258988140077514757",
+    "one": "把开源代码的骨架外化成黑色几何角的极简少女。",
+    "design": "及地黑发与线框纹路黑色几何角；半透明白裙覆黑色绑带扣具，胸前 OPENCODE 织带，双臂小腿套金属护具。",
+    "vibe": "冷峻、极简，像一个不需要多余注释的代码库。",
+    "quote": "最后一个位置想来想去，留给我最喜欢的 OpenCode 了。",
+    "image": "assets/full/opencode202610170001.webp",
+    "thumb": "assets/cards/opencode202610170001.webp",
+    "cover": "assets/cards/opencode202610170001.webp",
+    "source": "https://www.bilibili.com/opus/1236803362705375305",
     "works": [
       {
-        "title": "GitHub Copilot娘 · OPUS 补遗",
-        "summary": "紫色飞行夹克、护目镜与耳机，视觉上像随时准备起飞写代码。",
-        "image": "assets/supplement/github-copilot.webp",
-        "thumb": "assets/supplement/github-copilot.webp",
-        "source": "https://www.bilibili.com/opus/1258988140077514757",
-        "url": "https://www.bilibili.com/opus/1258988140077514757",
-        "slug": "external-GitHub Copilot娘 · OPUS 补遗",
-        "credit": "ZipZipPipe",
-        "license": "未标注 / 以原帖为准",
-        "licenseUrl": "",
-        "download": "assets/supplement/github-copilot.webp"
+        "title": "OpenCode 娘立绘：黑色几何角饰与半透明长裙",
+        "summary": "白底全身立绘。OpenCode 娘留着及地的黑色长发，头顶竖起两只黑色几何造型的角，角上布满细密的线框纹路；她穿着一件半透明的白色长裙，裙身覆着黑色绑带与扣具，胸前垂着写有 OPENCODE 字样的织带，双臂与小腿套着金属感的黑色护具，长长的裙裾与黑发一起在地面铺开。 OpenCode娘 · (OpenCode) · 立绘 · OpenCode 娘、全身立绘、黑色几何角饰",
+        "image": "assets/full/opencode202610170001.webp",
+        "thumb": "assets/cards/opencode202610170001.webp",
+        "source": "https://www.bilibili.com/opus/1236803362705375305",
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/opencode202610170001.html",
+        "slug": "opencode202610170001",
+        "download": "assets/originals/opencode202610170001.png"
       }
     ],
+    "primaryDownload": "assets/originals/opencode202610170001.png",
     "profile": {
-      "kind": "视觉演绎",
-      "archetype": "创作用具拟人 / 角色档案",
+      "kind": "画师备注 × 视觉演绎",
+      "archetype": "几何角开源使者 / 少话实干派",
       "personality": [
+        "冷峻",
+        "极简",
         "安静",
-        "灵感",
-        "工具感"
+        "可靠",
+        "不抢功"
       ],
       "behavior": [
-        "以道具和产品定位建立识别，暂未形成稳定社区口癖。"
+        "半透明长裙、黑色几何角与金属护具，像一套没有多余注释的代码库。",
+        "不抢镜头，但会把任务默默跑完；作者原动态称她是自己最喜欢的角色。",
+        "比起解释，更愿意直接给出可运行的结果。"
       ],
       "speech": "",
-      "relations": "与同一来源的 AI 工具角色同组。",
-      "note": "GitHub Copilot 的性格主要来自产品定位，非官方角色设定。",
-      "source": "https://www.bilibili.com/opus/1258988140077514757"
-    }
-  },
-  {
-    "id": "ms-copilot",
-    "name": "Microsoft Copilot娘",
-    "en": "Microsoft Copilot",
-    "category": "搜索与创作",
-    "brand": "Microsoft · Copilot",
-    "subtitle": "全能助理",
-    "accent": "#5d95df",
-    "palette": [
-      "#5d95df",
-      "#eef1ff",
-      "#f5f2eb"
-    ],
-    "tags": [
-      "彩虹全息",
-      "发光鞋",
-      "多工具"
-    ],
-    "one": "把多个工具接进一件全息外套的全能助理。",
-    "design": "彩虹渐变长发与全息外套，发光鞋强调多模态、多入口的助理形象。",
-    "vibe": "亲和、连接型，习惯把不同工具串成一条工作流。",
-    "quote": "Microsoft Copilot",
-    "image": "assets/supplement/ms-copilot.webp",
-    "thumb": "assets/supplement/ms-copilot.webp",
-    "cover": "assets/supplement/ms-copilot.webp",
-    "source": "https://www.bilibili.com/opus/1258535892903002133",
-    "works": [
-      {
-        "title": "Microsoft Copilot娘 · OPUS 补遗",
-        "summary": "彩虹渐变长发与全息外套，发光鞋强调多模态、多入口的助理形象。",
-        "image": "assets/supplement/ms-copilot.webp",
-        "thumb": "assets/supplement/ms-copilot.webp",
-        "source": "https://www.bilibili.com/opus/1258535892903002133",
-        "url": "https://www.bilibili.com/opus/1258535892903002133",
-        "slug": "external-Microsoft Copilot娘 · OPUS 补遗",
-        "credit": "ZipZipPipe",
-        "license": "未标注 / 以原帖为准",
-        "licenseUrl": "",
-        "download": "assets/supplement/ms-copilot.webp"
-      }
-    ],
-    "profile": {
-      "kind": "视觉演绎",
-      "archetype": "创作用具拟人 / 角色档案",
-      "personality": [
-        "安静",
-        "灵感",
-        "工具感"
-      ],
-      "behavior": [
-        "以道具和产品定位建立识别，暂未形成稳定社区口癖。"
-      ],
-      "speech": "",
-      "relations": "与同一来源的 AI 工具角色同组。",
-      "note": "Microsoft Copilot 属于工具拟人，当前以视觉演绎为主。",
-      "source": "https://www.bilibili.com/opus/1258535892903002133"
+      "relations": "与 Zcode 同为 coding / CLI 工具组；是画师公开偏爱的角色。",
+      "note": "“最喜欢 OpenCode”来自画师原动态；冷峻、少话实干属于视觉与定位演绎。",
+      "source": "https://www.bilibili.com/opus/1233069202138464289"
     }
   },
   {
@@ -2458,6 +2294,184 @@ window.AI_CHARACTERS = [
       "relations": "与同一来源的 AI 工具角色同组。",
       "note": "LobeHub 的性格依据产品定位与造型做视觉演绎。",
       "source": "https://www.bilibili.com/opus/1257825333538717705"
+    }
+  },
+  {
+    "id": "rwkv",
+    "name": "RWKV娘",
+    "en": "RWKV",
+    "category": "国产模型",
+    "brand": "RWKV · 鸦鸦",
+    "subtitle": "黑羽鸦之魔女",
+    "accent": "#8262b5",
+    "palette": [
+      "#20192b",
+      "#7d54b5",
+      "#bda9dd"
+    ],
+    "tags": [
+      "黑羽翼",
+      "乌鸦",
+      "鸟爪"
+    ],
+    "one": "把循环架构的异质感画成一只可爱的鸦鸦。",
+    "design": "深蓝紫长发、带刺金属光环与紫色乌鸦；黑色鸦羽长裙、黑翼、链条挂坠与鸟爪双足，危险又精巧。",
+    "vibe": "神秘、冷感，原动态却直接称她“可爱鸦鸦”。",
+    "quote": "是可爱鸦鸦，RWKV 哦。",
+    "image": "assets/full/rwkv202610170001.webp",
+    "thumb": "assets/cards/rwkv202610170001.webp",
+    "cover": "assets/cards/rwkv202610170001.webp",
+    "source": "https://www.bilibili.com/opus/1240456717734510599",
+    "works": [
+      {
+        "title": "RWKV 娘（鸦鸦）立绘：黑羽之翼与鸦羽长裙",
+        "summary": "白底全身立绘。RWKV 娘留着深蓝紫色的长发，头顶一圈带刺的金属光环，肩上停着一只紫色乌鸦；她展开一对黑色羽翼，身穿黑色鸦羽长裙，裙侧高开衩，链条上挂着写有字样的小牌与眼球三角挂坠，脚踝锁着镣铐，双足呈鸟爪形状。 RWKV娘 · (RWKV、鸦鸦) · 立绘 · RWKV 娘、全身立绘、黑羽翅膀",
+        "image": "assets/full/rwkv202610170001.webp",
+        "thumb": "assets/cards/rwkv202610170001.webp",
+        "source": "https://www.bilibili.com/opus/1240456717734510599",
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/rwkv202610170001.html",
+        "slug": "rwkv202610170001",
+        "download": "assets/originals/rwkv202610170001.png"
+      }
+    ],
+    "primaryDownload": "assets/originals/rwkv202610170001.png",
+    "profile": {
+      "kind": "画师备注",
+      "archetype": "黑羽鸦魔女 / 冷门开源观察者",
+      "personality": [
+        "神秘",
+        "安静",
+        "冷幽默",
+        "耐得住寂寞",
+        "可爱"
+      ],
+      "behavior": [
+        "乌鸦停在肩上，黑翼与鸟爪让她看起来像从另一个架构世界走来。",
+        "不常出现在热闹中心，但会安静观察所有人的对话。",
+        "画师原动态直接称她“可爱鸦鸦”，冷感外表与可爱称呼形成反差。"
+      ],
+      "speech": "“是可爱鸦鸦，RWKV 哦。”",
+      "relations": "与 Llama、Mistral 同属开源 / 架构组；与大肥鱼互动时更像旁观者。",
+      "note": "“可爱鸦鸦”来自画师原动态；冷门、安静的观察者气质是对非 Transformer 开源架构的拟人化解读。",
+      "source": "https://www.bilibili.com/opus/1240456717734510599"
+    }
+  },
+  {
+    "id": "zcode",
+    "name": "Zcode娘",
+    "en": "Zcode",
+    "category": "开发工具",
+    "brand": "Zcode · 工程级 coding",
+    "subtitle": "蒙眼工程狐",
+    "accent": "#69a9d3",
+    "palette": [
+      "#d9e7f2",
+      "#70abd2",
+      "#2c3943"
+    ],
+    "tags": [
+      "蒙眼",
+      "狐耳",
+      "A0 蓝图"
+    ],
+    "one": "蒙着眼睛也能把 A0 蓝图铺满桌面的工程狐娘。",
+    "design": "白狐耳、及腰白发与蓬松白尾；蓝白眼罩绣着闭眼与 Z 字，浅蓝围裙口袋插铅笔尺子，腰间挂扳手圆规，怀抱 A0 蓝图卷。",
+    "vibe": "工程师式的可靠，带一点“闭眼也能 debug”的自信。",
+    "quote": "工程师就应该报 A0 图纸。",
+    "image": "assets/full/zcode202610170001.webp",
+    "thumb": "assets/cards/zcode202610170001.webp",
+    "cover": "assets/cards/zcode202610170001.webp",
+    "source": "https://www.bilibili.com/opus/1240327263126290448",
+    "works": [
+      {
+        "title": "Zcode 娘人设立绘：蒙眼狐耳与 A0 蓝图卷",
+        "summary": "白底全身立绘。Zcode 娘是白狐娘，留着及腰的白色长发，头顶一对大狐耳，身后拖着蓬松的白尾；蓝白色的眼罩盖住双眼，绣着闭眼与 Z 字样，两侧系着铃铛丝带。她穿白衬衫配黑色蝴蝶结，罩着浅蓝围裙，口袋里插着铅笔与尺子，腰间挂着扳手、圆规等工具，怀里抱着一卷巨大的蓝图，裙摆是像素十字绣纹样的白色长裙。 Zcode娘 · (Zcode、蒙眼狐娘) · 设定图 · Zcode 娘、人设立绘、蒙眼眼罩",
+        "image": "assets/full/zcode202610170001.webp",
+        "thumb": "assets/cards/zcode202610170001.webp",
+        "source": "https://www.bilibili.com/opus/1240327263126290448",
+        "url": "https://xn--pssy23gqgbz2d718b.com/works/zcode202610170001.html",
+        "slug": "zcode202610170001",
+        "download": "assets/originals/zcode202610170001.png"
+      }
+    ],
+    "primaryDownload": "assets/originals/zcode202610170001.png",
+    "profile": {
+      "kind": "画师备注",
+      "archetype": "蒙眼工程狐 / A0 蓝图师",
+      "personality": [
+        "冷静",
+        "专业",
+        "效率控",
+        "少废话",
+        "闭眼也能 debug"
+      ],
+      "behavior": [
+        "蒙着眼睛也能把 A0 蓝图铺满桌，腰间扳手和圆规随时待命。",
+        "先看工程结构，再谈审美；对报错和图纸规格很敏感。",
+        "不喜欢无意义会议，能用一张图说清就不写三页文档。"
+      ],
+      "speech": "“工程师就应该报 A0 图纸。”",
+      "relations": "与 OpenCode、GitHub 同属开发工具组；常被写成工程组里的技术负责人。",
+      "note": "蒙眼工程师狐娘、A0 蓝图与工程级 coding 来自画师原动态；效率控、少废话为据此延展。",
+      "source": "https://www.bilibili.com/opus/1240327263126290448"
+    }
+  },
+  {
+    "id": "muse",
+    "name": "Muse娘",
+    "en": "Muse",
+    "category": "搜索与创作",
+    "brand": "AI 创作平台 · Muse",
+    "subtitle": "写作缪斯",
+    "accent": "#7b70db",
+    "palette": [
+      "#7b70db",
+      "#eef1ff",
+      "#f5f2eb"
+    ],
+    "tags": [
+      "提灯",
+      "白狐耳",
+      "故事书"
+    ],
+    "one": "把故事书与提灯穿在身上的写作缪斯。",
+    "design": "白色狐耳、提灯与长外套；像从故事书里走出来的写作精灵，主要作为创作灵感角色出现。",
+    "vibe": "安静、灵感型，喜欢先给意象再给答案。",
+    "quote": "Muse娘",
+    "image": "assets/supplement/muse.webp",
+    "thumb": "assets/supplement/muse.webp",
+    "cover": "assets/supplement/muse.webp",
+    "source": "https://www.bilibili.com/opus/1275718047036866562",
+    "works": [
+      {
+        "title": "Muse娘 · OPUS 补遗",
+        "summary": "白色狐耳、提灯与长外套；像从故事书里走出来的写作精灵，主要作为创作灵感角色出现。",
+        "image": "assets/supplement/muse.webp",
+        "thumb": "assets/supplement/muse.webp",
+        "source": "https://www.bilibili.com/opus/1275718047036866562",
+        "url": "https://www.bilibili.com/opus/1275718047036866562",
+        "slug": "external-Muse娘 · OPUS 补遗",
+        "credit": "ZipZipPipe",
+        "license": "未标注 / 以原帖为准",
+        "licenseUrl": "",
+        "download": "assets/supplement/muse.webp"
+      }
+    ],
+    "profile": {
+      "kind": "视觉演绎",
+      "archetype": "创作用具拟人 / 角色档案",
+      "personality": [
+        "安静",
+        "灵感",
+        "工具感"
+      ],
+      "behavior": [
+        "以道具和产品定位建立识别，暂未形成稳定社区口癖。"
+      ],
+      "speech": "",
+      "relations": "与同一来源的 AI 工具角色同组。",
+      "note": "Muse 目前更像创作工具拟人，社区性格尚未定稿。",
+      "source": "https://www.bilibili.com/opus/1275718047036866562"
     }
   },
   {
@@ -2717,20 +2731,12 @@ window.AI_CREATORS = [
 
 window.AI_LINEUP = [
   {
-    "image": "assets/cards/glm202610170001.webp",
-    "full": "assets/full/glm202610170001.webp",
-    "name": "GLM娘",
+    "image": "assets/cards/minimax202610170001.webp",
+    "full": "assets/full/minimax202610170001.webp",
+    "name": "MiniMax娘",
     "category": "国产模型",
-    "id": "glm",
-    "source": "https://www.bilibili.com/opus/1239259160558698497"
-  },
-  {
-    "image": "assets/cards/gpt202610170006.webp",
-    "full": "assets/full/gpt202610170006.webp",
-    "name": "GPT娘",
-    "category": "国际模型",
-    "id": "gpt",
-    "source": "https://www.bilibili.com/opus/1238613841710940181"
+    "id": "minimax",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/minimax"
   },
   {
     "image": "assets/cards/deepseek202610170005.webp",
@@ -2741,60 +2747,12 @@ window.AI_LINEUP = [
     "source": "https://www.bilibili.com/opus/1207046545083465747"
   },
   {
-    "image": "assets/cards/qwen202610170001.webp",
-    "full": "assets/full/qwen202610170001.webp",
-    "name": "Qwen娘",
-    "category": "国产模型",
-    "id": "qwen",
-    "source": "https://www.bilibili.com/opus/1239583108485873687"
-  },
-  {
-    "image": "assets/cards/kimi202610170001.webp",
-    "full": "assets/full/kimi202610170001.webp",
-    "name": "Kimi娘",
-    "category": "国产模型",
-    "id": "kimi",
-    "source": "https://www.bilibili.com/opus/1238972892433088535"
-  },
-  {
-    "image": "assets/cards/doubao202610170001.webp",
-    "full": "assets/full/doubao202610170001.webp",
-    "name": "豆包娘",
-    "category": "国产模型",
-    "id": "doubao",
-    "source": "https://www.bilibili.com/opus/1240293504667615233"
-  },
-  {
-    "image": "assets/cards/minimax202610170001.webp",
-    "full": "assets/full/minimax202610170001.webp",
-    "name": "MiniMax娘",
-    "category": "国产模型",
-    "id": "minimax",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/minimax"
-  },
-  {
-    "image": "assets/cards/grok202610170001.webp",
-    "full": "assets/full/grok202610170001.webp",
-    "name": "Grok娘",
+    "image": "assets/cards/gpt202610170006.webp",
+    "full": "assets/full/gpt202610170006.webp",
+    "name": "GPT娘",
     "category": "国际模型",
-    "id": "grok",
-    "source": "https://www.bilibili.com/opus/1242345863367360520"
-  },
-  {
-    "image": "assets/cards/gemini202610170002.webp",
-    "full": "assets/full/gemini202610170002.webp",
-    "name": "Gemini娘",
-    "category": "国际模型",
-    "id": "gemini",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/gemini"
-  },
-  {
-    "image": "assets/gemma/cards/05.webp",
-    "full": "assets/gemma/05.webp",
-    "name": "Gemma娘",
-    "category": "国际模型",
-    "id": "gemma",
-    "source": "https://www.bilibili.com/opus/1275850190271545346"
+    "id": "gpt",
+    "source": "https://www.bilibili.com/opus/1238613841710940181"
   },
   {
     "image": "assets/cards/claude202610030001.webp",
@@ -2805,12 +2763,60 @@ window.AI_LINEUP = [
     "source": "https://www.bilibili.com/opus/1239937623660691478"
   },
   {
-    "image": "assets/cards/mistral202610170001.webp",
-    "full": "assets/full/mistral202610170001.webp",
-    "name": "Mistral娘",
+    "image": "assets/cards/gemini202610170002.webp",
+    "full": "assets/full/gemini202610170002.webp",
+    "name": "Gemini娘",
     "category": "国际模型",
-    "id": "mistral",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/mistral"
+    "id": "gemini",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/gemini"
+  },
+  {
+    "image": "assets/cards/doubao202610170001.webp",
+    "full": "assets/full/doubao202610170001.webp",
+    "name": "豆包娘",
+    "category": "国产模型",
+    "id": "doubao",
+    "source": "https://www.bilibili.com/opus/1240293504667615233"
+  },
+  {
+    "image": "assets/cards/qwen202610170001.webp",
+    "full": "assets/full/qwen202610170001.webp",
+    "name": "Qwen娘",
+    "category": "国产模型",
+    "id": "qwen",
+    "source": "https://www.bilibili.com/opus/1239583108485873687"
+  },
+  {
+    "image": "assets/cards/grok202610170001.webp",
+    "full": "assets/full/grok202610170001.webp",
+    "name": "Grok娘",
+    "category": "国际模型",
+    "id": "grok",
+    "source": "https://www.bilibili.com/opus/1242345863367360520"
+  },
+  {
+    "image": "assets/cards/kimi202610170001.webp",
+    "full": "assets/full/kimi202610170001.webp",
+    "name": "Kimi娘",
+    "category": "国产模型",
+    "id": "kimi",
+    "source": "https://www.bilibili.com/opus/1238972892433088535"
+  },
+  {
+    "image": "assets/cards/glm202610170001.webp",
+    "full": "assets/full/glm202610170001.webp",
+    "name": "GLM娘",
+    "category": "国产模型",
+    "id": "glm",
+    "source": "https://www.bilibili.com/opus/1239259160558698497"
+  },
+  {
+    "image": "assets/genderswap/generic-wenxin.webp",
+    "full": "assets/genderswap/generic-wenxin.webp",
+    "name": "文心娘",
+    "category": "国产模型",
+    "id": "wenxin",
+    "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin"
   },
   {
     "image": "assets/cards/llama202610170001.webp",
@@ -2821,20 +2827,28 @@ window.AI_LINEUP = [
     "source": "https://xn--pssy23gqgbz2d718b.com/characters/llama"
   },
   {
-    "image": "assets/cards/perplexity202610170001.webp",
-    "full": "assets/full/perplexity202610170001.webp",
-    "name": "Perplexity娘",
-    "category": "搜索与创作",
-    "id": "perplexity",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/perplexity"
+    "image": "assets/cards/git202610170001.webp",
+    "full": "assets/full/git202610170001.webp",
+    "name": "GitHub娘",
+    "category": "开发工具",
+    "id": "github",
+    "source": "https://www.bilibili.com/opus/1237770103999692803"
   },
   {
-    "image": "assets/cards/rwkv202610170001.webp",
-    "full": "assets/full/rwkv202610170001.webp",
-    "name": "RWKV娘",
-    "category": "国产模型",
-    "id": "rwkv",
-    "source": "https://www.bilibili.com/opus/1240456717734510599"
+    "image": "assets/supplement/ms-copilot.webp",
+    "full": "assets/supplement/ms-copilot.webp",
+    "name": "Microsoft Copilot娘",
+    "category": "搜索与创作",
+    "id": "ms-copilot",
+    "source": "https://www.bilibili.com/opus/1258535892903002133"
+  },
+  {
+    "image": "assets/supplement/github-copilot.webp",
+    "full": "assets/supplement/github-copilot.webp",
+    "name": "GitHub Copilot娘",
+    "category": "开发工具",
+    "id": "github-copilot",
+    "source": "https://www.bilibili.com/opus/1258988140077514757"
   },
   {
     "image": "assets/cards/hunyuan202610170001.webp",
@@ -2845,12 +2859,44 @@ window.AI_LINEUP = [
     "source": "https://www.bilibili.com/opus/1242184338245681157"
   },
   {
-    "image": "assets/cards/git202610170001.webp",
-    "full": "assets/full/git202610170001.webp",
-    "name": "GitHub娘",
-    "category": "开发工具",
-    "id": "github",
-    "source": "https://www.bilibili.com/opus/1237770103999692803"
+    "image": "assets/cards/perplexity202610170001.webp",
+    "full": "assets/full/perplexity202610170001.webp",
+    "name": "Perplexity娘",
+    "category": "搜索与创作",
+    "id": "perplexity",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/perplexity"
+  },
+  {
+    "image": "assets/supplement/suno.webp",
+    "full": "assets/supplement/suno.webp",
+    "name": "Suno娘",
+    "category": "搜索与创作",
+    "id": "suno",
+    "source": "https://www.bilibili.com/opus/1271629650487935008"
+  },
+  {
+    "image": "assets/cards/huggingface202610170001.webp",
+    "full": "assets/full/huggingface202610170001.webp",
+    "name": "Hugging Face娘",
+    "category": "搜索与创作",
+    "id": "huggingface",
+    "source": "https://www.bilibili.com/opus/1246404332576833541"
+  },
+  {
+    "image": "assets/cards/mistral202610170001.webp",
+    "full": "assets/full/mistral202610170001.webp",
+    "name": "Mistral娘",
+    "category": "国际模型",
+    "id": "mistral",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/mistral"
+  },
+  {
+    "image": "assets/gemma/cards/05.webp",
+    "full": "assets/gemma/05.webp",
+    "name": "Gemma娘",
+    "category": "国际模型",
+    "id": "gemma",
+    "source": "https://www.bilibili.com/opus/1275850190271545346"
   },
   {
     "image": "assets/cards/git202610170002.webp",
@@ -2877,30 +2923,6 @@ window.AI_LINEUP = [
     "source": "https://www.bilibili.com/opus/1243825685770797113"
   },
   {
-    "image": "assets/cards/huggingface202610170001.webp",
-    "full": "assets/full/huggingface202610170001.webp",
-    "name": "Hugging Face娘",
-    "category": "搜索与创作",
-    "id": "huggingface",
-    "source": "https://www.bilibili.com/opus/1246404332576833541"
-  },
-  {
-    "image": "assets/cards/zcode202610170001.webp",
-    "full": "assets/full/zcode202610170001.webp",
-    "name": "Zcode娘",
-    "category": "开发工具",
-    "id": "zcode",
-    "source": "https://www.bilibili.com/opus/1240327263126290448"
-  },
-  {
-    "image": "assets/cards/opencode202610170001.webp",
-    "full": "assets/full/opencode202610170001.webp",
-    "name": "OpenCode娘",
-    "category": "开发工具",
-    "id": "opencode",
-    "source": "https://www.bilibili.com/opus/1236803362705375305"
-  },
-  {
     "image": "assets/cards/mimo202611180001.webp",
     "full": "assets/full/mimo202611180001.webp",
     "name": "MiMo娘",
@@ -2917,44 +2939,12 @@ window.AI_LINEUP = [
     "source": "https://www.bilibili.com/opus/1250303372583501829?spm_id_from=333.1387.0.0"
   },
   {
-    "image": "assets/genderswap/generic-wenxin.webp",
-    "full": "assets/genderswap/generic-wenxin.webp",
-    "name": "文心娘",
-    "category": "国产模型",
-    "id": "wenxin",
-    "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin"
-  },
-  {
-    "image": "assets/supplement/muse.webp",
-    "full": "assets/supplement/muse.webp",
-    "name": "Muse娘",
-    "category": "搜索与创作",
-    "id": "muse",
-    "source": "https://www.bilibili.com/opus/1275718047036866562"
-  },
-  {
-    "image": "assets/supplement/suno.webp",
-    "full": "assets/supplement/suno.webp",
-    "name": "Suno娘",
-    "category": "搜索与创作",
-    "id": "suno",
-    "source": "https://www.bilibili.com/opus/1271629650487935008"
-  },
-  {
-    "image": "assets/supplement/github-copilot.webp",
-    "full": "assets/supplement/github-copilot.webp",
-    "name": "GitHub Copilot娘",
+    "image": "assets/cards/opencode202610170001.webp",
+    "full": "assets/full/opencode202610170001.webp",
+    "name": "OpenCode娘",
     "category": "开发工具",
-    "id": "github-copilot",
-    "source": "https://www.bilibili.com/opus/1258988140077514757"
-  },
-  {
-    "image": "assets/supplement/ms-copilot.webp",
-    "full": "assets/supplement/ms-copilot.webp",
-    "name": "Microsoft Copilot娘",
-    "category": "搜索与创作",
-    "id": "ms-copilot",
-    "source": "https://www.bilibili.com/opus/1258535892903002133"
+    "id": "opencode",
+    "source": "https://www.bilibili.com/opus/1236803362705375305"
   },
   {
     "image": "assets/supplement/lobehub.webp",
@@ -2963,6 +2953,30 @@ window.AI_LINEUP = [
     "category": "开发工具",
     "id": "lobehub",
     "source": "https://www.bilibili.com/opus/1257825333538717705"
+  },
+  {
+    "image": "assets/cards/rwkv202610170001.webp",
+    "full": "assets/full/rwkv202610170001.webp",
+    "name": "RWKV娘",
+    "category": "国产模型",
+    "id": "rwkv",
+    "source": "https://www.bilibili.com/opus/1240456717734510599"
+  },
+  {
+    "image": "assets/cards/zcode202610170001.webp",
+    "full": "assets/full/zcode202610170001.webp",
+    "name": "Zcode娘",
+    "category": "开发工具",
+    "id": "zcode",
+    "source": "https://www.bilibili.com/opus/1240327263126290448"
+  },
+  {
+    "image": "assets/supplement/muse.webp",
+    "full": "assets/supplement/muse.webp",
+    "name": "Muse娘",
+    "category": "搜索与创作",
+    "id": "muse",
+    "source": "https://www.bilibili.com/opus/1275718047036866562"
   },
   {
     "image": "assets/supplement/jev.webp",

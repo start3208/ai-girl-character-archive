@@ -1,19 +1,11 @@
 [
   {
-    "image": "assets/cards/glm202610170001.webp",
-    "full": "assets/full/glm202610170001.webp",
-    "name": "GLM娘",
+    "image": "assets/cards/minimax202610170001.webp",
+    "full": "assets/full/minimax202610170001.webp",
+    "name": "MiniMax娘",
     "category": "国产模型",
-    "id": "glm",
-    "source": "https://www.bilibili.com/opus/1239259160558698497"
-  },
-  {
-    "image": "assets/cards/gpt202610170006.webp",
-    "full": "assets/full/gpt202610170006.webp",
-    "name": "GPT娘",
-    "category": "国际模型",
-    "id": "gpt",
-    "source": "https://www.bilibili.com/opus/1238613841710940181"
+    "id": "minimax",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/minimax"
   },
   {
     "image": "assets/cards/deepseek202610170005.webp",
@@ -24,60 +16,12 @@
     "source": "https://www.bilibili.com/opus/1207046545083465747"
   },
   {
-    "image": "assets/cards/qwen202610170001.webp",
-    "full": "assets/full/qwen202610170001.webp",
-    "name": "Qwen娘",
-    "category": "国产模型",
-    "id": "qwen",
-    "source": "https://www.bilibili.com/opus/1239583108485873687"
-  },
-  {
-    "image": "assets/cards/kimi202610170001.webp",
-    "full": "assets/full/kimi202610170001.webp",
-    "name": "Kimi娘",
-    "category": "国产模型",
-    "id": "kimi",
-    "source": "https://www.bilibili.com/opus/1238972892433088535"
-  },
-  {
-    "image": "assets/cards/doubao202610170001.webp",
-    "full": "assets/full/doubao202610170001.webp",
-    "name": "豆包娘",
-    "category": "国产模型",
-    "id": "doubao",
-    "source": "https://www.bilibili.com/opus/1240293504667615233"
-  },
-  {
-    "image": "assets/cards/minimax202610170001.webp",
-    "full": "assets/full/minimax202610170001.webp",
-    "name": "MiniMax娘",
-    "category": "国产模型",
-    "id": "minimax",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/minimax"
-  },
-  {
-    "image": "assets/cards/grok202610170001.webp",
-    "full": "assets/full/grok202610170001.webp",
-    "name": "Grok娘",
+    "image": "assets/cards/gpt202610170006.webp",
+    "full": "assets/full/gpt202610170006.webp",
+    "name": "GPT娘",
     "category": "国际模型",
-    "id": "grok",
-    "source": "https://www.bilibili.com/opus/1242345863367360520"
-  },
-  {
-    "image": "assets/cards/gemini202610170002.webp",
-    "full": "assets/full/gemini202610170002.webp",
-    "name": "Gemini娘",
-    "category": "国际模型",
-    "id": "gemini",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/gemini"
-  },
-  {
-    "image": "assets/gemma/cards/05.webp",
-    "full": "assets/gemma/05.webp",
-    "name": "Gemma娘",
-    "category": "国际模型",
-    "id": "gemma",
-    "source": "https://www.bilibili.com/opus/1275850190271545346"
+    "id": "gpt",
+    "source": "https://www.bilibili.com/opus/1238613841710940181"
   },
   {
     "image": "assets/cards/claude202610030001.webp",
@@ -88,12 +32,60 @@
     "source": "https://www.bilibili.com/opus/1239937623660691478"
   },
   {
-    "image": "assets/cards/mistral202610170001.webp",
-    "full": "assets/full/mistral202610170001.webp",
-    "name": "Mistral娘",
+    "image": "assets/cards/gemini202610170002.webp",
+    "full": "assets/full/gemini202610170002.webp",
+    "name": "Gemini娘",
     "category": "国际模型",
-    "id": "mistral",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/mistral"
+    "id": "gemini",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/gemini"
+  },
+  {
+    "image": "assets/cards/doubao202610170001.webp",
+    "full": "assets/full/doubao202610170001.webp",
+    "name": "豆包娘",
+    "category": "国产模型",
+    "id": "doubao",
+    "source": "https://www.bilibili.com/opus/1240293504667615233"
+  },
+  {
+    "image": "assets/cards/qwen202610170001.webp",
+    "full": "assets/full/qwen202610170001.webp",
+    "name": "Qwen娘",
+    "category": "国产模型",
+    "id": "qwen",
+    "source": "https://www.bilibili.com/opus/1239583108485873687"
+  },
+  {
+    "image": "assets/cards/grok202610170001.webp",
+    "full": "assets/full/grok202610170001.webp",
+    "name": "Grok娘",
+    "category": "国际模型",
+    "id": "grok",
+    "source": "https://www.bilibili.com/opus/1242345863367360520"
+  },
+  {
+    "image": "assets/cards/kimi202610170001.webp",
+    "full": "assets/full/kimi202610170001.webp",
+    "name": "Kimi娘",
+    "category": "国产模型",
+    "id": "kimi",
+    "source": "https://www.bilibili.com/opus/1238972892433088535"
+  },
+  {
+    "image": "assets/cards/glm202610170001.webp",
+    "full": "assets/full/glm202610170001.webp",
+    "name": "GLM娘",
+    "category": "国产模型",
+    "id": "glm",
+    "source": "https://www.bilibili.com/opus/1239259160558698497"
+  },
+  {
+    "image": "assets/genderswap/generic-wenxin.webp",
+    "full": "assets/genderswap/generic-wenxin.webp",
+    "name": "文心娘",
+    "category": "国产模型",
+    "id": "wenxin",
+    "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin"
   },
   {
     "image": "assets/cards/llama202610170001.webp",
@@ -104,20 +96,28 @@
     "source": "https://xn--pssy23gqgbz2d718b.com/characters/llama"
   },
   {
-    "image": "assets/cards/perplexity202610170001.webp",
-    "full": "assets/full/perplexity202610170001.webp",
-    "name": "Perplexity娘",
-    "category": "搜索与创作",
-    "id": "perplexity",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/perplexity"
+    "image": "assets/cards/git202610170001.webp",
+    "full": "assets/full/git202610170001.webp",
+    "name": "GitHub娘",
+    "category": "开发工具",
+    "id": "github",
+    "source": "https://www.bilibili.com/opus/1237770103999692803"
   },
   {
-    "image": "assets/cards/rwkv202610170001.webp",
-    "full": "assets/full/rwkv202610170001.webp",
-    "name": "RWKV娘",
-    "category": "国产模型",
-    "id": "rwkv",
-    "source": "https://www.bilibili.com/opus/1240456717734510599"
+    "image": "assets/supplement/ms-copilot.webp",
+    "full": "assets/supplement/ms-copilot.webp",
+    "name": "Microsoft Copilot娘",
+    "category": "搜索与创作",
+    "id": "ms-copilot",
+    "source": "https://www.bilibili.com/opus/1258535892903002133"
+  },
+  {
+    "image": "assets/supplement/github-copilot.webp",
+    "full": "assets/supplement/github-copilot.webp",
+    "name": "GitHub Copilot娘",
+    "category": "开发工具",
+    "id": "github-copilot",
+    "source": "https://www.bilibili.com/opus/1258988140077514757"
   },
   {
     "image": "assets/cards/hunyuan202610170001.webp",
@@ -128,12 +128,44 @@
     "source": "https://www.bilibili.com/opus/1242184338245681157"
   },
   {
-    "image": "assets/cards/git202610170001.webp",
-    "full": "assets/full/git202610170001.webp",
-    "name": "GitHub娘",
-    "category": "开发工具",
-    "id": "github",
-    "source": "https://www.bilibili.com/opus/1237770103999692803"
+    "image": "assets/cards/perplexity202610170001.webp",
+    "full": "assets/full/perplexity202610170001.webp",
+    "name": "Perplexity娘",
+    "category": "搜索与创作",
+    "id": "perplexity",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/perplexity"
+  },
+  {
+    "image": "assets/supplement/suno.webp",
+    "full": "assets/supplement/suno.webp",
+    "name": "Suno娘",
+    "category": "搜索与创作",
+    "id": "suno",
+    "source": "https://www.bilibili.com/opus/1271629650487935008"
+  },
+  {
+    "image": "assets/cards/huggingface202610170001.webp",
+    "full": "assets/full/huggingface202610170001.webp",
+    "name": "Hugging Face娘",
+    "category": "搜索与创作",
+    "id": "huggingface",
+    "source": "https://www.bilibili.com/opus/1246404332576833541"
+  },
+  {
+    "image": "assets/cards/mistral202610170001.webp",
+    "full": "assets/full/mistral202610170001.webp",
+    "name": "Mistral娘",
+    "category": "国际模型",
+    "id": "mistral",
+    "source": "https://xn--pssy23gqgbz2d718b.com/characters/mistral"
+  },
+  {
+    "image": "assets/gemma/cards/05.webp",
+    "full": "assets/gemma/05.webp",
+    "name": "Gemma娘",
+    "category": "国际模型",
+    "id": "gemma",
+    "source": "https://www.bilibili.com/opus/1275850190271545346"
   },
   {
     "image": "assets/cards/git202610170002.webp",
@@ -160,30 +192,6 @@
     "source": "https://www.bilibili.com/opus/1243825685770797113"
   },
   {
-    "image": "assets/cards/huggingface202610170001.webp",
-    "full": "assets/full/huggingface202610170001.webp",
-    "name": "Hugging Face娘",
-    "category": "搜索与创作",
-    "id": "huggingface",
-    "source": "https://www.bilibili.com/opus/1246404332576833541"
-  },
-  {
-    "image": "assets/cards/zcode202610170001.webp",
-    "full": "assets/full/zcode202610170001.webp",
-    "name": "Zcode娘",
-    "category": "开发工具",
-    "id": "zcode",
-    "source": "https://www.bilibili.com/opus/1240327263126290448"
-  },
-  {
-    "image": "assets/cards/opencode202610170001.webp",
-    "full": "assets/full/opencode202610170001.webp",
-    "name": "OpenCode娘",
-    "category": "开发工具",
-    "id": "opencode",
-    "source": "https://www.bilibili.com/opus/1236803362705375305"
-  },
-  {
     "image": "assets/cards/mimo202611180001.webp",
     "full": "assets/full/mimo202611180001.webp",
     "name": "MiMo娘",
@@ -200,44 +208,12 @@
     "source": "https://www.bilibili.com/opus/1250303372583501829?spm_id_from=333.1387.0.0"
   },
   {
-    "image": "assets/genderswap/generic-wenxin.webp",
-    "full": "assets/genderswap/generic-wenxin.webp",
-    "name": "文心娘",
-    "category": "国产模型",
-    "id": "wenxin",
-    "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin"
-  },
-  {
-    "image": "assets/supplement/muse.webp",
-    "full": "assets/supplement/muse.webp",
-    "name": "Muse娘",
-    "category": "搜索与创作",
-    "id": "muse",
-    "source": "https://www.bilibili.com/opus/1275718047036866562"
-  },
-  {
-    "image": "assets/supplement/suno.webp",
-    "full": "assets/supplement/suno.webp",
-    "name": "Suno娘",
-    "category": "搜索与创作",
-    "id": "suno",
-    "source": "https://www.bilibili.com/opus/1271629650487935008"
-  },
-  {
-    "image": "assets/supplement/github-copilot.webp",
-    "full": "assets/supplement/github-copilot.webp",
-    "name": "GitHub Copilot娘",
+    "image": "assets/cards/opencode202610170001.webp",
+    "full": "assets/full/opencode202610170001.webp",
+    "name": "OpenCode娘",
     "category": "开发工具",
-    "id": "github-copilot",
-    "source": "https://www.bilibili.com/opus/1258988140077514757"
-  },
-  {
-    "image": "assets/supplement/ms-copilot.webp",
-    "full": "assets/supplement/ms-copilot.webp",
-    "name": "Microsoft Copilot娘",
-    "category": "搜索与创作",
-    "id": "ms-copilot",
-    "source": "https://www.bilibili.com/opus/1258535892903002133"
+    "id": "opencode",
+    "source": "https://www.bilibili.com/opus/1236803362705375305"
   },
   {
     "image": "assets/supplement/lobehub.webp",
@@ -246,6 +222,30 @@
     "category": "开发工具",
     "id": "lobehub",
     "source": "https://www.bilibili.com/opus/1257825333538717705"
+  },
+  {
+    "image": "assets/cards/rwkv202610170001.webp",
+    "full": "assets/full/rwkv202610170001.webp",
+    "name": "RWKV娘",
+    "category": "国产模型",
+    "id": "rwkv",
+    "source": "https://www.bilibili.com/opus/1240456717734510599"
+  },
+  {
+    "image": "assets/cards/zcode202610170001.webp",
+    "full": "assets/full/zcode202610170001.webp",
+    "name": "Zcode娘",
+    "category": "开发工具",
+    "id": "zcode",
+    "source": "https://www.bilibili.com/opus/1240327263126290448"
+  },
+  {
+    "image": "assets/supplement/muse.webp",
+    "full": "assets/supplement/muse.webp",
+    "name": "Muse娘",
+    "category": "搜索与创作",
+    "id": "muse",
+    "source": "https://www.bilibili.com/opus/1275718047036866562"
   },
   {
     "image": "assets/supplement/jev.webp",

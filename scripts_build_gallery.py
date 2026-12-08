@@ -33,11 +33,11 @@ SUPP_IP = {
 }
 
 IP_ORDER = [
-    'DeepSeek', 'Claude', 'GPT', 'Gemini', 'Kimi', 'GLM', 'Qwen', '豆包',
-    'StepFun', 'Grok', 'MiniMax', 'Mistral', 'Llama', 'Perplexity', '文心',
-    '混元', 'RWKV', 'MiMo', 'Gemma', 'JEV', 'Muse', 'Suno', 'GitHub Copilot',
-    'Microsoft Copilot', 'LobeHub', 'GitHub', 'GitLab', 'Gitee', 'NovelAI',
-    'Hugging Face', 'Zcode', 'OpenCode', 'Codex', 'Image 2', '龙娘', '尹紫鹭',
+    'MiniMax', 'DeepSeek', 'GPT', 'Claude', 'Gemini', '豆包', 'Qwen', 'Grok',
+    'Kimi', 'GLM', '文心', 'Llama', 'GitHub', 'Microsoft Copilot', 'GitHub Copilot',
+    'Codex', '混元', 'Perplexity', 'Suno', 'Hugging Face', 'Mistral', 'Gemma',
+    'GitLab', 'Gitee', 'NovelAI', 'MiMo', 'StepFun', 'OpenCode', 'LobeHub',
+    'RWKV', 'Zcode', 'Muse', 'JEV', 'Image 2', '龙娘', '尹紫鹭',
 ]
 
 

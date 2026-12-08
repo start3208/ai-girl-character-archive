@@ -55,6 +55,9 @@ creator_pic_*.jpg
 # Generated archive exceeds GitHub's 100 MB per-file limit
 /assets/AI娘人设图鉴_原图包.zip
 
+# Local handoff documents
+HANDOFF_*.md
+
 # OS files
 Thumbs.db
 desktop.ini

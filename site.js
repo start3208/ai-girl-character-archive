@@ -125,7 +125,7 @@
 
   function renderThreeviewFilters() {
     if (!threeviewFilters) return;
-    const order = ['DeepSeek','GPT','Claude','Grok','Gemini','Kimi','GLM','Qwen','Seed / 豆包','MiniMax','Llama','Mistral','Perplexity','文心','JEV','Image 2','Codex'];
+    const order = ['MiniMax','DeepSeek','GPT','Claude','Gemini','Seed / 豆包','Qwen','Grok','Kimi','GLM','文心','Llama','Codex','Perplexity','Mistral','JEV','Image 2'];
     const cats = ['全部', ...order.filter(cat => genderswapItems.some(x => x.categoryName === cat))];
     threeviewFilters.innerHTML = cats.map(cat => {
       const count = cat === '全部' ? genderswapItems.length : genderswapItems.filter(x => x.categoryName === cat).length;
