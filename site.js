@@ -44,6 +44,12 @@
   if (statIps && galleryItems.length) statIps.textContent = new Set(galleryItems.map(x => x.ip)).size;
 
   const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  const isBiliSource = url => /^https?:\/\/([^/]+\.)?bilibili\.com\//i.test(String(url || ''));
+  const sourceButtonLabel = (url, verified) => {
+    if (!url) return '';
+    if (verified === false) return '查看原出处（未核实）';
+    return isBiliSource(url) ? '查看B站原动态' : '查看原出处';
+  };
   const categoryCount = category => category === '全部' ? characters.length : characters.filter(c => c.category === category).length;
 
   function renderFilters() {
@@ -118,7 +124,7 @@
   }
 
   function creatorShot(image, className, caption) {
-    return `<button class="${className}" data-creator-src="${esc(image.src)}" data-creator-caption="${esc(caption)}" data-creator-source="${esc(image.source || '')}" data-creator-download="${esc(image.download || image.src)}" aria-label="查看大图：${esc(caption)}">
+    return `<button class="${className}" data-creator-src="${esc(image.src)}" data-creator-caption="${esc(caption)}" data-creator-source="${esc(image.source || '')}" data-creator-verified="${image.sourceVerified === false ? 'false' : 'true'}" data-creator-download="${esc(image.download || image.src)}" aria-label="查看大图：${esc(caption)}">
       <img src="${esc(image.src)}" alt="${esc(caption)}" loading="lazy"><span>${esc(caption)}</span>
     </button>`;
   }
@@ -144,8 +150,8 @@
         : `<span class="license-pill unknown">未标注 / 以原帖为准</span>`;
       const caption = `${item.title} · ${item.credit} · ${item.license}`;
       return `<article class="threeview-card">
-        <button class="threeview-image" data-creator-src="${esc(item.image)}" data-creator-caption="${esc(caption)}" data-creator-source="${esc(item.source)}" data-creator-download="${esc(item.download || item.image)}" aria-label="查看大图：${esc(item.title)}"><img src="${esc(item.image)}" alt="${esc(item.title)}" loading="eager"></button>
-        <div class="threeview-body"><h3 class="threeview-title">${esc(item.title)}</h3><p class="threeview-credit">${esc(item.credit)}</p><div class="threeview-meta">${license}<a class="threeview-source" href="${esc(item.source)}" target="_blank" rel="noopener">B 站原帖 ↗</a></div></div>
+        <button class="threeview-image" data-creator-src="${esc(item.image)}" data-creator-caption="${esc(caption)}" data-creator-source="${esc(item.source)}" data-creator-verified="${item.sourceVerified === false ? 'false' : 'true'}" data-creator-download="${esc(item.download || item.image)}" aria-label="查看大图：${esc(item.title)}"><img src="${esc(item.image)}" alt="${esc(item.title)}" loading="eager"></button>
+        <div class="threeview-body"><h3 class="threeview-title">${esc(item.title)}</h3><p class="threeview-credit">${esc(item.credit)}</p><div class="threeview-meta">${license}<a class="threeview-source" href="${esc(item.source)}" target="_blank" rel="noopener">${esc(sourceButtonLabel(item.source, item.sourceVerified))} ↗</a></div></div>
       </article>`;
     }).join('');
   }
@@ -164,7 +170,7 @@
     if (!memeGrid || !memeCount) return;
     const list = state.memeCategory === '全部' ? aigengtuItems : aigengtuItems.filter(x => x.category === state.memeCategory);
     memeCount.textContent = `显示 ${list.length} / ${aigengtuItems.length} 张`;
-    memeGrid.innerHTML = list.map(item => `<button class="meme-card" data-creator-src="${esc(item.image)}" data-creator-caption="${esc(item.title)}" data-creator-source="${esc(item.source)}" data-creator-download="${esc(item.download || item.image)}" aria-label="查看大图：${esc(item.title)}">
+    memeGrid.innerHTML = list.map(item => `<button class="meme-card" data-creator-src="${esc(item.image)}" data-creator-caption="${esc(item.title)}" data-creator-source="${esc(item.source)}" data-creator-verified="${item.sourceVerified === false ? 'false' : 'true'}" data-creator-download="${esc(item.download || item.image)}" aria-label="查看大图：${esc(item.title)}">
       <img src="${esc(item.image)}" alt="${esc(item.title)}" loading="eager"><span class="meme-card-info"><b>${esc(item.category)} · #${esc(item.stem)}</b><span>${esc(item.title.replace(/^#\d+\s*/, ''))}</span></span>
     </button>`).join('');
   }
@@ -177,7 +183,7 @@
         <button class="supp-image" data-creator-src="${esc(item.image)}" data-creator-caption="${esc(item.display || item.title)}" data-creator-source="${esc(item.source)}" data-creator-download="${esc(item.download || item.image)}" aria-label="查看大图：${esc(item.display || item.title)}">
           <img src="${esc(item.image)}" alt="${esc(item.display || item.title)}" loading="eager"><span class="supp-kind">${esc(item.kind || 'OPUS 补遗')}</span>
         </button>
-        <div class="supp-body"><h3 class="supp-title">${esc(item.display || item.title)}</h3><p class="supp-desc">${esc(item.description || '')}</p><a class="supp-link" href="${esc(item.source)}" target="_blank" rel="noopener">B 站原动态 ↗</a></div>
+        <div class="supp-body"><h3 class="supp-title">${esc(item.display || item.title)}</h3><p class="supp-desc">${esc(item.description || '')}</p><a class="supp-link" href="${esc(item.source)}" target="_blank" rel="noopener">${esc(sourceButtonLabel(item.source, item.sourceVerified))} ↗</a></div>
       </article>`;
     }).join('');
   }
@@ -202,11 +208,11 @@
           <span class="creator-copy"><span class="creator-name">@${esc(c.name)}</span><span class="creator-role">${esc(c.role)}</span></span>
           <a class="creator-arrow" href="${esc(c.space)}" target="_blank" rel="noopener" aria-label="打开 ${esc(c.name)} 的 B 站空间">↗</a>
         </div>
-        <button class="creator-main ${c.portrait ? 'portrait' : ''}" data-creator-src="${esc(main.src)}" data-creator-caption="${esc(main.label)}" data-creator-source="${esc(main.source || c.space)}" data-creator-download="${esc(main.download || main.src)}" aria-label="查看大图：${esc(main.label)}">
+        <button class="creator-main ${c.portrait ? 'portrait' : ''}" data-creator-src="${esc(main.src)}" data-creator-caption="${esc(main.label)}" data-creator-source="${esc(main.source || c.space)}" data-creator-verified="${main.sourceVerified === false ? 'false' : 'true'}" data-creator-download="${esc(main.download || main.src)}" aria-label="查看大图：${esc(main.label)}">
           <img src="${esc(main.src)}" alt="${esc(main.label)}" loading="lazy"><span class="creator-main-label">${esc(main.label)}</span>
         </button>
         <div class="creator-shots">${rest.map(image => creatorShot(image, 'creator-shot', image.label)).join('')}</div>
-        <div class="creator-body"><span class="creator-persona">${esc(c.persona || '代表角色')}</span><p class="creator-note">${esc(c.note || '')}</p><div class="creator-mini-links"><a href="${esc(main.source || c.space)}" target="_blank" rel="noopener">图片来源 ↗</a><a href="${esc(c.space)}" target="_blank" rel="noopener">B 站空间 ↗</a></div></div>
+        <div class="creator-body"><span class="creator-persona">${esc(c.persona || '代表角色')}</span><p class="creator-note">${esc(c.note || '')}</p><div class="creator-mini-links"><a href="${esc(main.source || c.space)}" target="_blank" rel="noopener">${esc(sourceButtonLabel(main.source || c.space, main.sourceVerified !== false))} ↗</a><a href="${esc(c.space)}" target="_blank" rel="noopener">B 站空间 ↗</a></div></div>
       </article>`;
     }).join('');
   }
@@ -253,7 +259,8 @@
     const hideArrows = c.works.length < 2;
     prev.style.display = hideArrows ? 'none' : 'grid';
     next.style.display = hideArrows ? 'none' : 'grid';
-    const sourceLabel = w.source ? 'B 站原动态' : '站内作品档案';
+    const sourceVerified = w.sourceVerified !== undefined ? w.sourceVerified : (w.source ? true : c.sourceVerified);
+    const sourceBtnLabel = sourceButtonLabel(source, sourceVerified);
     modalInfo.style.setProperty('--accent', c.accent);
     modalInfo.innerHTML = `
       <div class="modal-topline"><span class="modal-category">${esc(c.category)} · ${esc(c.brand)}</span><button class="modal-close" id="modalClose" aria-label="关闭">×</button></div>
@@ -265,9 +272,9 @@
       ${profileMarkup(c)}
       <div class="modal-spec"><div class="spec-label">视觉设定 / DESIGN</div><p class="spec-text">${esc(c.design)}</p></div>
       <div class="spec-row"><div><div class="spec-label">性格印象 / VIBE</div><p class="spec-text">${esc(c.vibe)}</p></div><div><div class="spec-label">识别锚点 / TAGS</div><div class="modal-tags">${(c.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div><div class="modal-palette">${(c.palette || []).map(color => `<i style="background:${esc(color)}" title="${esc(color)}"></i>`).join('')}</div></div></div>
-      <div class="modal-source">作品 ${state.workIndex + 1} / ${c.works.length}：${esc(w.title)}<br>${w.credit ? `署名：${esc(w.credit)}<br>` : ''}${w.license ? `<a class="license-pill cc" href="${esc(w.licenseUrl || '#')}" target="_blank" rel="license noopener noreferrer">${esc(w.license)}</a><br>` : ''}${source ? `<a href="${esc(source)}" target="_blank" rel="noopener">${sourceLabel} ↗</a>` : '暂无公开原动态，保留站内档案入口。'}</div>
+      <div class="modal-source">作品 ${state.workIndex + 1} / ${c.works.length}：${esc(w.title)}<br>${w.credit ? `署名：${esc(w.credit)}<br>` : ''}${w.license ? `<a class="license-pill cc" href="${esc(w.licenseUrl || '#')}" target="_blank" rel="license noopener noreferrer">${esc(w.license)}</a><br>` : ''}${source ? `<a href="${esc(source)}" target="_blank" rel="noopener">${esc(sourceBtnLabel)} ↗</a>` : '暂无公开出处，保留站内档案入口。'}</div>
       <div class="modal-actions">
-        ${source ? `<a class="btn btn-dark" href="${esc(source)}" target="_blank" rel="noopener">查看${sourceLabel} ↗</a>` : ''}
+        ${source ? `<a class="btn btn-dark" href="${esc(source)}" target="_blank" rel="noopener">${esc(sourceBtnLabel)} ↗</a>` : ''}
         ${download ? `<a class="btn btn-line" href="${esc(download)}" download>下载原始高清图 ↓</a>` : ''}
         <button class="btn btn-line" id="copyCredit">复制署名</button>
       </div>`;
@@ -320,6 +327,8 @@
     const download = button.dataset.creatorDownload || src;
     const caption = button.dataset.creatorCaption || '';
     const source = button.dataset.creatorSource || '';
+    const sourceVerified = button.dataset.creatorVerified !== 'false';
+    const sourceBtnLabel = sourceButtonLabel(source, sourceVerified);
     lightboxImage.src = src;
     lightboxImage.alt = caption;
     lightboxDownload.href = download;
@@ -327,7 +336,7 @@
     lightboxSize.textContent = '';
     lightboxImage.onload = () => { lightboxSize.textContent = `${lightboxImage.naturalWidth} × ${lightboxImage.naturalHeight}`; };
     if (lightboxImage.complete) lightboxSize.textContent = `${lightboxImage.naturalWidth} × ${lightboxImage.naturalHeight}`;
-    lightboxCaption.innerHTML = `${esc(caption)}${source ? `<br><a href="${esc(source)}" target="_blank" rel="noopener">打开原始来源 ↗</a>` : ''}`;
+    lightboxCaption.innerHTML = `${esc(caption)}${source ? `<br><a href="${esc(source)}" target="_blank" rel="noopener">${esc(sourceBtnLabel)} ↗</a>` : ''}`;
     imageLightbox.classList.add('open');
     imageLightbox.setAttribute('aria-hidden','false');
     document.body.style.overflow = 'hidden';

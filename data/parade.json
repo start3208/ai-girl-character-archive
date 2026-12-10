@@ -5,7 +5,7 @@
     "name": "MiniMax娘",
     "category": "国产模型",
     "id": "minimax",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/minimax"
+    "source": "https://www.bilibili.com/opus/1236803362705375305"
   },
   {
     "image": "assets/cards/deepseek202610170005.webp",
@@ -37,7 +37,7 @@
     "name": "Gemini娘",
     "category": "国际模型",
     "id": "gemini",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/gemini"
+    "source": "https://www.bilibili.com/opus/1233069202138464289"
   },
   {
     "image": "assets/cards/doubao202610170001.webp",
@@ -85,7 +85,7 @@
     "name": "文心娘",
     "category": "国产模型",
     "id": "wenxin",
-    "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin"
+    "source": "https://www.bilibili.com/opus/1236803362705375305"
   },
   {
     "image": "assets/cards/llama202610170001.webp",
@@ -93,7 +93,7 @@
     "name": "Llama娘",
     "category": "国际模型",
     "id": "llama",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/llama"
+    "source": "https://www.bilibili.com/opus/1236803362705375305"
   },
   {
     "image": "assets/cards/git202610170001.webp",
@@ -133,7 +133,7 @@
     "name": "Perplexity娘",
     "category": "搜索与创作",
     "id": "perplexity",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/perplexity"
+    "source": "https://www.bilibili.com/opus/1236803362705375305"
   },
   {
     "image": "assets/supplement/suno.webp",
@@ -157,7 +157,7 @@
     "name": "Mistral娘",
     "category": "国际模型",
     "id": "mistral",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/mistral"
+    "source": "https://www.bilibili.com/opus/1236803362705375305"
   },
   {
     "image": "assets/gemma/cards/05.webp",
@@ -205,7 +205,7 @@
     "name": "Stepfun娘",
     "category": "国产模型",
     "id": "stepfun",
-    "source": "https://www.bilibili.com/opus/1250303372583501829?spm_id_from=333.1387.0.0"
+    "source": "https://www.bilibili.com/opus/1250303372583501829"
   },
   {
     "image": "assets/cards/opencode202610170001.webp",
@@ -213,7 +213,7 @@
     "name": "OpenCode娘",
     "category": "开发工具",
     "id": "opencode",
-    "source": "https://www.bilibili.com/opus/1236803362705375305"
+    "source": "https://www.bilibili.com/opus/1233069202138464289"
   },
   {
     "image": "assets/supplement/lobehub.webp",

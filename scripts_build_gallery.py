@@ -52,6 +52,10 @@ def primary_creator(credit, kind, source):
         return 'GenderSwapAI'
     if '甶丶' in credit:
         return '甶丶'
+    if 'HLgangban' in credit:
+        return 'HLgangban'
+    if '待核实' in credit:
+        return '待核实'
     if '上善无形' in credit and 'ZipZipPipe' not in credit:
         return '上善无形'
     if 'ZipZipPipe' in credit:
@@ -113,6 +117,7 @@ def main():
             source = work.get('source') or char.get('source', '')
             creator = primary_creator(credit, '角色主作品', source)
             credit = credit or creator
+            source_verified = work.get('sourceVerified') if 'sourceVerified' in work else char.get('sourceVerified', True)
             add(items, seen, {
                 'id': f"char-{char['id']}-{work.get('slug') or len(items)}",
                 'ip': ip,
@@ -124,6 +129,7 @@ def main():
                 'thumb': work.get('thumb') or work.get('image') or char.get('cover'),
                 'download': work.get('download') or work.get('image') or char.get('cover'),
                 'source': source,
+                'sourceVerified': bool(source_verified),
                 'credit': credit,
                 'creator': creator,
                 'license': work.get('license', ''),
@@ -150,6 +156,7 @@ def main():
             'image': sup.get('image'),
             'download': sup.get('download') or sup.get('image'),
             'source': sup.get('source', ''),
+            'sourceVerified': True,
             'credit': 'ZipZipPipe',
             'creator': 'ZipZipPipe',
             'license': '未标注 / 以原帖为准',
@@ -174,6 +181,7 @@ def main():
                 'image': shot.get('src') or shot.get('image'),
                 'download': shot.get('download') or shot.get('src') or shot.get('image'),
                 'source': shot.get('source', ''),
+                'sourceVerified': bool(shot.get('sourceVerified', True)),
                 'credit': creator.get('name', ''),
                 'creator': creator.get('name', ''),
                 'license': '未标注 / 以原帖为准',
@@ -192,6 +200,7 @@ def main():
             'image': item.get('image'),
             'download': item.get('download') or item.get('image'),
             'source': item.get('source', ''),
+            'sourceVerified': bool(item.get('sourceVerified', False)),
             'credit': '梗鲸 / 原作者',
             'creator': '梗鲸',
             'license': '未标注 / 以原帖为准',
@@ -217,6 +226,7 @@ def main():
             'image': item.get('image'),
             'download': item.get('download') or item.get('image'),
             'source': source,
+            'sourceVerified': bool(item.get('sourceVerified', True)),
             'credit': credit,
             'creator': creator,
             'license': item.get('license', ''),

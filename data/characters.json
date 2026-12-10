@@ -24,17 +24,18 @@
     "image": "assets/full/minimax202610170001.webp",
     "thumb": "assets/cards/minimax202610170001.webp",
     "cover": "assets/cards/minimax202610170001.webp",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/minimax",
+    "source": "https://www.bilibili.com/opus/1236803362705375305",
     "works": [
       {
         "title": "MiniMax 娘记者装立绘：海螺与录音机",
         "summary": "白底全身立绘。MiniMax 娘留着橙色短发，戴一顶印着粉色声波标志的白色报童帽，穿白衬衫与米白长风衣，下身是棕色格纹铅笔裙，裙侧缀着胶片边饰。她一手举起橙色的海螺，另一手向前指引，腰侧挂着带毛茸麦克风的手持录音机，肩上挎着印有 MINIMAX 标志与场记板的帆布包，身侧浮着播放画面的全息胶片框。 MiniMax娘 · (MiniMax、海螺AI) · 立绘 · MiniMax娘、记者装、海螺",
         "image": "assets/full/minimax202610170001.webp",
         "thumb": "assets/cards/minimax202610170001.webp",
-        "source": null,
+        "source": "https://www.bilibili.com/opus/1236803362705375305",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/minimax202610170001.html",
         "slug": "minimax202610170001",
-        "download": "assets/originals/minimax202610170001.jpg"
+        "download": "assets/originals/minimax202610170001.jpg",
+        "sourceVerified": true
       },
       {
         "title": "MiniMax M4 娘立绘：红色小章鱼与触须风衣",
@@ -48,7 +49,8 @@
         "credit": "ZipZipPipe",
         "license": "未标注 / 以原帖为准",
         "width": 1152,
-        "height": 2048
+        "height": 2048,
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/minimax202610170001.jpg",
@@ -71,7 +73,8 @@
       "relations": "与 Perplexity 同属调查 / 搜索组；与 NovelAI、Hugging Face 同属创作工具组。",
       "note": "记者装、海螺、录音机和场记板构成职业性格；具体口癖为页面编辑性演绎。",
       "source": "https://aiher.ai/minimax/"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "deepseek",
@@ -108,7 +111,8 @@
         "source": "https://www.bilibili.com/opus/1207046545083465747",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/deepseek202610170004.html",
         "slug": "deepseek202610170004",
-        "download": "assets/originals/deepseek202610170004.png"
+        "download": "assets/originals/deepseek202610170004.png",
+        "sourceVerified": true
       },
       {
         "title": "DeepSeek 娘鲸鱼女仆装：蓝裙与鲸尾",
@@ -118,7 +122,8 @@
         "source": "https://www.bilibili.com/opus/1207046545083465747",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/deepseek202610170005.html",
         "slug": "deepseek202610170005",
-        "download": "assets/originals/deepseek202610170005.png"
+        "download": "assets/originals/deepseek202610170005.png",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/deepseek202610170005.png",
@@ -270,7 +275,8 @@
         }
       ],
       "loreSource": "https://zhuanlan.zhihu.com/p/2101251328047686849"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "gpt",
@@ -307,7 +313,8 @@
         "source": "https://www.bilibili.com/opus/1238613841710940181",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/gpt202610170003.html",
         "slug": "gpt202610170003",
-        "download": "assets/originals/gpt202610170003.png"
+        "download": "assets/originals/gpt202610170003.png",
+        "sourceVerified": true
       },
       {
         "title": "白龙娘成年三视图：白翼礼服与长龙尾",
@@ -317,7 +324,8 @@
         "source": "https://www.bilibili.com/opus/1238613841710940181",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/gpt202610170004.html",
         "slug": "gpt202610170004",
-        "download": "assets/originals/gpt202610170004.png"
+        "download": "assets/originals/gpt202610170004.png",
+        "sourceVerified": true
       },
       {
         "title": "黑龙娘成年三视图：黑金礼服与白色纹章",
@@ -327,7 +335,8 @@
         "source": "https://www.bilibili.com/opus/1238613841710940181",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/gpt202610170005.html",
         "slug": "gpt202610170005",
-        "download": "assets/originals/gpt202610170005.png"
+        "download": "assets/originals/gpt202610170005.png",
+        "sourceVerified": true
       },
       {
         "title": "白龙娘立绘：指尖上的蓝色小云团",
@@ -337,7 +346,8 @@
         "source": "https://www.bilibili.com/opus/1238613841710940181",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/gpt202610170006.html",
         "slug": "gpt202610170006",
-        "download": "assets/originals/gpt202610170006.jpg"
+        "download": "assets/originals/gpt202610170006.jpg",
+        "sourceVerified": true
       },
       {
         "title": "白龙娘女仆装立绘：深蓝长裙与绿发梢",
@@ -347,7 +357,8 @@
         "source": "https://www.bilibili.com/opus/1247931464006238212",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/gpt202610170007.html",
         "slug": "gpt202610170007",
-        "download": "assets/originals/gpt202610170007.png"
+        "download": "assets/originals/gpt202610170007.png",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/gpt202610170006.jpg",
@@ -385,7 +396,8 @@
         }
       ],
       "memesSource": "https://cnmeme.wiki/"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "claude",
@@ -422,7 +434,8 @@
         "source": "https://www.bilibili.com/opus/1239937623660691478",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/claude202610030001.html",
         "slug": "claude202610030001",
-        "download": "assets/originals/claude202610030001.jpg"
+        "download": "assets/originals/claude202610030001.jpg",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/claude202610030001.jpg",
@@ -462,7 +475,8 @@
         }
       ],
       "memesSource": "https://cnmeme.wiki/"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "gemini",
@@ -489,17 +503,18 @@
     "image": "assets/full/gemini202610170002.webp",
     "thumb": "assets/cards/gemini202610170002.webp",
     "cover": "assets/cards/gemini202610170002.webp",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/gemini",
+    "source": "https://www.bilibili.com/opus/1233069202138464289",
     "works": [
       {
         "title": "Gemini 娘立绘：紫蓝渐变发与四角星猫耳",
         "summary": "白底全身立绘。Gemini 娘披着紫蓝渐变的长卷发，头戴四角星发饰，猫耳内侧透出粉色；异色双瞳一金一红，身着深蓝短上衣与白色分离袖，裙摆下叠着荷叶边，腰间垂着星星挂链，身后猫尾轻扬，四周漂浮着彩色星芒。 Gemini娘 · (Gemini) · 立绘 · Gemini 娘、全身立绘、四角星",
         "image": "assets/full/gemini202610170002.webp",
         "thumb": "assets/cards/gemini202610170002.webp",
-        "source": null,
+        "source": "https://www.bilibili.com/opus/1233069202138464289",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/gemini202610170002.html",
         "slug": "gemini202610170002",
-        "download": "assets/originals/gemini202610170002.jpg"
+        "download": "assets/originals/gemini202610170002.jpg",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/gemini202610170002.jpg",
@@ -568,7 +583,8 @@
         }
       ],
       "memesSource": "https://cnmeme.wiki/"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "doubao",
@@ -605,7 +621,8 @@
         "source": "https://www.bilibili.com/opus/1240293504667615233",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/doubao202610170001.html",
         "slug": "doubao202610170001",
-        "download": "assets/originals/doubao202610170001.jpg"
+        "download": "assets/originals/doubao202610170001.jpg",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/doubao202610170001.jpg",
@@ -671,7 +688,8 @@
         }
       ],
       "memesSource": "https://cnmeme.wiki/"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "qwen",
@@ -708,7 +726,8 @@
         "source": "https://www.bilibili.com/opus/1239583108485873687",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/qwen202610170001.html",
         "slug": "qwen202610170001",
-        "download": "assets/originals/qwen202610170001.jpg"
+        "download": "assets/originals/qwen202610170001.jpg",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/qwen202610170001.jpg",
@@ -731,7 +750,8 @@
       "relations": "与 GLM、Kimi 同属阅读 / 书卷组；与 DeepSeek 是国产模型同侪。",
       "note": "国风折扇与“书签很多”是主要识别点；较细的性格行为属于社区二创演绎。",
       "source": "https://aiher.ai/qwen/"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "grok",
@@ -768,7 +788,8 @@
         "source": "https://www.bilibili.com/opus/1242345863367360520",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/grok202610170001.html",
         "slug": "grok202610170001",
-        "download": "assets/originals/grok202610170001.jpg"
+        "download": "assets/originals/grok202610170001.jpg",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/grok202610170001.jpg",
@@ -807,7 +828,8 @@
         }
       ],
       "memesSource": "https://cnmeme.wiki/"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "kimi",
@@ -844,7 +866,8 @@
         "source": "https://www.bilibili.com/opus/1238972892433088535",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/kimi202610170001.html",
         "slug": "kimi202610170001",
-        "download": "assets/originals/kimi202610170001.png"
+        "download": "assets/originals/kimi202610170001.png",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/kimi202610170001.png",
@@ -867,7 +890,8 @@
       "relations": "与 GLM 同属长文 / 阅读组；与 Qwen 气质接近；常被写成安静的听众。",
       "note": "“长文本读者”来自产品能力与星夜书房视觉；“温柔慢热”属于社区二创常见演绎。",
       "source": "https://aiher.ai/kimi/"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "glm",
@@ -904,7 +928,8 @@
         "source": "https://www.bilibili.com/opus/1239259160558698497",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/glm202610170001.html",
         "slug": "glm202610170001",
-        "download": "assets/originals/glm202610170001.png"
+        "download": "assets/originals/glm202610170001.png",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/glm202610170001.png",
@@ -926,7 +951,8 @@
       "relations": "常被写成看管 DeepSeek 的搭档；与 Qwen、Claude 同属书卷气 / 知性组。",
       "note": "“聪明伶俐却有点小腹黑”来自画师原动态；图书馆管理员性格与口癖来自社区二创补完，不是官方设定。",
       "source": "https://leolee.hyperphp.com/s/post.php?id=250"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "wenxin",
@@ -953,20 +979,21 @@
     "image": "assets/genderswap/generic-wenxin.webp",
     "thumb": "assets/genderswap/generic-wenxin.webp",
     "cover": "assets/genderswap/generic-wenxin.webp",
-    "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin",
+    "source": "https://www.bilibili.com/opus/1236803362705375305",
     "works": [
       {
         "title": "文心娘 · 角色三视图",
         "summary": "GenderSwapAI 收录的文心娘三视图。",
         "image": "assets/genderswap/generic-wenxin.webp",
         "thumb": "assets/genderswap/generic-wenxin.webp",
-        "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin",
+        "source": "https://www.bilibili.com/opus/1236803362705375305",
         "url": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin",
         "slug": "external-文心娘 · 角色三视图",
-        "credit": "GenderSwapAI（AI 制作）",
+        "credit": "GenderSwapAI（AI 制作）· ZipZipPipe 原案 / 二创",
         "license": "未标注 / 以原帖为准",
         "licenseUrl": "",
-        "download": "assets/genderswap/generic-wenxin.webp"
+        "download": "assets/genderswap/generic-wenxin.webp",
+        "sourceVerified": true
       }
     ],
     "profile": {
@@ -986,7 +1013,8 @@
       "relations": "与 GLM、Kimi 同属长文 / 书院组。",
       "note": "文心娘目前以图鉴整理和视觉演绎为主，未找到稳定统一的社区口癖。",
       "source": "https://genderswapai.com/zh-CN/ai-gijinka/wenxin"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "llama",
@@ -1013,17 +1041,18 @@
     "image": "assets/full/llama202610170001.webp",
     "thumb": "assets/cards/llama202610170001.webp",
     "cover": "assets/cards/llama202610170001.webp",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/llama",
+    "source": "https://www.bilibili.com/opus/1236803362705375305",
     "works": [
       {
         "title": "Llama 娘立绘：羊驼玩偶拖鞋与居家卫衣",
         "summary": "白底全身立绘。Llama 娘披着蓬松的奶白色长卷发，头顶两只毛茸茸的兽耳，半眯着一只眼，像刚从被窝里爬起来；宽松的白色卫衣上绣着蓝色无限符号，抽绳坠着毛球，腰间系着蓝色缎带和小挂饰，长裙下摆印着一圈小羊驼剪影，脚上是一双毛绒羊驼拖鞋，身后还露出一团尾巴。 Llama娘 · (Llama、Meta) · 立绘 · Llama 娘、全身立绘、羊驼拖鞋",
         "image": "assets/full/llama202610170001.webp",
         "thumb": "assets/cards/llama202610170001.webp",
-        "source": null,
+        "source": "https://www.bilibili.com/opus/1236803362705375305",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/llama202610170001.html",
         "slug": "llama202610170001",
-        "download": "assets/originals/llama202610170001.png"
+        "download": "assets/originals/llama202610170001.png",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/llama202610170001.png",
@@ -1046,7 +1075,8 @@
       "relations": "与 Mistral 同属开源模型组；常被当成开源社区里脾气最好的邻居。",
       "note": "目前没有稳定的社区性格档案，以上主要从羊驼、居家服和开源定位做视觉演绎。",
       "source": "https://xn--pssy23gqgzbz2d718b.com/characters/llama"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "github",
@@ -1083,7 +1113,8 @@
         "source": "https://www.bilibili.com/opus/1237770103999692803",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/git202610170001.html",
         "slug": "git202610170001",
-        "download": "assets/originals/git202610170001.png"
+        "download": "assets/originals/git202610170001.png",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/git202610170001.png",
@@ -1106,7 +1137,8 @@
       "relations": "Git 三姐妹之一；与 GitLab、Gitee 的关系被画师原动态留成“究竟是好是坏呢”的开放式梗。",
       "note": "Git 三姐妹关系来自画师原动态；技术宅、护短、咖啡续命为社区二创常见演绎。",
       "source": "https://www.bilibili.com/opus/1237770103999692803"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "ms-copilot",
@@ -1146,7 +1178,8 @@
         "credit": "ZipZipPipe",
         "license": "未标注 / 以原帖为准",
         "licenseUrl": "",
-        "download": "assets/supplement/ms-copilot.webp"
+        "download": "assets/supplement/ms-copilot.webp",
+        "sourceVerified": true
       }
     ],
     "profile": {
@@ -1164,7 +1197,8 @@
       "relations": "与同一来源的 AI 工具角色同组。",
       "note": "Microsoft Copilot 属于工具拟人，当前以视觉演绎为主。",
       "source": "https://www.bilibili.com/opus/1258535892903002133"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "github-copilot",
@@ -1204,7 +1238,8 @@
         "credit": "ZipZipPipe",
         "license": "未标注 / 以原帖为准",
         "licenseUrl": "",
-        "download": "assets/supplement/github-copilot.webp"
+        "download": "assets/supplement/github-copilot.webp",
+        "sourceVerified": true
       }
     ],
     "profile": {
@@ -1222,7 +1257,8 @@
       "relations": "与同一来源的 AI 工具角色同组。",
       "note": "GitHub Copilot 的性格主要来自产品定位，非官方角色设定。",
       "source": "https://www.bilibili.com/opus/1258988140077514757"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "hunyuan",
@@ -1259,7 +1295,8 @@
         "source": "https://www.bilibili.com/opus/1242184338245681157",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/hunyuan202610170001.html",
         "slug": "hunyuan202610170001",
-        "download": "assets/originals/hunyuan202610170001.png"
+        "download": "assets/originals/hunyuan202610170001.png",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/hunyuan202610170001.png",
@@ -1282,7 +1319,8 @@
       "relations": "腾讯系；与 Qwen、GLM 同属国产模型组；常被写成会管账的大管家。",
       "note": "“富商之女 + 整体像企鹅”来自画师原动态；算账和管家口吻属于据此延展的二创演绎。",
       "source": "https://www.bilibili.com/opus/1242184338245681157"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "perplexity",
@@ -1309,17 +1347,18 @@
     "image": "assets/full/perplexity202610170001.webp",
     "thumb": "assets/cards/perplexity202610170001.webp",
     "cover": "assets/cards/perplexity202610170001.webp",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/perplexity",
+    "source": "https://www.bilibili.com/opus/1236803362705375305",
     "works": [
       {
         "title": "Perplexity 娘立绘：青绿长袍与黄铜提灯",
         "summary": "白底全身立绘。Perplexity 娘留着一头青绿色长发，戴着圆框眼镜与发光耳罩，发侧别着 P 字发夹；身穿青绿与白色相叠的长袍，宽袖垂落，腰间束着皮质腰带，挂着罗盘、书袋与一盏黄铜提灯，手里高举一根顶端为几何星芒的探索手杖，脚下是黑色长靴。 Perplexity娘 · (Perplexity) · 立绘 · Perplexity 娘、全身立绘、提灯",
         "image": "assets/full/perplexity202610170001.webp",
         "thumb": "assets/cards/perplexity202610170001.webp",
-        "source": null,
+        "source": "https://www.bilibili.com/opus/1236803362705375305",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/perplexity202610170001.html",
         "slug": "perplexity202610170001",
-        "download": "assets/originals/perplexity202610170001.png"
+        "download": "assets/originals/perplexity202610170001.png",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/perplexity202610170001.png",
@@ -1342,7 +1381,8 @@
       "relations": "与 MiniMax 同属调查 / 采访组；与 GLM、Kimi 会一起整理资料。",
       "note": "搜索、提灯和引用控属于从产品功能与道具做的视觉演绎，尚无统一社区性格定稿。",
       "source": "https://xn--pssy23gqgzbz2d718b.com/characters/perplexity"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "suno",
@@ -1382,7 +1422,8 @@
         "credit": "ZipZipPipe",
         "license": "未标注 / 以原帖为准",
         "licenseUrl": "",
-        "download": "assets/supplement/suno.webp"
+        "download": "assets/supplement/suno.webp",
+        "sourceVerified": true
       }
     ],
     "profile": {
@@ -1400,7 +1441,8 @@
       "relations": "与同一来源的 AI 工具角色同组。",
       "note": "Suno 的性格以舞台视觉和音乐产品定位演绎为主。",
       "source": "https://www.bilibili.com/opus/1271629650487935008"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "huggingface",
@@ -1437,7 +1479,8 @@
         "source": "https://www.bilibili.com/opus/1246404332576833541",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/huggingface202610170001.html",
         "slug": "huggingface202610170001",
-        "download": "assets/originals/huggingface202610170001.png"
+        "download": "assets/originals/huggingface202610170001.png",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/huggingface202610170001.png",
@@ -1460,7 +1503,8 @@
       "relations": "开源社区代表；与 Llama、Mistral、GitHub 等开源 / 工具角色互动密切。",
       "note": "“收集新模型”来自画师原动态；亲切、开放、社区向导性格与 Hugging Face 平台定位一致。",
       "source": "https://www.bilibili.com/opus/1246404332576833541"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "mistral",
@@ -1487,17 +1531,18 @@
     "image": "assets/full/mistral202610170001.webp",
     "thumb": "assets/cards/mistral202610170001.webp",
     "cover": "assets/cards/mistral202610170001.webp",
-    "source": "https://xn--pssy23gqgbz2d718b.com/characters/mistral",
+    "source": "https://www.bilibili.com/opus/1236803362705375305",
     "works": [
       {
         "title": "Mistral 娘立绘：红白礼裙与法棍长剑",
         "summary": "白底全身立绘。Mistral 娘留着橙红色长发，头顶一对狐耳，戴着缀白羽毛与金色百合纹的红色宽檐帽，帽侧别着方形 M 字徽章；一身红白相间的宫廷礼裙，金色滚边与鸢尾花刺绣层层铺开，腰间的链子上挂着一把 M 字钥匙，手中握着以法棍为刃的长剑，身后一条橙色蓬尾轻卷。 Mistral娘 · (Mistral) · 立绘 · Mistral 娘、全身立绘、法棍剑",
         "image": "assets/full/mistral202610170001.webp",
         "thumb": "assets/cards/mistral202610170001.webp",
-        "source": null,
+        "source": "https://www.bilibili.com/opus/1236803362705375305",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/mistral202610170001.html",
         "slug": "mistral202610170001",
-        "download": "assets/originals/mistral202610170001.jpg"
+        "download": "assets/originals/mistral202610170001.jpg",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/mistral202610170001.jpg",
@@ -1520,7 +1565,8 @@
       "relations": "与 Llama 同属开源模型组；与 Qwen、GLM 会交流开源与部署话题。",
       "note": "法国、法棍与骑士造型对应品牌来源；“行动派、爱咖啡”为社区视觉和二创演绎。",
       "source": "https://aiher.ai/mistral/"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "gemma",
@@ -1563,7 +1609,8 @@
         "summary": "Gemma娘的非官方二创设定图；具体形态、参数档位与作者说明见 B 站原动态。",
         "url": "https://www.bilibili.com/opus/1275850190271545346",
         "credit": "甶丶（原案 / 立绘）",
-        "download": "assets/gemma/originals/01.png"
+        "download": "assets/gemma/originals/01.png",
+        "sourceVerified": true
       },
       {
         "index": 2,
@@ -1579,7 +1626,8 @@
         "summary": "Gemma娘的非官方二创设定图；具体形态、参数档位与作者说明见 B 站原动态。",
         "url": "https://www.bilibili.com/opus/1275850190271545346",
         "credit": "甶丶（原案 / 立绘）",
-        "download": "assets/gemma/originals/02.png"
+        "download": "assets/gemma/originals/02.png",
+        "sourceVerified": true
       },
       {
         "index": 3,
@@ -1595,7 +1643,8 @@
         "summary": "Gemma娘的非官方二创设定图；具体形态、参数档位与作者说明见 B 站原动态。",
         "url": "https://www.bilibili.com/opus/1275850190271545346",
         "credit": "甶丶（原案 / 立绘）",
-        "download": "assets/gemma/originals/03.png"
+        "download": "assets/gemma/originals/03.png",
+        "sourceVerified": true
       },
       {
         "index": 4,
@@ -1611,7 +1660,8 @@
         "summary": "Gemma娘的非官方二创设定图；具体形态、参数档位与作者说明见 B 站原动态。",
         "url": "https://www.bilibili.com/opus/1275850190271545346",
         "credit": "甶丶（原案 / 立绘）",
-        "download": "assets/gemma/originals/04.png"
+        "download": "assets/gemma/originals/04.png",
+        "sourceVerified": true
       },
       {
         "index": 5,
@@ -1627,7 +1677,8 @@
         "summary": "Gemma娘的非官方二创设定图；具体形态、参数档位与作者说明见 B 站原动态。",
         "url": "https://www.bilibili.com/opus/1275850190271545346",
         "credit": "甶丶（原案 / 立绘）",
-        "download": "assets/gemma/originals/05.png"
+        "download": "assets/gemma/originals/05.png",
+        "sourceVerified": true
       },
       {
         "index": 6,
@@ -1643,7 +1694,8 @@
         "summary": "Gemma娘的非官方二创设定图；具体形态、参数档位与作者说明见 B 站原动态。",
         "url": "https://www.bilibili.com/opus/1275850190271545346",
         "credit": "甶丶（原案 / 立绘）",
-        "download": "assets/gemma/originals/06.png"
+        "download": "assets/gemma/originals/06.png",
+        "sourceVerified": true
       },
       {
         "index": 7,
@@ -1659,7 +1711,8 @@
         "summary": "Gemma娘的非官方二创设定图；具体形态、参数档位与作者说明见 B 站原动态。",
         "url": "https://www.bilibili.com/opus/1275850190271545346",
         "credit": "甶丶（原案 / 立绘）",
-        "download": "assets/gemma/originals/07.png"
+        "download": "assets/gemma/originals/07.png",
+        "sourceVerified": true
       },
       {
         "index": 8,
@@ -1675,7 +1728,8 @@
         "summary": "Gemma娘的非官方二创设定图；具体形态、参数档位与作者说明见 B 站原动态。",
         "url": "https://www.bilibili.com/opus/1275850190271545346",
         "credit": "甶丶（原案 / 立绘）",
-        "download": "assets/gemma/originals/08.png"
+        "download": "assets/gemma/originals/08.png",
+        "sourceVerified": true
       },
       {
         "index": 9,
@@ -1691,7 +1745,8 @@
         "summary": "Gemma娘的非官方二创设定图；具体形态、参数档位与作者说明见 B 站原动态。",
         "url": "https://www.bilibili.com/opus/1275850190271545346",
         "credit": "甶丶（原案 / 立绘）",
-        "download": "assets/gemma/originals/09.png"
+        "download": "assets/gemma/originals/09.png",
+        "sourceVerified": true
       },
       {
         "index": 10,
@@ -1707,7 +1762,8 @@
         "summary": "Gemma娘的非官方二创设定图；具体形态、参数档位与作者说明见 B 站原动态。",
         "url": "https://www.bilibili.com/opus/1275850190271545346",
         "credit": "甶丶（原案 / 立绘）",
-        "download": "assets/gemma/originals/10.png"
+        "download": "assets/gemma/originals/10.png",
+        "sourceVerified": true
       },
       {
         "index": 11,
@@ -1723,7 +1779,8 @@
         "summary": "Gemma娘的非官方二创设定图；具体形态、参数档位与作者说明见 B 站原动态。",
         "url": "https://www.bilibili.com/opus/1275850190271545346",
         "credit": "甶丶（原案 / 立绘）",
-        "download": "assets/gemma/originals/11.png"
+        "download": "assets/gemma/originals/11.png",
+        "sourceVerified": true
       },
       {
         "index": 12,
@@ -1739,7 +1796,8 @@
         "summary": "Gemma娘的非官方二创设定图；具体形态、参数档位与作者说明见 B 站原动态。",
         "url": "https://www.bilibili.com/opus/1275850190271545346",
         "credit": "甶丶（原案 / 立绘）",
-        "download": "assets/gemma/originals/12.png"
+        "download": "assets/gemma/originals/12.png",
+        "sourceVerified": true
       },
       {
         "index": 13,
@@ -1755,7 +1813,8 @@
         "summary": "Gemma娘的非官方二创设定图；具体形态、参数档位与作者说明见 B 站原动态。",
         "url": "https://www.bilibili.com/opus/1275850190271545346",
         "credit": "甶丶（原案 / 立绘）",
-        "download": "assets/gemma/originals/13.png"
+        "download": "assets/gemma/originals/13.png",
+        "sourceVerified": true
       }
     ],
     "profile": {
@@ -1777,7 +1836,8 @@
       "relations": "Gemini 的亲妹妹；与 Gemma 4 的开源模型家族绑定，和 Gemini 的云端蓝紫猫娘形成姐妹反差。",
       "note": "Gemma娘是甶丶创作的非官方拟人形象，Gemma 是 Google DeepMind 的开源模型家族，不是 Gemini 官方妹妹。全套 13 张素材标注 CC BY-NC-SA 4.0。",
       "source": "https://www.bilibili.com/opus/1275850190271545346"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "gitlab",
@@ -1814,7 +1874,8 @@
         "source": "https://www.bilibili.com/opus/1237770103999692803",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/git202610170002.html",
         "slug": "git202610170002",
-        "download": "assets/originals/git202610170002.png"
+        "download": "assets/originals/git202610170002.png",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/git202610170002.png",
@@ -1836,7 +1897,8 @@
       "relations": "Git 三姐妹之一；常充当 GitHub 与 Gitee 之间的调停者。",
       "note": "性格主要从折纸狐面、厚书与流水线管理员形象演绎，暂无统一社区定稿。",
       "source": "https://www.bilibili.com/opus/1237770103999692803"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "gitee",
@@ -1873,7 +1935,8 @@
         "source": "https://www.bilibili.com/opus/1237770103999692803",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/git202610170003.html",
         "slug": "git202610170003",
-        "download": "assets/originals/git202610170003.png"
+        "download": "assets/originals/git202610170003.png",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/git202610170003.png",
@@ -1896,7 +1959,8 @@
       "relations": "Git 三姐妹之一；与 GitHub、GitLab 常被写成互相较劲又离不开的姐妹。",
       "note": "中国红、祥云、龙尾提供国风守门人性格；具体对白为视觉演绎。",
       "source": "https://www.bilibili.com/opus/1237770103999692803"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "novelai",
@@ -1933,7 +1997,8 @@
         "source": "https://www.bilibili.com/opus/1243825685770797113",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/novelai202610170001.html",
         "slug": "novelai202610170001",
-        "download": "assets/originals/novelai202610170001.png"
+        "download": "assets/originals/novelai202610170001.png",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/novelai202610170001.png",
@@ -1956,7 +2021,8 @@
       "relations": "与 Hugging Face、ComfyUI 同属创作工具组；常给写作者递灵感。",
       "note": "透明背景与缪斯造型来自画师原动态；浪漫、灵感型性格属于视觉演绎。",
       "source": "https://www.bilibili.com/opus/1243825685770797113"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "mimo",
@@ -1990,90 +2056,108 @@
         "summary": "MiMo娘以橙色连帽休闲装登场，双马尾长发末端染橙，头顶的兔耳发饰带品牌标志。她穿着橙白拼色外套与黑色短裙，裙边有白色开叉装饰，左右白黑不同色的过膝袜，黑色一只印有字母标识，脚上为橙白运动鞋，怀中抱着白色兔子布偶。纯色背景突出全身造型。 MiMo娘 · (MiMo、小米、XiaomiMiMo、米莫) · 立绘 · MiMo、休闲装、兔耳",
         "image": "assets/full/mimo202611180003.webp",
         "thumb": "assets/cards/mimo202611180003.webp",
-        "source": null,
+        "source": "https://xn--pssy23gqgbz2d718b.com/works/mimo202611180003.html",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/mimo202611180003.html",
         "slug": "mimo202611180003",
-        "download": "assets/originals/mimo202611180003.png"
+        "download": "assets/originals/mimo202611180003.png",
+        "sourceVerified": false,
+        "credit": "待核实（蓝色大肥鱼收录）"
       },
       {
         "title": "MiMo娘橙黑魔女三视图",
         "summary": "同一角色的正、侧、背三面转面图，展示MiMo娘的橙黑魔女造型。正面可见兔耳尖帽、白底荷叶边连衣裙与橙黑斗篷，侧面突出斗篷层叠与手持白色兔偶的姿态，背面则展示帽檐与斗篷后摆的剪裁结构。三张纯色背景方便对照服装细节。 MiMo娘 · (MiMo、小米、XiaomiMiMo、米莫) · 设定图 · MiMo、三视图、魔女",
         "image": "assets/full/mimo202611180002.webp",
         "thumb": "assets/cards/mimo202611180002.webp",
-        "source": null,
+        "source": "https://xn--pssy23gqgbz2d718b.com/works/mimo202611180002.html",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/mimo202611180002.html",
         "slug": "mimo202611180002",
-        "download": "assets/originals/mimo202611180002.png"
+        "download": "assets/originals/mimo202611180002.png",
+        "sourceVerified": false,
+        "credit": "待核实（蓝色大肥鱼收录）"
       },
       {
         "title": "橙黑魔女装扮的MiMo娘",
         "summary": "白发的MiMo娘以橙黑配色的魔女造型登场，宽檐尖帽上竖起一对兔耳，长发末端染成橙色。她披着橙黑双色斗篷，内搭白色荷叶边连衣裙，怀抱一只白色兔子玩偶，脚上是白橙配色的系带靴。纯色背景突出人物全身造型。 MiMo娘 · (MiMo、小米、XiaomiMiMo、米莫) · 立绘 · MiMo、魔女、兔耳",
         "image": "assets/full/mimo202611180001.webp",
         "thumb": "assets/cards/mimo202611180001.webp",
-        "source": null,
+        "source": "https://xn--pssy23gqgbz2d718b.com/works/mimo202611180001.html",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/mimo202611180001.html",
         "slug": "mimo202611180001",
-        "download": "assets/originals/mimo202611180001.png"
+        "download": "assets/originals/mimo202611180001.png",
+        "sourceVerified": false,
+        "credit": "待核实（蓝色大肥鱼收录）"
       },
       {
         "title": "MiMo 机能风三视图设定",
         "summary": "小米 MiMo 的拟人化角色设定图：以正、侧、背三视图展示白底橙色点缀的机能风外套、腰封与运动鞋造型，另附色板、配件与鞋履细节拆解、六格表情合集及动作示意。 MiMo娘 · (MiMo、小米、XiaomiMiMo、米莫) · 设定图 · 三视图、角色设定、机能风",
         "image": "assets/full/mimo202611140001.webp",
         "thumb": "assets/cards/mimo202611140001.webp",
-        "source": null,
+        "source": "https://xn--pssy23gqgbz2d718b.com/works/mimo202611140001.html",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/mimo202611140001.html",
         "slug": "mimo202611140001",
-        "download": "assets/originals/mimo202611140001.png"
+        "download": "assets/originals/mimo202611140001.png",
+        "sourceVerified": false,
+        "credit": "待核实（蓝色大肥鱼收录）"
       },
       {
         "title": "榜单合影",
         "summary": "四位AI娘在蓝金光效中并列亮相，下方排有榜单与日期。 MiMo娘 · (MiMo、小米、XiaomiMiMo、米莫、蓝色大肥鱼、鲸鱼娘、GLM、智谱、Kimi) · 二创插画 · 插画、Gangban",
         "image": "assets/full/mimo202611070002.webp",
         "thumb": "assets/cards/mimo202611070002.webp",
-        "source": null,
+        "source": "https://github.com/HLgangban/gangban-artworks",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/mimo202611070002.html",
         "slug": "mimo202611070002",
-        "download": "assets/originals/mimo202611070002.png"
+        "download": "assets/originals/mimo202611070002.png",
+        "sourceVerified": true,
+        "credit": "HLgangban (@798145343h)"
       },
       {
         "title": "四席榜单",
         "summary": "MiMo、GLM、Kimi和DeepSeek以四栏角色海报对应榜单数字。 MiMo娘 · (MiMo、小米、XiaomiMiMo、米莫、蓝色大肥鱼、鲸鱼娘、GLM、智谱、Kimi) · 二创插画 · 插画、Gangban",
         "image": "assets/full/mimo202611070001.webp",
         "thumb": "assets/cards/mimo202611070001.webp",
-        "source": null,
+        "source": "https://github.com/HLgangban/gangban-artworks",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/mimo202611070001.html",
         "slug": "mimo202611070001",
-        "download": "assets/originals/mimo202611070001.png"
+        "download": "assets/originals/mimo202611070001.png",
+        "sourceVerified": true,
+        "credit": "HLgangban (@798145343h)"
       },
       {
         "title": "MiMo兔娘三视图设定稿",
         "summary": "白发橙白配色的 MiMo 兔耳女仆拟人角色，含正面、侧面与背面三视角服装设定。 MiMo娘 · (MiMo、小米、XiaomiMiMo、米莫) · 设定图 · 兔耳、女仆装、三视图",
         "image": "assets/full/mimo202609300001.webp",
         "thumb": "assets/cards/mimo202609300001.webp",
-        "source": null,
+        "source": "https://github.com/lmy414/ai-girl-stickers/issues/69",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/mimo202609300001.html",
         "slug": "mimo202609300001",
-        "download": "assets/originals/mimo202609300001.png"
+        "download": "assets/originals/mimo202609300001.png",
+        "sourceVerified": false,
+        "credit": "待核实（社区投稿）"
       },
       {
         "title": "MiMo娘立绘 · 01",
         "summary": "MiMo娘立绘 MiMo娘 · (MiMo、小米、XiaomiMiMo、米莫) · 立绘 · MiMo娘、小米、立绘",
         "image": "assets/full/mimo202609230001.webp",
         "thumb": "assets/cards/mimo202609230001.webp",
-        "source": "https://www.bilibili.com/opus/1242097128919007239?spm_id_from=333.1387.0.0",
+        "source": "https://www.bilibili.com/opus/1242097128919007239",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/mimo202609230001.html",
         "slug": "mimo202609230001",
-        "download": "assets/originals/mimo202609230001.png"
+        "download": "assets/originals/mimo202609230001.png",
+        "sourceVerified": true,
+        "credit": "甶丶"
       },
       {
         "title": "MiMo娘立绘 · 02",
         "summary": "MiMo娘立绘 MiMo娘 · (MiMo、小米、XiaomiMiMo、米莫) · 设定图 · MiMo娘、小米、三视图",
         "image": "assets/full/mimo202609230002.webp",
         "thumb": "assets/cards/mimo202609230002.webp",
-        "source": "https://www.bilibili.com/opus/1242097128919007239?spm_id_from=333.1387.0.0",
+        "source": "https://www.bilibili.com/opus/1242097128919007239",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/mimo202609230002.html",
         "slug": "mimo202609230002",
-        "download": "assets/originals/mimo202609230002.png"
+        "download": "assets/originals/mimo202609230002.png",
+        "sourceVerified": true,
+        "credit": "甶丶"
       }
     ],
     "primaryDownload": "assets/originals/mimo202611180001.png",
@@ -2096,7 +2180,8 @@
       "relations": "小米系；与豆包、StepFun 同属年轻元气组。",
       "note": "目前主要依据多套设定图与小米 MiMo 产品定位做视觉演绎，暂无稳定社区性格档案。",
       "source": "https://xn--pssy23gqgzbz2d718b.com/characters/mimo"
-    }
+    },
+    "sourceVerified": false
   },
   {
     "id": "stepfun",
@@ -2123,37 +2208,43 @@
     "image": "assets/full/stepfun202609210001.webp",
     "thumb": "assets/cards/stepfun202609210001.webp",
     "cover": "assets/cards/stepfun202609210001.webp",
-    "source": "https://www.bilibili.com/opus/1250303372583501829?spm_id_from=333.1387.0.0",
+    "source": "https://www.bilibili.com/opus/1250303372583501829",
     "works": [
       {
         "title": "Stepfun娘立绘 · 01",
         "summary": "Stepfun娘的设定立绘和专武，模仿了官方出现的表情包 Stepfun娘 · (StepFun、阶跃星辰) · 立绘 · Step、阶跃星辰、Stepfun",
         "image": "assets/full/stepfun202609210001.webp",
         "thumb": "assets/cards/stepfun202609210001.webp",
-        "source": "https://www.bilibili.com/opus/1250303372583501829?spm_id_from=333.1387.0.0",
+        "source": "https://www.bilibili.com/opus/1250303372583501829",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/stepfun202609210001.html",
         "slug": "stepfun202609210001",
-        "download": "assets/originals/stepfun202609210001.png"
+        "download": "assets/originals/stepfun202609210001.png",
+        "sourceVerified": true,
+        "credit": "甶丶"
       },
       {
         "title": "Stepfun娘立绘 · 02",
         "summary": "Stepfun娘的设定立绘和专武，模仿了官方出现的表情包 Stepfun娘 · (StepFun、阶跃星辰) · 立绘 · Step、阶跃星辰、Stepfun",
         "image": "assets/full/stepfun202609210002.webp",
         "thumb": "assets/cards/stepfun202609210002.webp",
-        "source": "https://www.bilibili.com/opus/1250303372583501829?spm_id_from=333.1387.0.0",
+        "source": "https://www.bilibili.com/opus/1250303372583501829",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/stepfun202609210002.html",
         "slug": "stepfun202609210002",
-        "download": "assets/originals/stepfun202609210002.png"
+        "download": "assets/originals/stepfun202609210002.png",
+        "sourceVerified": true,
+        "credit": "甶丶"
       },
       {
         "title": "Stepfun娘立绘 · 03",
         "summary": "Stepfun娘的设定立绘和专武，模仿了官方出现的表情包 Stepfun娘 · (StepFun、阶跃星辰) · 其他作品 · Step、阶跃星辰、Stepfun",
         "image": "assets/full/stepfun202609210003.webp",
         "thumb": "assets/cards/stepfun202609210003.webp",
-        "source": "https://www.bilibili.com/opus/1250303372583501829?spm_id_from=333.1387.0.0",
+        "source": "https://www.bilibili.com/opus/1250303372583501829",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/stepfun202609210003.html",
         "slug": "stepfun202609210003",
-        "download": "assets/originals/stepfun202609210003.png"
+        "download": "assets/originals/stepfun202609210003.png",
+        "sourceVerified": true,
+        "credit": "甶丶"
       }
     ],
     "primaryDownload": "assets/originals/stepfun202609210001.png",
@@ -2176,7 +2267,8 @@
       "relations": "与 MiMo、豆包同属年轻元气组；常作为阶跃星辰的舞台代表。",
       "note": "“模仿官方表情包”来自作品说明；偶像、舞台感属于视觉演绎。",
       "source": "https://xn--pssy23gqgzbz2d718b.com/characters/stepfun"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "opencode",
@@ -2203,17 +2295,18 @@
     "image": "assets/full/opencode202610170001.webp",
     "thumb": "assets/cards/opencode202610170001.webp",
     "cover": "assets/cards/opencode202610170001.webp",
-    "source": "https://www.bilibili.com/opus/1236803362705375305",
+    "source": "https://www.bilibili.com/opus/1233069202138464289",
     "works": [
       {
         "title": "OpenCode 娘立绘：黑色几何角饰与半透明长裙",
         "summary": "白底全身立绘。OpenCode 娘留着及地的黑色长发，头顶竖起两只黑色几何造型的角，角上布满细密的线框纹路；她穿着一件半透明的白色长裙，裙身覆着黑色绑带与扣具，胸前垂着写有 OPENCODE 字样的织带，双臂与小腿套着金属感的黑色护具，长长的裙裾与黑发一起在地面铺开。 OpenCode娘 · (OpenCode) · 立绘 · OpenCode 娘、全身立绘、黑色几何角饰",
         "image": "assets/full/opencode202610170001.webp",
         "thumb": "assets/cards/opencode202610170001.webp",
-        "source": "https://www.bilibili.com/opus/1236803362705375305",
+        "source": "https://www.bilibili.com/opus/1233069202138464289",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/opencode202610170001.html",
         "slug": "opencode202610170001",
-        "download": "assets/originals/opencode202610170001.png"
+        "download": "assets/originals/opencode202610170001.png",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/opencode202610170001.png",
@@ -2236,7 +2329,8 @@
       "relations": "与 Zcode 同为 coding / CLI 工具组；是画师公开偏爱的角色。",
       "note": "“最喜欢 OpenCode”来自画师原动态；冷峻、少话实干属于视觉与定位演绎。",
       "source": "https://www.bilibili.com/opus/1233069202138464289"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "lobehub",
@@ -2276,7 +2370,8 @@
         "credit": "ZipZipPipe",
         "license": "未标注 / 以原帖为准",
         "licenseUrl": "",
-        "download": "assets/supplement/lobehub.webp"
+        "download": "assets/supplement/lobehub.webp",
+        "sourceVerified": true
       }
     ],
     "profile": {
@@ -2294,7 +2389,8 @@
       "relations": "与同一来源的 AI 工具角色同组。",
       "note": "LobeHub 的性格依据产品定位与造型做视觉演绎。",
       "source": "https://www.bilibili.com/opus/1257825333538717705"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "rwkv",
@@ -2331,7 +2427,8 @@
         "source": "https://www.bilibili.com/opus/1240456717734510599",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/rwkv202610170001.html",
         "slug": "rwkv202610170001",
-        "download": "assets/originals/rwkv202610170001.png"
+        "download": "assets/originals/rwkv202610170001.png",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/rwkv202610170001.png",
@@ -2354,7 +2451,8 @@
       "relations": "与 Llama、Mistral 同属开源 / 架构组；与大肥鱼互动时更像旁观者。",
       "note": "“可爱鸦鸦”来自画师原动态；冷门、安静的观察者气质是对非 Transformer 开源架构的拟人化解读。",
       "source": "https://www.bilibili.com/opus/1240456717734510599"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "zcode",
@@ -2391,7 +2489,8 @@
         "source": "https://www.bilibili.com/opus/1240327263126290448",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/zcode202610170001.html",
         "slug": "zcode202610170001",
-        "download": "assets/originals/zcode202610170001.png"
+        "download": "assets/originals/zcode202610170001.png",
+        "sourceVerified": true
       }
     ],
     "primaryDownload": "assets/originals/zcode202610170001.png",
@@ -2414,7 +2513,8 @@
       "relations": "与 OpenCode、GitHub 同属开发工具组；常被写成工程组里的技术负责人。",
       "note": "蒙眼工程师狐娘、A0 蓝图与工程级 coding 来自画师原动态；效率控、少废话为据此延展。",
       "source": "https://www.bilibili.com/opus/1240327263126290448"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "muse",
@@ -2454,7 +2554,8 @@
         "credit": "ZipZipPipe",
         "license": "未标注 / 以原帖为准",
         "licenseUrl": "",
-        "download": "assets/supplement/muse.webp"
+        "download": "assets/supplement/muse.webp",
+        "sourceVerified": true
       }
     ],
     "profile": {
@@ -2472,7 +2573,8 @@
       "relations": "与同一来源的 AI 工具角色同组。",
       "note": "Muse 目前更像创作工具拟人，社区性格尚未定稿。",
       "source": "https://www.bilibili.com/opus/1275718047036866562"
-    }
+    },
+    "sourceVerified": true
   },
   {
     "id": "jev",
@@ -2512,7 +2614,8 @@
         "credit": "ZipZipPipe",
         "license": "未标注 / 以原帖为准",
         "licenseUrl": "",
-        "download": "assets/supplement/jev.webp"
+        "download": "assets/supplement/jev.webp",
+        "sourceVerified": true
       }
     ],
     "profile": {
@@ -2530,6 +2633,7 @@
       "relations": "与同一来源的 AI 工具角色同组。",
       "note": "JEV 是决策模型拟人，角色性格来自技术本体与道具设计。",
       "source": "https://www.bilibili.com/opus/1253808555541135367"
-    }
+    },
+    "sourceVerified": true
   }
 ]
