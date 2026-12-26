@@ -94,7 +94,8 @@ def main():
     genderswap = load('genderswap_gallery.json')
     creators = load('creators.json')
 
-    items, seen = [], set()
+    # Legacy IDs use the list length. Append named variants after assigning those IDs.
+    items, variants, seen = [], [], set()
 
     def creator_ip(label):
         label = clean(label)
@@ -114,19 +115,22 @@ def main():
         ip = CHAR_IP.get(char['id'], char.get('en') or char.get('name'))
         for work in char.get('works', []):
             credit = clean(work.get('credit'))
-            source = work.get('source') or char.get('source', '')
-            creator = primary_creator(credit, '角色主作品', source)
+            # An explicit empty source means this work has no public post.
+            source = work.get('source', char.get('source', ''))
+            creator = work.get('creator') or primary_creator(credit, '角色主作品', source)
+            design = work.get('variant') or char
             credit = credit or creator
             source_verified = work.get('sourceVerified') if 'sourceVerified' in work else char.get('sourceVerified', True)
-            add(items, seen, {
+            add(variants if work.get('variant') and work.get('slug') else items, seen, {
                 'id': f"char-{char['id']}-{work.get('slug') or len(items)}",
                 'ip': ip,
                 'kind': '角色主作品',
                 'name': char.get('name', ''),
                 'title': work.get('title', ''),
-                'desc': char.get('one', ''),
+                'desc': design.get('one', ''),
                 'image': work.get('image') or char.get('cover'),
                 'thumb': work.get('thumb') or work.get('image') or char.get('cover'),
+                **({'views': work['views']} if work.get('views') else {}),
                 'download': work.get('download') or work.get('image') or char.get('cover'),
                 'source': source,
                 'sourceVerified': bool(source_verified),
@@ -137,8 +141,8 @@ def main():
                 'height': work.get('height', 0),
                 'search': ' '.join([
                     char.get('name', ''), char.get('en', ''), char.get('brand', ''),
-                    char.get('subtitle', ''), char.get('one', ''),
-                    ' '.join(char.get('tags', []) or []),
+                    design.get('subtitle', ''), design.get('one', ''),
+                    ' '.join(design.get('tags', []) or []),
                     work.get('title', ''), work.get('summary', ''),
                     credit, creator, source,
                 ]),
@@ -239,6 +243,7 @@ def main():
             ]),
         })
 
+    items.extend(variants)
     rank = {ip: i for i, ip in enumerate(IP_ORDER)}
     items.sort(key=lambda x: (rank.get(x['ip'], 999), IP_ORDER and x['ip'], x['kind'], x['title']))
 

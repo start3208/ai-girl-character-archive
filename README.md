@@ -11,7 +11,8 @@
 
 - 32 位 AI 拟人角色与人物设定。
 - 跨来源 AI娘长廊：ZipZipPipe、甶丶、GenderSwapAI、aigengtu 与共创作者。
-- 首页 60 张角色主作品图，图鉴大全共 144 张。
+- 首页 61 张角色主作品图，图鉴大全共 145 张。
+- [MiniMax 娘个人自设](index.html#char-minimax/minimax-self)由 start3208 创作，收录正面、侧面、背面和特写，可下载完整定稿 PNG。
 - 图鉴大全合并 6 张 OPUS 补遗、15 张共创作品、40 张「梗鲸」图库与 23 张三视图，支持按 IP / 创作者 / 来源检索。
 - 梗Wiki 相关梗与 DeepSeek 人设演变。
 

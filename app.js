@@ -51,6 +51,34 @@ window.AI_CHARACTERS = [
         "width": 1152,
         "height": 2048,
         "sourceVerified": true
+      },
+      {
+        "title": "MiniMax 娘自设 · 三视图与特写",
+        "summary": "她戴着金丝圆眼镜，刘海上别着一枚声波发夹。黑色蝴蝶结的长尾垂在耳侧，酒红色缎带上的白色声波纹与发夹相呼应。黑白蕾丝裙的泡泡袖上还缀着一只粉色小章鱼。",
+        "variant": {
+          "subtitle": "个人自设 · 角色定稿",
+          "one": "粉色长卷发垂到腰间，酒红色的章鱼触手从背后卷起。",
+          "tags": ["粉发", "金丝眼镜", "章鱼触手", "声波发夹"],
+          "accent": "#b32d58",
+          "palette": ["#ff88a5", "#a72f52", "#35232b", "#ffe9e6"]
+        },
+        "slug": "minimax-self",
+        "image": "assets/full/minimax-self.webp",
+        "thumb": "assets/cards/minimax-self.webp",
+        "views": {
+          "正面": "assets/full/minimax-self-front.webp",
+          "侧面": "assets/full/minimax-self-side.webp",
+          "背面": "assets/full/minimax-self-back.webp",
+          "特写": "assets/full/minimax-self-detail.webp"
+        },
+        "download": "assets/originals/minimax-self.png",
+        "width": 5040,
+        "height": 2286,
+        "creator": "start3208",
+        "credit": "start3208",
+        "license": "未标注",
+        "source": "",
+        "sourceVerified": false
       }
     ],
     "primaryDownload": "assets/originals/minimax202610170001.jpg",

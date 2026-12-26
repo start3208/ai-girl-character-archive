@@ -61,15 +61,19 @@
 
   function filteredCharacters() {
     const q = state.query.toLowerCase();
-    return characters.filter(c => {
-      const inCategory = state.category === '全部' || c.category === state.category;
+    return characters.flatMap(c => {
+      if (state.category !== '全部' && c.category !== state.category) return [];
       const haystack = [c.name,c.en,c.brand,c.subtitle,c.one,c.design,c.vibe,...(c.tags || [])].join(' ').toLowerCase();
-      return inCategory && (!q || haystack.includes(q));
+      if (!q || haystack.includes(q)) return [c];
+      const work = c.works.find(w => w.variant && [
+        c.name, w.variant.subtitle, w.title, w.variant.one, w.summary, ...w.variant.tags
+      ].join(' ').toLowerCase().includes(q));
+      return work ? [{ ...c, ...work.variant, cover: work.thumb, profile: null, workSlug: work.slug }] : [];
     });
   }
 
   function cardMarkup(c, index) {
-    return `<article class="character-card" data-id="${esc(c.id)}" tabindex="0" role="button" aria-label="打开 ${esc(c.name)} 的人物档案" style="--accent:${esc(c.accent)}">
+    return `<article class="character-card" data-id="${esc(c.id)}" data-work="${esc(c.workSlug)}" tabindex="0" role="button" aria-label="打开 ${esc(c.name)} 的人物档案" style="--accent:${esc(c.accent)}">
       <div class="card-visual">
         <img src="${esc(c.cover)}" alt="${esc(c.name)}人设立绘" loading="lazy">
         <span class="card-index">${String(index + 1).padStart(2,'0')}</span>
@@ -244,16 +248,16 @@
   function renderModalWork() {
     const c = state.selected;
     const w = currentWork();
-    const source = w.source || c.source;
+    const design = w.variant || c;
+    const source = w.source ?? c.source;
     const download = w.download || c.primaryDownload || w.image;
-    modalImage.src = w.image;
-    modalImage.alt = `${c.name}：${w.title}`;
+    showWorkViews(modalImage, document.getElementById('modalViews'), w);
     modalImageDownload.href = download || w.image;
     modalImageDownload.setAttribute('download','');
-    modalImageSize.textContent = '';
-    modalImage.onload = () => { modalImageSize.textContent = `${modalImage.naturalWidth} × ${modalImage.naturalHeight}`; };
-    if (modalImage.complete) modalImageSize.textContent = `${modalImage.naturalWidth} × ${modalImage.naturalHeight}`;
-    modalThumbs.innerHTML = c.works.map((work, i) => `<button class="modal-thumb ${i === state.workIndex ? 'active' : ''}" data-work-index="${i}" aria-label="查看第 ${i + 1} 张"><img src="${esc(work.thumb)}" alt=""></button>`).join('');
+    modalImageSize.textContent = w.views ? `完整原图 ${w.width} × ${w.height}` : '';
+    modalImage.onload = w.views ? null : () => { modalImageSize.textContent = `${modalImage.naturalWidth} × ${modalImage.naturalHeight}`; };
+    if (modalImage.complete && modalImage.onload) modalImage.onload();
+    modalThumbs.innerHTML = c.works.map((work, i) => `<button class="modal-thumb ${i === state.workIndex ? 'active' : ''}" data-work-index="${i}" aria-label="查看第 ${i + 1} 张 · ${esc(work.title)}" title="${esc(work.title)}"><img src="${esc(work.thumb)}" alt="">${work.variant ? `<span>${esc(work.variant.subtitle.split(" · ")[0])}</span>` : ''}</button>`).join('');
     const prev = document.getElementById('prevWork');
     const next = document.getElementById('nextWork');
     const hideArrows = c.works.length < 2;
@@ -261,18 +265,25 @@
     next.style.display = hideArrows ? 'none' : 'grid';
     const sourceVerified = w.sourceVerified !== undefined ? w.sourceVerified : (w.source ? true : c.sourceVerified);
     const sourceBtnLabel = sourceButtonLabel(source, sourceVerified);
-    modalInfo.style.setProperty('--accent', c.accent);
+    const license = w.licenseUrl
+      ? `<a class="license-pill cc" href="${esc(w.licenseUrl)}" target="_blank" rel="license noopener noreferrer">${esc(w.license)}</a>`
+      : `<span class="license-pill unknown">授权：${esc(w.license)}</span>`;
+    modalInfo.style.setProperty('--accent', design.accent);
+    modalInfo.scrollTop = 0;
     modalInfo.innerHTML = `
       <div class="modal-topline"><span class="modal-category">${esc(c.category)} · ${esc(c.brand)}</span><button class="modal-close" id="modalClose" aria-label="关闭">×</button></div>
       <h2 class="modal-name" id="modalName">${esc(c.name)}</h2>
-      <div class="modal-en">${esc(c.en)} / ${esc(c.subtitle)}</div>
+      <div class="modal-en">${esc(c.en)} / ${esc(design.subtitle)}</div>
       <div class="modal-subtitle">${esc(c.brand)}</div>
-      <p class="modal-one">${esc(c.one)}</p>
-      ${c.quote ? `<blockquote class="modal-quote">“${esc(c.quote)}”<br><span style="font-size:10px;opacity:.7">—— 画师原动态</span></blockquote>` : ''}
-      ${profileMarkup(c)}
-      <div class="modal-spec"><div class="spec-label">视觉设定 / DESIGN</div><p class="spec-text">${esc(c.design)}</p></div>
-      <div class="spec-row"><div><div class="spec-label">性格印象 / VIBE</div><p class="spec-text">${esc(c.vibe)}</p></div><div><div class="spec-label">识别锚点 / TAGS</div><div class="modal-tags">${(c.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div><div class="modal-palette">${(c.palette || []).map(color => `<i style="background:${esc(color)}" title="${esc(color)}"></i>`).join('')}</div></div></div>
-      <div class="modal-source">作品 ${state.workIndex + 1} / ${c.works.length}：${esc(w.title)}<br>${w.credit ? `署名：${esc(w.credit)}<br>` : ''}${w.license ? `<a class="license-pill cc" href="${esc(w.licenseUrl || '#')}" target="_blank" rel="license noopener noreferrer">${esc(w.license)}</a><br>` : ''}${source ? `<a href="${esc(source)}" target="_blank" rel="noopener">${esc(sourceBtnLabel)} ↗</a>` : '暂无公开出处，保留站内档案入口。'}</div>
+      <p class="modal-one">${esc(design.one)}</p>
+      ${design.quote ? `<blockquote class="modal-quote">“${esc(design.quote)}”<br><span style="font-size:10px;opacity:.7">—— 画师原动态</span></blockquote>` : ''}
+      ${profileMarkup(design)}
+      <div class="modal-spec"><div class="spec-label">视觉设定 / DESIGN</div><p class="spec-text">${esc(design.design || w.summary)}</p></div>
+      <div class="spec-row">
+        ${design.vibe ? `<div><div class="spec-label">性格印象 / VIBE</div><p class="spec-text">${esc(design.vibe)}</p></div>` : ''}
+        <div><div class="spec-label">识别锚点 / TAGS</div><div class="modal-tags">${(design.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div><div class="modal-palette">${(design.palette || []).map(color => `<i style="background:${esc(color)}" title="${esc(color)}"></i>`).join('')}</div></div>
+      </div>
+      <div class="modal-source">作品 ${state.workIndex + 1} / ${c.works.length}：${esc(w.title)}<br>${w.credit ? `署名：${esc(w.credit)}<br>` : ''}${w.license ? license + '<br>' : ''}${source ? `<a href="${esc(source)}" target="_blank" rel="noopener">${esc(sourceBtnLabel)} ↗</a>` : ''}</div>
       <div class="modal-actions">
         ${source ? `<a class="btn btn-dark" href="${esc(source)}" target="_blank" rel="noopener">${esc(sourceBtnLabel)} ↗</a>` : ''}
         ${download ? `<a class="btn btn-line" href="${esc(download)}" download>下载原始高清图 ↓</a>` : ''}
@@ -286,11 +297,11 @@
     }));
   }
 
-  function openCharacter(id) {
+  function openCharacter(id, workSlug) {
     const c = characters.find(item => item.id === id);
     if (!c) return;
     state.selected = c;
-    state.workIndex = Math.max(0, c.works.findIndex(w => w.image === c.image));
+    state.workIndex = Math.max(0, c.works.findIndex(w => workSlug ? w.slug === workSlug : w.image === c.image));
     modal.classList.add('open');
     modal.setAttribute('aria-hidden','false');
     document.body.style.overflow = 'hidden';
@@ -317,7 +328,7 @@
     if (!c) return;
     const w = currentWork();
     const credit = w.credit || c.profile?.sourceCredit || '见作品署名';
-    const text = `${c.name}｜${c.brand}\n署名：${credit}\n${w.source || c.source}`;
+    const text = [w.variant ? w.title : `${c.name}｜${c.brand}`, `署名：${credit}`, w.source ?? c.source].filter(Boolean).join('\n');
     try { await navigator.clipboard.writeText(text); button.textContent = '已复制 ✓'; setTimeout(() => button.textContent = '复制署名', 1600); }
     catch { button.textContent = '复制失败'; }
   }
@@ -411,13 +422,13 @@
 
   grid.addEventListener('click', event => {
     const card = event.target.closest('.character-card');
-    if (card) openCharacter(card.dataset.id);
+    if (card) openCharacter(card.dataset.id, card.dataset.work);
   });
 
   grid.addEventListener('keydown', event => {
     if (event.key !== 'Enter' && event.key !== ' ') return;
     const card = event.target.closest('.character-card');
-    if (card) { event.preventDefault(); openCharacter(card.dataset.id); }
+    if (card) { event.preventDefault(); openCharacter(card.dataset.id, card.dataset.work); }
   });
 
   document.querySelectorAll('[data-focus]').forEach(el => el.addEventListener('click', event => {
@@ -461,6 +472,6 @@
   renderGrid();
 
   if (location.hash.startsWith('#char-')) {
-    setTimeout(() => openCharacter(location.hash.replace('#char-','')), 100);
+    setTimeout(() => openCharacter(...location.hash.slice(6).split('/')), 100);
   }
 })();

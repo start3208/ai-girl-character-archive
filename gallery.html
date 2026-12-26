@@ -107,6 +107,12 @@ button,input{font:inherit}
 .viewer-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
 .viewer-actions a,.viewer-actions button{padding:10px 14px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:transparent;color:#fff;font-size:10px;font-weight:800;cursor:pointer;transition:.2s}
 .viewer-actions a:hover,.viewer-actions button:hover{background:#fff;color:var(--ink)}
+.viewer-views{display:flex;gap:5px}
+.viewer-views:empty{display:none}
+.viewer-views button{padding:9px 11px;font-size:12px}
+.viewer-views button[aria-pressed=true]{color:var(--ink);background:white}
+.viewer.has-views .viewer-stage{grid-template:minmax(0,1fr)/minmax(0,1fr)}
+.viewer.has-views .viewer-stage img{max-height:100%}
 .back-top{position:fixed;right:22px;bottom:22px;width:42px;height:42px;border:0;border-radius:50%;background:var(--ink);color:#fff;font-size:16px;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.2);opacity:0;pointer-events:none;transition:.2s;z-index:80}
 .back-top.show{opacity:1;pointer-events:auto}
 @media(max-width:1100px){.gallery-grid{columns:3}.hero-grid{grid-template-columns:1fr}.hero-stats{max-width:560px}.toolbox{position:relative;top:0}}
@@ -123,6 +129,7 @@ button,input{font:inherit}
   .viewer.open{grid-template-rows:56px minmax(0,1fr) auto}.viewer-stage{padding:12px 46px}.viewer-stage img{max-height:calc(100vh - 270px)}
   .viewer-arrow{width:36px;height:36px}.viewer-arrow.prev{left:6px}.viewer-arrow.next{right:6px}
   .viewer-bottom{grid-template-columns:1fr;gap:13px;padding:14px 16px 18px}.viewer-actions{justify-content:flex-start}
+  .viewer-views{flex-basis:100%}.viewer-views button{flex:1}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
@@ -192,10 +199,14 @@ button,input{font:inherit}
   </div>
   <div class="viewer-bottom">
     <div><h2 class="viewer-title" id="viewerTitle"></h2><div class="viewer-meta" id="viewerMeta"></div></div>
-    <div class="viewer-actions"><a id="viewerSource" href="#" target="_blank" rel="noopener">查看原出处 ↗</a><a id="viewerDownload" href="#" download>下载高清图 ↓</a><button id="viewerClose2">关闭</button></div>
+    <div class="viewer-actions">
+      <div class="viewer-views" id="viewerViews" role="group" aria-label="设定图视角"></div>
+      <a id="viewerSource" href="#" target="_blank" rel="noopener">查看原出处 ↗</a><a id="viewerDownload" href="#" download>下载高清图 ↓</a><button id="viewerClose2">关闭</button>
+    </div>
   </div>
 </div>
 <script src="gallery-data.js"></script>
+<script src="work-views.js"></script>
 <script>
 (() => {
   const items = window.GALLERY_ITEMS || [];
@@ -265,7 +276,7 @@ button,input{font:inherit}
       return;
     }
     grid.innerHTML = state.filtered.map((item, i) => {
-      const ratio = item.width && item.height ? `aspect-ratio:${item.width}/${item.height};` : '';
+      const ratio = item.width && item.height ? `aspect-ratio:auto ${item.width}/${item.height};` : '';
       return `<button class="gallery-card" data-index="${i}" aria-label="查看 ${esc(item.title)} 大图">
         <img src="${esc(item.thumb || item.image)}" alt="${esc(item.title)}" loading="lazy" decoding="async" ${item.width ? `width="${item.width}" height="${item.height}"` : ''} style="${ratio}">
         <span class="card-shade"></span><span class="card-ip">${esc(item.ip)}</span><span class="card-kind">${esc(item.kind)}</span>
@@ -278,8 +289,8 @@ button,input{font:inherit}
     if (!state.filtered.length) return;
     state.index = (index + state.filtered.length) % state.filtered.length;
     const item = state.filtered[state.index];
-    viewerImage.src = item.image;
-    viewerImage.alt = item.title;
+    viewer.classList.toggle('has-views', Boolean(item.views));
+    showWorkViews(viewerImage, byId('viewerViews'), item, window.matchMedia('(min-width: 781px)').matches);
     byId('viewerTitle').textContent = item.title;
     byId('viewerCount').textContent = `${state.index + 1} / ${state.filtered.length} · ${item.ip} · ${item.kind}`;
     byId('viewerMeta').innerHTML = [
