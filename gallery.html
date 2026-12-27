@@ -132,6 +132,20 @@ button,input{font:inherit}
   .viewer-views{flex-basis:100%}.viewer-views button{flex:1}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.gallery-card.captioned{text-align:left}
+.gallery-card.captioned .card-copy{display:block;position:static;color:var(--ink);padding:12px 13px 14px}
+.gallery-card.captioned .card-title{font-size:15px;text-shadow:none}
+.gallery-card.captioned .card-meta{display:block;color:var(--muted);line-height:1.4}
+.gallery-card.captioned .card-shade{display:none}
+.gallery-card.captioned img{transform:none}
+.gallery-card.captioned .card-ip,.gallery-card.captioned .card-kind{position:static;padding:0;background:none;box-shadow:none;color:var(--muted);backdrop-filter:none}
+.gallery-card.captioned .card-tags{display:flex;justify-content:space-between;gap:6px;margin:12px 13px -5px}
+.viewer-meta .profile-link{display:inline-block;font-weight:bold;color:#b3f0df}
+@media(max-width:780px){
+  .gallery-card.captioned .card-copy{padding:10px}
+  .gallery-card.captioned .card-title{font-size:13px}
+  .gallery-card.captioned .card-tags{margin:10px 10px -4px}
+}
 </style>
 </head>
 <body>
@@ -231,7 +245,7 @@ button,input{font:inherit}
   const ips = [...new Set(items.map(x => x.ip))];
   const creators = [...new Set(items.map(x => x.creator).filter(Boolean))];
   const ipRank = new Map(ips.map((ip, i) => [ip, i]));
-  const sourceOrder = ['角色主作品','OPUS 补遗','共创作品','梗鲸图库','三视图'];
+  const sourceOrder = ['角色主作品','OPUS 补遗','共创作品','梗鲸图库','三视图','漫画与表情','形象参考'];
   sources.sort((a,b) => (sourceOrder.indexOf(a) + 1 || 99) - (sourceOrder.indexOf(b) + 1 || 99));
   ips.sort((a,b) => ipRank.get(a) - ipRank.get(b));
   const creatorOrder = ['ZipZipPipe','甶丶','GenderSwapAI','上善无形','这个刀子真甜','蒙德砍壬','真誠最高','尹紫鹭幻想社','HLgangban','梗鲸','待核实'];
@@ -277,9 +291,9 @@ button,input{font:inherit}
     }
     grid.innerHTML = state.filtered.map((item, i) => {
       const ratio = item.width && item.height ? `aspect-ratio:auto ${item.width}/${item.height};` : '';
-      return `<button class="gallery-card" data-index="${i}" aria-label="查看 ${esc(item.title)} 大图">
+      return `<button class="gallery-card${item.form || item.kind === '漫画与表情' ? ' captioned' : ''}" data-index="${i}" aria-label="查看 ${esc(item.title)} 大图">
         <img src="${esc(item.thumb || item.image)}" alt="${esc(item.title)}" loading="lazy" decoding="async" ${item.width ? `width="${item.width}" height="${item.height}"` : ''} style="${ratio}">
-        <span class="card-shade"></span><span class="card-ip">${esc(item.ip)}</span><span class="card-kind">${esc(item.kind)}</span>
+        <span class="card-shade"></span><span class="card-tags"><span class="card-ip">${esc(item.ip)}${item.form ? ' · '+esc(item.form) : ''}</span><span class="card-kind">${esc(item.kind)}</span></span>
         <span class="card-copy"><span class="card-title">${esc(item.title)}</span><span class="card-meta">${esc(item.name || item.kind)}${item.creator && item.creator !== item.name ? ` · ${esc(item.creator)}` : ''}</span></span>
       </button>`;
     }).join('');
@@ -295,14 +309,18 @@ button,input{font:inherit}
     byId('viewerCount').textContent = `${state.index + 1} / ${state.filtered.length} · ${item.ip} · ${item.kind}`;
     byId('viewerMeta').innerHTML = [
       item.name ? `角色：${esc(item.name)}` : '',
-      item.creator ? `创作者：${esc(item.creator)}` : '',
+      item.creator && item.creator !== '待核实' ? `创作者：${esc(item.creator)}` : '',
       item.credit && item.credit !== item.creator ? `署名：${esc(item.credit)}` : '',
+      esc(item.origin || ''),
       item.license ? `授权：${esc(item.license)}` : '',
+      item.profileUrl ? `<a class="profile-link" href="${esc(item.profileUrl)}">查看${esc(item.form)}档案 ↗</a>` : '',
     ].filter(Boolean).join(' · ');
     const source = byId('viewerSource');
-    source.href = item.source || '#';
-    source.textContent = item.source ? `${sourceButtonLabel(item.source, item.sourceVerified)} ↗` : '';
-    source.style.display = item.source ? '' : 'none';
+    const url = item.creatorUrl || item.source;
+    source.href = url || '#';
+    const label = item.creatorUrl ? '查看小红书主页' : sourceButtonLabel(item.source, item.sourceVerified);
+    source.textContent = url ? `${label} ↗` : '';
+    source.style.display = url ? '' : 'none';
     const download = byId('viewerDownload');
     download.href = item.download || item.image;
     download.setAttribute('download', '');

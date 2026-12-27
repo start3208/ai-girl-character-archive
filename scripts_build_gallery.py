@@ -93,8 +93,9 @@ def main():
     aigengtu = load('aigengtu_gallery.json')
     genderswap = load('genderswap_gallery.json')
     creators = load('creators.json')
+    comics = load('comics.json')
 
-    # Legacy IDs use the list length. Append named variants after assigning those IDs.
+    # Legacy IDs count the linked originals. Keep local variants out of that count.
     items, variants, seen = [], [], set()
 
     def creator_ip(label):
@@ -118,19 +119,27 @@ def main():
             # An explicit empty source means this work has no public post.
             source = work.get('source', char.get('source', ''))
             creator = work.get('creator') or primary_creator(credit, '角色主作品', source)
-            design = work.get('variant') or char
+            form = char.get('forms', {}).get(work.get('form'))
+            design = form or char
+            kind = work.get('kind', '角色主作品')
             credit = credit or creator
             source_verified = work.get('sourceVerified') if 'sourceVerified' in work else char.get('sourceVerified', True)
-            add(variants if work.get('variant') and work.get('slug') else items, seen, {
+            add(variants if form and not source else items, seen, {
                 'id': f"char-{char['id']}-{work.get('slug') or len(items)}",
                 'ip': ip,
-                'kind': '角色主作品',
+                'kind': kind,
                 'name': char.get('name', ''),
                 'title': work.get('title', ''),
-                'desc': design.get('one', ''),
+                'desc': (work.get('design') or design.get('design')) if form else char.get('one', ''),
                 'image': work.get('image') or char.get('cover'),
                 'thumb': work.get('thumb') or work.get('image') or char.get('cover'),
                 **({'views': work['views']} if work.get('views') else {}),
+                **({'creatorUrl': work['creatorUrl']} if work.get('creatorUrl') else {}),
+                **({
+                    'form': form['name'] if form else char.get('initialLabel', '初设'),
+                    'origin': work.get('origin', ''),
+                    'profileUrl': f"index.html#char-{char['id']}/{work['slug']}",
+                } if char.get('forms') and work.get('slug') else {}),
                 'download': work.get('download') or work.get('image') or char.get('cover'),
                 'source': source,
                 'sourceVerified': bool(source_verified),
@@ -141,9 +150,11 @@ def main():
                 'height': work.get('height', 0),
                 'search': ' '.join([
                     char.get('name', ''), char.get('en', ''), char.get('brand', ''),
-                    design.get('subtitle', ''), design.get('one', ''),
+                    design.get('subtitle', ''), '' if form else char.get('one', ''),
                     ' '.join(design.get('tags', []) or []),
                     work.get('title', ''), work.get('summary', ''),
+                    work.get('origin', ''), work.get('label', ''),
+                    work.get('designNote', ''), design.get('designer', ''),
                     credit, creator, source,
                 ]),
             })
@@ -244,12 +255,14 @@ def main():
         })
 
     items.extend(variants)
+    for comic in comics:
+        add(items, seen, comic)
     rank = {ip: i for i, ip in enumerate(IP_ORDER)}
     items.sort(key=lambda x: (rank.get(x['ip'], 999), IP_ORDER and x['ip'], x['kind'], x['title']))
 
     output = 'window.GALLERY_ITEMS = ' + json.dumps(items, ensure_ascii=False, separators=(',', ':')) + ';\n'
     (ROOT / 'gallery-data.js').write_text(output, encoding='utf-8')
-    source_count = sum(len(c.get('works', [])) for c in chars) + len(supplements) + len(aigengtu) + len(genderswap) + sum(len(c.get('images', [])) for c in creators)
+    source_count = sum(len(c.get('works', [])) for c in chars) + len(supplements) + len(aigengtu) + len(genderswap) + len(comics) + sum(len(c.get('images', [])) for c in creators)
     print(f'gallery items: {len(items)} (deduped from {source_count})')
     print('ips:', ', '.join(f'{ip}:{sum(1 for x in items if x["ip"] == ip)}' for ip in sorted({x['ip'] for x in items}, key=lambda ip: rank.get(ip, 999))))
 

@@ -14,6 +14,8 @@
   const modal = document.getElementById('detailModal');
   const modalImage = document.getElementById('modalImage');
   const modalThumbs = document.getElementById('modalThumbs');
+  const formSwitch = document.getElementById('formSwitch');
+  const workCaption = document.getElementById('workCaption');
   const modalInfo = document.getElementById('modalInfo');
   const imageLightbox = document.getElementById('imageLightbox');
   const lightboxImage = document.getElementById('lightboxImage');
@@ -59,16 +61,28 @@
       </button>`).join('');
   }
 
+  // A work can select a complete alternate profile. Never inherit unrelated
+  // persona fields from the cover when switching designs.
+  function designFor(character, work) {
+    return character.forms?.[work.form] || character;
+  }
+
   function filteredCharacters() {
     const q = state.query.toLowerCase();
+    const match = values => values.join(' ').toLowerCase().includes(q);
     return characters.flatMap(c => {
       if (state.category !== '全部' && c.category !== state.category) return [];
-      const haystack = [c.name,c.en,c.brand,c.subtitle,c.one,c.design,c.vibe,...(c.tags || [])].join(' ').toLowerCase();
-      if (!q || haystack.includes(q)) return [c];
-      const work = c.works.find(w => w.variant && [
-        c.name, w.variant.subtitle, w.title, w.variant.one, w.summary, ...w.variant.tags
-      ].join(' ').toLowerCase().includes(q));
-      return work ? [{ ...c, ...work.variant, cover: work.thumb, profile: null, workSlug: work.slug }] : [];
+      if (!q || match([c.name, c.en, c.brand, c.subtitle, c.initialLabel, c.one,
+        c.design, c.vibe, ...c.tags, ...c.profile.personality])) return [c];
+      const form = Object.values(c.forms || {}).find(f => match([f.name, f.subtitle]));
+      const work = c.works.find(w => w.slug && w.slug === form?.cover)
+        || c.works.find(w => match([w.label, w.title]))
+        || c.works.find(w => match([w.origin, w.summary, w.creator, w.credit, w.designNote]))
+        || c.works.find(w => {
+          const d = designFor(c, w);
+          return match([d.one, d.design, d.vibe, ...d.tags, d.profile.archetype, ...d.profile.personality]);
+        });
+      return work ? [{ ...c, workSlug:work.slug }] : [];
     });
   }
 
@@ -78,6 +92,7 @@
         <img src="${esc(c.cover)}" alt="${esc(c.name)}人设立绘" loading="lazy">
         <span class="card-index">${String(index + 1).padStart(2,'0')}</span>
         <span class="card-category">${esc(c.category)}</span>
+        ${c.forms ? '<span class="multi-design">多设</span>' : ''}
         <span class="card-open">打开档案 ↗</span>
       </div>
       <div class="card-copy">
@@ -221,95 +236,183 @@
     }).join('');
   }
 
-  function profileMarkup(c) {
-    const p = c.profile;
+  function profileMarkup(p) {
     if (!p) return '';
     const personality = (p.personality || []).map(x => `<span>${esc(x)}</span>`).join('');
     const behavior = (p.behavior || []).map(x => `<li>${esc(x)}</li>`).join('');
-    const lore = (p.lore || []).map(x => `<div class="lore-item"><b>${esc(x.year)}</b><p>${esc(x.text)}</p></div>`).join('');
-    const memes = (p.relatedMemes || []).map(m => `<a class="related-meme" href="${esc(m.url)}" target="_blank" rel="noopener"><b>${esc(m.title)}</b><span>${esc(m.summary)}</span><em>${(m.tags || []).slice(0,4).map(t => `#${esc(t)}`).join(' ')}</em></a>`).join('');
     return `<div class="modal-profile">
       <div class="profile-head"><span class="spec-label">人物设定 / PERSONA</span><span class="profile-kind">${esc(p.kind || '社区二创')}</span></div>
       <div class="profile-archetype">${esc(p.archetype || '')}</div>
       <div class="personality-chips">${personality}</div>
       <div class="profile-columns"><div><div class="profile-label">典型行为</div><ul class="profile-list">${behavior}</ul></div><div><div class="profile-label">口癖 / 语气</div><p class="profile-speech">${p.speech ? esc(p.speech) : '暂无稳定口癖，以上性格以社区二创和视觉演绎为主。'}</p></div></div>
       ${p.relations ? `<div class="profile-relation"><span>关系</span>${esc(p.relations)}</div>` : ''}
-      ${p.variants && p.variants.length ? `<div class="persona-variants"><div class="profile-label">DeepSeek 人设流派</div><div class="variants-grid">${p.variants.map(v => `<div class="variant-item"><b>${esc(v.name)}</b><span>${esc(v.tone)}</span><p>${esc(v.desc)}</p></div>`).join('')}</div><p class="variants-note">${esc(p.variantsNote || '')}${p.variantsSource ? ` <a href="${esc(p.variantsSource)}" target="_blank" rel="noopener">查看全部人设卡 ↗</a>` : ''}</p></div>` : ''}
-      ${lore ? `<div class="persona-lore"><div class="profile-label">DeepSeek 人设演变</div><div class="lore-list">${lore}</div>${p.loreSource ? `<p class="variants-note"><a href="${esc(p.loreSource)}" target="_blank" rel="noopener">知乎《吃白饭了》补档 ↗</a></p>` : ''}</div>` : ''}
-      ${memes ? `<div class="related-memes"><div class="profile-label">相关梗 / 梗Wiki</div><div class="related-meme-list">${memes}</div><p class="variants-note">仅引用梗Wiki公开摘要并链接原词条，完整内容请前往来源。</p></div>` : ''}
-      <div class="profile-basis">${esc(p.note || '')}${p.source ? ` <a href="${esc(p.source)}" target="_blank" rel="noopener">查设定依据 ↗</a>` : ''}</div>
+      ${p.note || p.source ? `<div class="profile-basis">${esc(p.note || '')}${p.source ? ` <a href="${esc(p.source)}" target="_blank" rel="noopener">查设定依据 ↗</a>` : ''}</div>` : ''}
     </div>`;
   }
 
+  function profileExtras(p) {
+    if (!p) return '';
+    const lore = (p.lore || []).map(x => `<div class="lore-item"><b>${esc(x.year)}</b><p>${esc(x.text)}</p></div>`).join('');
+    const memes = (p.relatedMemes || []).map(m => `<a class="related-meme" href="${esc(m.url)}" target="_blank" rel="noopener"><b>${esc(m.title)}</b><span>${esc(m.summary)}</span><em>${(m.tags || []).slice(0,4).map(t => `#${esc(t)}`).join(' ')}</em></a>`).join('');
+    return `
+      ${p.variants && p.variants.length ? `<div class="persona-variants"><div class="profile-label">人设流派</div><div class="variants-grid">${p.variants.map(v => `<div class="variant-item"><b>${esc(v.name)}</b><span>${esc(v.tone)}</span><p>${esc(v.desc)}</p></div>`).join('')}</div><p class="variants-note">${esc(p.variantsNote || '')}${p.variantsSource ? ` <a href="${esc(p.variantsSource)}" target="_blank" rel="noopener">查看全部人设卡 ↗</a>` : ''}</p></div>` : ''}
+      ${lore ? `<div class="persona-lore"><div class="profile-label">人设演变</div><div class="lore-list">${lore}</div>${p.loreSource ? `<p class="variants-note"><a href="${esc(p.loreSource)}" target="_blank" rel="noopener">查看演变资料 ↗</a></p>` : ''}</div>` : ''}
+      ${memes ? `<div class="related-memes"><div class="profile-label">相关梗 / 梗Wiki</div><div class="related-meme-list">${memes}</div><p class="variants-note">仅引用梗Wiki公开摘要并链接原词条，完整内容请前往来源。</p></div>` : ''}
+    `;
+  }
+
   function currentWork() {
-    return state.selected.works[state.workIndex] || state.selected.works[0];
+    return state.selected.works[state.workIndex];
+  }
+
+  function currentGroup() {
+    const form = currentWork().form;
+    return state.selected.works.filter(w => w.form === form);
+  }
+
+  function renderFormSwitch(c, w) {
+    const options = Object.entries(c.forms || {}).map(([key, form]) => ({
+      key, name: form.name, face: form.face, index: c.works.findIndex(item => item.slug === form.cover)
+    })).filter(option => option.index >= 0);
+    if (options.length) {
+      const index = c.works.findIndex(item => item.image === c.image);
+      options.unshift({ name: c.initialLabel || '初设', face: c.face, index: Math.max(0, index) });
+    }
+    formSwitch.innerHTML = options.map(opt => `
+      <button type="button" data-work-index="${opt.index}" aria-pressed="${opt.key === w.form}">
+        ${opt.face ? `<img src="${esc(opt.face)}" alt="">` : ''}${esc(opt.name)}
+      </button>`).join('');
+  }
+
+  function renderGallery(c, w, download) {
+    const group = currentGroup();
+    const multiple = group.length > 1;
+    renderFormSwitch(c, w);
+    workCaption.innerHTML = `<b>${esc(w.title)}</b>${multiple ? `<span>${group.indexOf(w) + 1} / ${group.length}</span>` : ''}`;
+    modalImageDownload.href = download;
+    modalImageSize.textContent = w.width && w.height ? `完整原图 ${w.width} × ${w.height}` : '';
+    function updateImage() {
+      modal.classList.toggle('is-wide', !w.views && modalImage.naturalWidth > modalImage.naturalHeight);
+      if (!w.width || !w.height) {
+        modalImageSize.textContent = `预览 ${modalImage.naturalWidth} × ${modalImage.naturalHeight}`;
+      }
+    }
+    modalImage.onload = updateImage;
+    showWorkViews(modalImage, document.getElementById('modalViews'), w);
+    if (modalImage.complete && modalImage.naturalWidth) updateImage();
+    modalThumbs.hidden = !multiple;
+    document.getElementById('prevWork').hidden = !multiple;
+    document.getElementById('nextWork').hidden = !multiple;
+    modalThumbs.innerHTML = !multiple ? '' : group.map((item, i) => `
+      <button class="modal-thumb ${item === w ? 'active' : ''}" aria-pressed="${item === w}" data-work-index="${c.works.indexOf(item)}" aria-label="查看第 ${i + 1} 张 · ${esc(item.title)}" title="${esc(item.title)}">
+        <img src="${esc(item.thumb)}" alt="">
+        <span>${esc(item.label || String(i + 1).padStart(2,'0'))}</span>
+      </button>`).join('');
+    if (multiple) {
+      const active = modalThumbs.querySelector('.active');
+      modalThumbs.scrollLeft += active.getBoundingClientRect().left - modalThumbs.getBoundingClientRect().left - (modalThumbs.clientWidth - active.offsetWidth) / 2;
+    }
+  }
+
+  const galleryByImage = new Map(galleryItems.map(item => [item.image, item]));
+
+  function artworkInfo(c, w) {
+    const item = galleryByImage.get(w.image);
+    const source = w.creatorUrl || (w.source ?? c.source);
+    const verified = w.sourceVerified ?? (w.source ? true : c.sourceVerified);
+    return {
+      source,
+      sourceLabel: w.creatorUrl ? '查看小红书主页' : sourceButtonLabel(source, verified),
+      credit: w.credit || item?.credit || '原作者待核实',
+      download: w.download || c.primaryDownload || w.image,
+    };
   }
 
   function renderModalWork() {
     const c = state.selected;
     const w = currentWork();
-    const design = w.variant || c;
-    const source = w.source ?? c.source;
-    const download = w.download || c.primaryDownload || w.image;
-    showWorkViews(modalImage, document.getElementById('modalViews'), w);
-    modalImageDownload.href = download || w.image;
-    modalImageDownload.setAttribute('download','');
-    modalImageSize.textContent = w.views ? `完整原图 ${w.width} × ${w.height}` : '';
-    modalImage.onload = w.views ? null : () => { modalImageSize.textContent = `${modalImage.naturalWidth} × ${modalImage.naturalHeight}`; };
-    if (modalImage.complete && modalImage.onload) modalImage.onload();
-    modalThumbs.innerHTML = c.works.map((work, i) => `<button class="modal-thumb ${i === state.workIndex ? 'active' : ''}" data-work-index="${i}" aria-label="查看第 ${i + 1} 张 · ${esc(work.title)}" title="${esc(work.title)}"><img src="${esc(work.thumb)}" alt="">${work.variant ? `<span>${esc(work.variant.subtitle.split(" · ")[0])}</span>` : ''}</button>`).join('');
-    const prev = document.getElementById('prevWork');
-    const next = document.getElementById('nextWork');
-    const hideArrows = c.works.length < 2;
-    prev.style.display = hideArrows ? 'none' : 'grid';
-    next.style.display = hideArrows ? 'none' : 'grid';
-    const sourceVerified = w.sourceVerified !== undefined ? w.sourceVerified : (w.source ? true : c.sourceVerified);
-    const sourceBtnLabel = sourceButtonLabel(source, sourceVerified);
-    const license = w.licenseUrl
-      ? `<a class="license-pill cc" href="${esc(w.licenseUrl)}" target="_blank" rel="license noopener noreferrer">${esc(w.license)}</a>`
-      : `<span class="license-pill unknown">授权：${esc(w.license)}</span>`;
-    modalInfo.style.setProperty('--accent', design.accent);
+    const design = designFor(c, w);
+    const { source, sourceLabel, credit, download } = artworkInfo(c, w);
+    const quote = w.quote || design.quote;
+    const subtitle = [design.initialLabel, design.subtitle].filter(Boolean).join(' · ');
+    const license = w.license || '未标注';
+    const licenseMarkup = w.licenseUrl
+      ? `<a class="license-pill cc" href="${esc(w.licenseUrl)}" target="_blank" rel="license noopener noreferrer">${esc(license)}</a>`
+      : `<span class="license-pill unknown">授权：${esc(license)}</span>`;
+    modal.style.setProperty('--accent', w.accent || design.accent);
+    renderGallery(c, w, download);
     modalInfo.scrollTop = 0;
     modalInfo.innerHTML = `
       <div class="modal-topline"><span class="modal-category">${esc(c.category)} · ${esc(c.brand)}</span><button class="modal-close" id="modalClose" aria-label="关闭">×</button></div>
       <h2 class="modal-name" id="modalName">${esc(c.name)}</h2>
-      <div class="modal-en">${esc(c.en)} / ${esc(design.subtitle)}</div>
-      <div class="modal-subtitle">${esc(c.brand)}</div>
-      <p class="modal-one">${esc(design.one)}</p>
-      ${design.quote ? `<blockquote class="modal-quote">“${esc(design.quote)}”<br><span style="font-size:10px;opacity:.7">—— 画师原动态</span></blockquote>` : ''}
-      ${profileMarkup(design)}
-      <div class="modal-spec"><div class="spec-label">视觉设定 / DESIGN</div><p class="spec-text">${esc(design.design || w.summary)}</p></div>
-      <div class="spec-row">
-        ${design.vibe ? `<div><div class="spec-label">性格印象 / VIBE</div><p class="spec-text">${esc(design.vibe)}</p></div>` : ''}
-        <div><div class="spec-label">识别锚点 / TAGS</div><div class="modal-tags">${(design.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div><div class="modal-palette">${(design.palette || []).map(color => `<i style="background:${esc(color)}" title="${esc(color)}"></i>`).join('')}</div></div>
+      <div class="modal-byline">
+        <span>${esc(subtitle)}</span>
+        ${design.designer ? `<span>形象原设 <a href="gallery.html?creator=${encodeURIComponent(design.designer)}">${esc(design.designer)} ↗</a></span>` : ''}
       </div>
-      <div class="modal-source">作品 ${state.workIndex + 1} / ${c.works.length}：${esc(w.title)}<br>${w.credit ? `署名：${esc(w.credit)}<br>` : ''}${w.license ? license + '<br>' : ''}${source ? `<a href="${esc(source)}" target="_blank" rel="noopener">${esc(sourceBtnLabel)} ↗</a>` : ''}</div>
+      <p class="modal-one">${esc(design.one)}</p>
+      ${profileMarkup(design.profile)}
+      <div class="modal-spec">
+        <div class="spec-label">视觉设定 / DESIGN</div>
+        <p class="spec-text">${esc(w.design || design.design || w.summary)}</p>
+        ${w.designNote ? `<p class="design-note">${esc(w.designNote)}</p>` : ''}
+        ${quote ? `<blockquote class="modal-quote">“${esc(quote)}”<br><span>—— 原帖摘录</span></blockquote>` : ''}
+      </div>
+      <div class="spec-row">
+        <div><div class="spec-label">性格印象 / VIBE</div><p class="spec-text">${esc(design.vibe)}</p></div>
+        <div><div class="spec-label">识别锚点 / TAGS</div><div class="modal-tags">${design.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div><div class="modal-palette">${design.palette.map(color => `<i style="background:${esc(color)}" title="${esc(color)}"></i>`).join('')}</div></div>
+      </div>
+      <div class="modal-source">
+        ${w.origin && !design.designer ? `<div>${esc(w.origin)}</div>` : ''}
+        图片署名：${esc(credit)} ${licenseMarkup}
+      </div>
+      ${profileExtras(design.profile)}
       <div class="modal-actions">
-        ${source ? `<a class="btn btn-dark" href="${esc(source)}" target="_blank" rel="noopener">${esc(sourceBtnLabel)} ↗</a>` : ''}
-        ${download ? `<a class="btn btn-line" href="${esc(download)}" download>下载原始高清图 ↓</a>` : ''}
+        ${source ? `<a class="btn btn-dark" href="${esc(source)}" target="_blank" rel="noopener">${esc(sourceLabel)} ↗</a>` : ''}
+        <a class="btn btn-line" href="${esc(download)}" download>下载原始高清图 ↓</a>
         <button class="btn btn-line" id="copyCredit">复制署名</button>
       </div>`;
     document.getElementById('modalClose').addEventListener('click', closeModal);
     document.getElementById('copyCredit').addEventListener('click', event => copyCredit(event.currentTarget));
-    [...modalThumbs.querySelectorAll('.modal-thumb')].forEach(btn => btn.addEventListener('click', () => {
-      state.workIndex = Number(btn.dataset.workIndex);
-      renderModalWork();
-    }));
+  }
+
+  function selectWork(index) {
+    if (!state.selected?.works[index]) return;
+    state.workIndex = index;
+    renderModalWork();
+    modal.querySelector('.modal-shell').scrollTop = 0;
+    if (currentWork().slug) {
+      const hash = '#char-' + state.selected.id + '/' + currentWork().slug;
+      history.replaceState(null, '', hash);
+    }
+  }
+
+  for (const controls of [formSwitch, modalThumbs]) {
+    controls.addEventListener('click', event => {
+      const button = event.target.closest('[data-work-index]');
+      if (!button) return;
+      selectWork(Number(button.dataset.workIndex));
+      controls.querySelector('[aria-pressed="true"]')?.focus({ preventScroll:true });
+    });
   }
 
   function openCharacter(id, workSlug) {
     const c = characters.find(item => item.id === id);
     if (!c) return;
     state.selected = c;
-    state.workIndex = Math.max(0, c.works.findIndex(w => workSlug ? w.slug === workSlug : w.image === c.image));
+    const requested = workSlug && c.works.find(w => w.slug === workSlug);
+    state.workIndex = Math.max(0, c.works.findIndex(w => w.image === (requested?.image || c.image)));
     modal.classList.add('open');
     modal.setAttribute('aria-hidden','false');
     document.body.style.overflow = 'hidden';
     renderModalWork();
-    setTimeout(() => document.getElementById('modalClose')?.focus(), 20);
+    modal.querySelector('.modal-shell').scrollTop = 0;
+    setTimeout(() => document.getElementById('modalClose')?.focus({preventScroll:true}), 20);
   }
 
   function closeModal() {
+    if (state.selected && location.hash.startsWith('#char-' + state.selected.id)) {
+      history.replaceState(null, '', location.pathname + location.search);
+    }
     modal.classList.remove('open');
     modal.setAttribute('aria-hidden','true');
     document.body.style.overflow = '';
@@ -318,17 +421,17 @@
 
   function stepWork(delta) {
     if (!state.selected) return;
-    const count = state.selected.works.length;
-    state.workIndex = (state.workIndex + delta + count) % count;
-    renderModalWork();
+    const group = currentGroup();
+    const next = (group.indexOf(currentWork()) + delta + group.length) % group.length;
+    selectWork(state.selected.works.indexOf(group[next]));
   }
 
   async function copyCredit(button) {
     const c = state.selected;
     if (!c) return;
     const w = currentWork();
-    const credit = w.credit || c.profile?.sourceCredit || '见作品署名';
-    const text = [w.variant ? w.title : `${c.name}｜${c.brand}`, `署名：${credit}`, w.source ?? c.source].filter(Boolean).join('\n');
+    const { credit, source } = artworkInfo(c, w);
+    const text = [w.title, `署名：${credit}`, w.origin, source].filter(Boolean).join('\n');
     try { await navigator.clipboard.writeText(text); button.textContent = '已复制 ✓'; setTimeout(() => button.textContent = '复制署名', 1600); }
     catch { button.textContent = '复制失败'; }
   }
@@ -471,7 +574,13 @@
   renderResourceSites();
   renderGrid();
 
-  if (location.hash.startsWith('#char-')) {
-    setTimeout(() => openCharacter(...location.hash.slice(6).split('/')), 100);
+  function openLinkedCharacter() {
+    if (location.hash.startsWith('#char-')) {
+      openCharacter(...location.hash.slice(6).split('/'));
+    } else if (state.selected) {
+      closeModal();
+    }
   }
+  window.addEventListener('hashchange', openLinkedCharacter);
+  openLinkedCharacter();
 })();

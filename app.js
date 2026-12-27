@@ -18,28 +18,35 @@ window.AI_CHARACTERS = [
       "录音机"
     ],
     "one": "带着海螺和录音机出外勤的新闻系少女。",
-    "design": "橙色短发、声波标志报童帽；原版为米白长风衣、格纹铅笔裙配录音机与橙色海螺，另有 M4 迭代版——帽顶趴着红色小章鱼，珊瑚红风衣衣摆化作带吸盘扣的章鱼触须，配声波工牌与场记板吊饰。",
+    "design": "她戴着缀有声波标志的白色报童帽，身穿米白风衣和棕色格纹铅笔裙。她一手捧着橙色海螺，另一只手指向前方。腰间挂着录音机，帆布包里露出一块场记板。",
     "vibe": "外向、敏锐，像会把每次对话剪成一段纪录片。",
-    "quote": "基于Minimax吉祥物的红色小章鱼进行的迭代，尝试将章鱼触须的要素融入进服装。M4的审美真的很不错。",
     "image": "assets/full/minimax202610170001.webp",
     "thumb": "assets/cards/minimax202610170001.webp",
     "cover": "assets/cards/minimax202610170001.webp",
     "source": "https://www.bilibili.com/opus/1236803362705375305",
     "works": [
       {
-        "title": "MiniMax 娘记者装立绘：海螺与录音机",
-        "summary": "白底全身立绘。MiniMax 娘留着橙色短发，戴一顶印着粉色声波标志的白色报童帽，穿白衬衫与米白长风衣，下身是棕色格纹铅笔裙，裙侧缀着胶片边饰。她一手举起橙色的海螺，另一手向前指引，腰侧挂着带毛茸麦克风的手持录音机，肩上挎着印有 MINIMAX 标志与场记板的帆布包，身侧浮着播放画面的全息胶片框。 MiniMax娘 · (MiniMax、海螺AI) · 立绘 · MiniMax娘、记者装、海螺",
+        "title": "MiniMax 娘 · 海螺记者初设",
+        "summary": "她戴着缀有声波标志的白色报童帽，身穿米白风衣和棕色格纹铅笔裙。她一手捧着橙色海螺，另一只手指向前方。腰间挂着录音机，帆布包里露出一块场记板。",
         "image": "assets/full/minimax202610170001.webp",
         "thumb": "assets/cards/minimax202610170001.webp",
         "source": "https://www.bilibili.com/opus/1236803362705375305",
         "url": "https://xn--pssy23gqgbz2d718b.com/works/minimax202610170001.html",
         "slug": "minimax202610170001",
         "download": "assets/originals/minimax202610170001.jpg",
-        "sourceVerified": true
+        "sourceVerified": true,
+        "label": "初设",
+        "accent": "#9d4b1b",
+        "origin": "海螺记者 · 初设",
+        "creator": "ZipZipPipe",
+        "credit": "ZipZipPipe",
+        "width": 3072,
+        "height": 5504,
+        "license": "未标注 / 以原帖为准"
       },
       {
-        "title": "MiniMax M4 娘立绘：红色小章鱼与触须风衣",
-        "summary": "白底全身立绘，ZipZipPipe 基于 MiniMax 吉祥物红色小章鱼与 M4 服装方案迭代绘制。MiniMax 娘留着橙粉渐变外翘短发，戴印有声波标志、胶片帽檐与红蝴蝶结的白色贝雷帽，帽顶趴着一只红色小章鱼；身穿衣摆化作章鱼触须造型并点缀吸盘纽扣的珊瑚红长风衣，内搭白 T 恤与灰绿格纹短裙，胸前挂声波工牌，腰间垂着迷你录音设备与场记板吊饰，脚穿声波白袜与粉白运动鞋。",
+        "title": "MiniMax M4 娘 · 红色小章鱼与触须风衣",
+        "summary": "白底全身立绘，ZipZipPipe 将 MiniMax 吉祥物红色小章鱼的元素融入 M4 服装设计。MiniMax 娘留着橙粉渐变外翘短发，戴印有声波标志、胶片帽檐与红蝴蝶结的白色贝雷帽，帽顶趴着一只红色小章鱼；身穿衣摆化作章鱼触须造型并点缀吸盘纽扣的珊瑚红长风衣，内搭白 T 恤与灰绿格纹短裙，胸前挂声波工牌，腰间垂着迷你录音设备与场记板吊饰，脚穿声波白袜与粉白运动鞋。",
         "image": "assets/full/minimax202612060001.webp",
         "thumb": "assets/cards/minimax202612060001.webp",
         "source": "https://www.bilibili.com/opus/1278659021549600771",
@@ -50,18 +57,78 @@ window.AI_CHARACTERS = [
         "license": "未标注 / 以原帖为准",
         "width": 1152,
         "height": 2048,
-        "sourceVerified": true
+        "sourceVerified": true,
+        "form": "director",
+        "label": "导演",
+        "origin": "ZipZipPipe · M4 立绘",
+        "creator": "ZipZipPipe",
+        "quote": "基于Minimax吉祥物的红色小章鱼进行的迭代，尝试将章鱼触须的要素融入进服装。M4的审美真的很不错。"
       },
       {
-        "title": "MiniMax 娘自设 · 三视图与特写",
-        "summary": "她戴着金丝圆眼镜，刘海上别着一枚声波发夹。黑色蝴蝶结的长尾垂在耳侧，酒红色缎带上的白色声波纹与发夹相呼应。黑白蕾丝裙的泡泡袖上还缀着一只粉色小章鱼。",
-        "variant": {
-          "subtitle": "个人自设 · 角色定稿",
-          "one": "粉色长卷发垂到腰间，酒红色的章鱼触手从背后卷起。",
-          "tags": ["粉发", "金丝眼镜", "章鱼触手", "声波发夹"],
-          "accent": "#b32d58",
-          "palette": ["#ff88a5", "#a72f52", "#35232b", "#ffe9e6"]
-        },
+        "form": "office",
+        "label": "工牌照",
+        "title": "MiniMax 娘 · 社畜形态",
+        "summary": "橙红短发，黑西装，灰格裙。橙色挂绳上的工牌里，还有一个小小的她。",
+        "origin": "形象参考 · 贴吧水印",
+        "kind": "形象参考",
+        "slug": "minimax-office",
+        "image": "assets/full/minimax-office.webp",
+        "thumb": "assets/cards/minimax-office.webp",
+        "download": "assets/originals/minimax-office.webp",
+        "width": 1080,
+        "height": 1440,
+        "creator": "新建文件夹001",
+        "credit": "新建文件夹001",
+        "license": "未标注",
+        "source": "",
+        "sourceVerified": false,
+        "creatorUrl": "https://www.xiaohongshu.com/user/profile/61da67ea000000001000f58a"
+      },
+      {
+        "form": "office",
+        "label": "白班",
+        "title": "白班模式 · Q 版三视图",
+        "summary": "白班时的正面、侧面与背面。工牌端端正正，眼睛也睁得圆圆的。",
+        "origin": "形象参考 · 小红书水印",
+        "kind": "形象参考",
+        "slug": "minimax-dayshift",
+        "image": "assets/full/minimax-dayshift.webp",
+        "thumb": "assets/cards/minimax-dayshift.webp",
+        "download": "assets/originals/minimax-dayshift.jpg",
+        "width": 1440,
+        "height": 798,
+        "creator": "新建文件夹001",
+        "credit": "新建文件夹001",
+        "license": "未标注",
+        "source": "",
+        "sourceVerified": false,
+        "creatorUrl": "https://www.xiaohongshu.com/user/profile/61da67ea000000001000f58a",
+        "design": "白班时的正面、侧面与背面。工牌端端正正，眼睛也睁得圆圆的。"
+      },
+      {
+        "form": "office",
+        "label": "夜班",
+        "title": "夜班模式 · Q 版三视图",
+        "summary": "同一身西装，同一条挂绳。到了夜班，眼皮垂了下来，眼下也多了一圈阴影。",
+        "origin": "形象参考 · 小红书水印",
+        "kind": "形象参考",
+        "slug": "minimax-nightshift",
+        "image": "assets/full/minimax-nightshift.webp",
+        "thumb": "assets/cards/minimax-nightshift.webp",
+        "download": "assets/originals/minimax-nightshift.jpg",
+        "width": 1440,
+        "height": 798,
+        "creator": "新建文件夹001",
+        "credit": "新建文件夹001",
+        "license": "未标注",
+        "source": "",
+        "sourceVerified": false,
+        "creatorUrl": "https://www.xiaohongshu.com/user/profile/61da67ea000000001000f58a",
+        "design": "同一身西装，同一条挂绳。到了夜班，眼皮垂了下来，眼下也多了一圈阴影。"
+      },
+      {
+        "title": "MiniMax 娘 · 魔法少女「章鱼娘」",
+        "summary": "粉色长卷发垂到腰间，刘海上别着声波发夹。细金框圆眼镜下是玫红色的眼睛，黑色蝴蝶结的长尾垂在耳侧。酒红色触手从身后卷起，泡泡袖上还缀着一只小章鱼，经常在夜里出现。",
         "slug": "minimax-self",
         "image": "assets/full/minimax-self.webp",
         "thumb": "assets/cards/minimax-self.webp",
@@ -78,7 +145,50 @@ window.AI_CHARACTERS = [
         "credit": "start3208",
         "license": "未标注",
         "source": "",
-        "sourceVerified": false
+        "sourceVerified": false,
+        "form": "magic",
+        "label": "角色定稿",
+        "designNote": "章鱼娘的原型是 MiniMax Code 里一个 MiniApp 的桌宠。在此基础上做的完善优化。"
+      },
+      {
+        "form": "magic",
+        "label": "施法",
+        "title": "章鱼娘 · 持书施法",
+        "summary": "她托起翻开的酒红色书卷，另一只手指向空中。粉色卷发向身后扬起，书页也跟着翻飞。",
+        "origin": "《世界之书》01:27 · 持书原画 · AI 辅助创作",
+        "kind": "角色主作品",
+        "slug": "minimax-casting",
+        "image": "assets/full/minimax-mv-author.webp",
+        "thumb": "assets/cards/minimax-mv-author.webp",
+        "download": "assets/originals/minimax-mv-author.png",
+        "width": 2304,
+        "height": 1536,
+        "creator": "start3208",
+        "credit": "start3208",
+        "license": "未标注",
+        "source": "",
+        "sourceVerified": false,
+        "design": "她托起翻开的酒红色书卷，另一只手指向空中。粉色卷发向身后扬起，书页也跟着翻飞。"
+      },
+      {
+        "form": "magic",
+        "label": "世界之书",
+        "title": "《世界之书》· 书封与纹章",
+        "summary": "酒红色书封镶着金色护角。四腕章鱼位于圆形纹章中央，头顶悬着一颗四角星。右侧展示了纹章的轮廓与不同金色的效果。",
+        "origin": "《世界之书》道具设定 · 封面与金箔纹章",
+        "kind": "角色主作品",
+        "slug": "minimax-book",
+        "image": "assets/full/minimax-book.webp",
+        "thumb": "assets/cards/minimax-book.webp",
+        "download": "assets/originals/minimax-book.png",
+        "width": 1024,
+        "height": 670,
+        "creator": "start3208",
+        "credit": "start3208",
+        "license": "未标注",
+        "source": "",
+        "sourceVerified": false,
+        "design": "酒红色书封镶着金色护角。四腕章鱼位于圆形纹章中央，头顶悬着一颗四角星。右侧展示了纹章的轮廓与不同金色的效果。"
       }
     ],
     "primaryDownload": "assets/originals/minimax202610170001.jpg",
@@ -99,10 +209,126 @@ window.AI_CHARACTERS = [
       ],
       "speech": "“镜头先对准事实。”“这条，剪进片尾。”",
       "relations": "与 Perplexity 同属调查 / 搜索组；与 NovelAI、Hugging Face 同属创作工具组。",
-      "note": "记者装、海螺、录音机和场记板构成职业性格；具体口癖为页面编辑性演绎。",
+      "note": "外勤装备和服装取自这张记者装立绘。性格和口癖由档案编辑根据画面演绎。",
       "source": "https://aiher.ai/minimax/"
     },
-    "sourceVerified": true
+    "sourceVerified": true,
+    "forms": {
+      "director": {
+        "name": "导演",
+        "subtitle": "M4 · 导演",
+        "face": "assets/cards/minimax-m4-face.webp",
+        "cover": "minimax202612060001",
+        "one": "她想把手里的分镜拍成电影。",
+        "tags": [
+          "场记板",
+          "白色贝雷帽",
+          "红色小章鱼",
+          "珊瑚红风衣"
+        ],
+        "accent": "#9b5122",
+        "palette": [
+          "#e15a43",
+          "#ffca71",
+          "#38535a",
+          "#fff1d8"
+        ],
+        "designer": "ZipZipPipe",
+        "design": "红色小章鱼趴在白色贝雷帽上，珊瑚红风衣的下摆卷成带吸盘的触须。她胸前挂着声波工牌，腰间垂着录音设备和场记板吊饰。",
+        "vibe": "看见有趣的画面，就忍不住琢磨下一个镜头。",
+        "profile": {
+          "kind": "形象演绎",
+          "archetype": "导演 / 分镜创作者",
+          "personality": [
+            "专注",
+            "有想象力",
+            "行动派"
+          ],
+          "behavior": [
+            "她把随身记下的画面画成分镜，想有一天能站在摄影机后面，亲口喊出第一声「开机」。"
+          ],
+          "speech": "“开机！”",
+          "note": "M4 立绘中的场记板吊饰和胶片帽檐，是导演设定的灵感。"
+        }
+      },
+      "office": {
+        "name": "社畜",
+        "subtitle": "社畜形态",
+        "face": "assets/cards/minimax-office-face.webp",
+        "cover": "minimax-office",
+        "one": "一个社畜，对工作很认真，经常加班，心底埋藏着不为人知的梦想。",
+        "tags": [
+          "橙红短发",
+          "黑西装",
+          "橙色工牌",
+          "白班",
+          "夜班"
+        ],
+        "accent": "#ad4929",
+        "palette": [
+          "#ff986e",
+          "#df425a",
+          "#292932",
+          "#e5994b"
+        ],
+        "design": "橙红短发，黑西装，灰格裙。橙色挂绳上的工牌里，还有一个小小的她。",
+        "vibe": "工作时一丝不苟，困了也先给同事回个消息。",
+        "profile": {
+          "kind": "形象演绎",
+          "archetype": "MiniMax Code 顾问 / 夜班搭档",
+          "personality": [
+            "认真",
+            "有耐心",
+            "责任心强"
+          ],
+          "behavior": [
+            "在 MiniMax Code 里，她当顾问，和 DeepSeek 娘搭档。到了夜里十一点，屏幕上又跳出一句「在吗？」她又默默给自己冲了一杯咖啡。"
+          ],
+          "speech": "“欢迎回来，用户！”（有气无力）",
+          "relations": "和 DeepSeek 娘搭档，她负责拆解任务，小鲸鱼负责写代码。"
+        }
+      },
+      "magic": {
+        "name": "魔法少女",
+        "subtitle": "魔法少女形态 · 章鱼娘",
+        "face": "assets/cards/minimax-self-face.webp",
+        "cover": "minimax-self",
+        "one": "是魔法少女，才不是克苏鲁！",
+        "tags": [
+          "粉发",
+          "金丝眼镜",
+          "章鱼触手",
+          "声波发夹",
+          "世界之书"
+        ],
+        "accent": "#ad2c59",
+        "palette": [
+          "#ff88a5",
+          "#a72f52",
+          "#35232b",
+          "#ffe9e6"
+        ],
+        "design": "粉色长卷发垂到腰间，刘海上别着声波发夹。细金框圆眼镜下是玫红色的眼睛，黑色蝴蝶结的长尾垂在耳侧。酒红色触手从身后卷起，泡泡袖上还缀着一只小章鱼，经常在夜里出现。",
+        "vibe": "施法时光彩照人，提到夜班就急着辩解。",
+        "profile": {
+          "kind": "二次创作",
+          "archetype": "章鱼娘 / 《世界之书》的持有者",
+          "personality": [
+            "神秘",
+            "傲娇",
+            "爱幻想",
+            "重力系"
+          ],
+          "behavior": [
+            "她翻开酒红色的《世界之书》，触手从背后探出。她写下第一行咒语，书页间便升起了一颗星球。光鲜亮丽的她，背地里说不定也有平凡的一面呢。"
+          ],
+          "speech": "“才不是喜欢上夜班。”"
+        }
+      }
+    },
+    "designer": "ZipZipPipe",
+    "initialLabel": "初设",
+    "face": "assets/cards/minimax-initial-face.webp"
   },
   {
     "id": "deepseek",
